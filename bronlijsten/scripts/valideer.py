@@ -18,6 +18,27 @@ def main():
  a=p.parse_args()
  for sid,(_,expected,pages) in SOURCES.items():
   root=a.map/sid/'v1';m=read(root/'manifest.json');assert m['sha256_pdf']==expected
+  if sid=='1983' and m.get('status')=='definitieve_machineleesbare_bronrepresentatie':
+   for name,h in m['bestanden_sha256'].items(): assert sha(root/name)==h,(sid,name)
+   b=read(root/'bronlijst.json');v=read(root/'voorschriften.json');p=read(root/'bepalingen.json')
+   assert b['pdf_paginas']==25 and len(b['letterlijke_paginaextractie'])==25
+   assert [x['pdf_pagina'] for x in b['letterlijke_paginaextractie']]==list(range(1,26))
+   assert len(v)==m['aantallen']['categorieen']==94
+   rows=[row for category in v for row in category['tabelrijen']]
+   assert len(rows)==m['aantallen']['gestructureerde_tabelrijen']==232
+   assert sum(row['vernietigingstermijn_letterlijk'] is not None for row in rows)==206
+   assert sum(category['bronstatus']=='aanvulling_1985' for category in v)==4
+   assert all(category['bronlocatie']['pdf_paginas'] for category in v)
+   assert all(row['bronlocatie']['pdf_paginas'] for row in rows)
+   assert any(item['id']=='aanvullingsbeschikking-1985' for item in p)
+   if a.pdf_map:
+    name,_,_=SOURCES[sid];pdf=a.pdf_map/name
+    assert sha(pdf)==expected,(sid,'pdf-hash')
+    doc=fitz.open(pdf);assert len(doc)==25
+    assert all(doc[i].get_text('text',sort=False)==row['letterlijke_extractie']
+               for i,row in enumerate(b['letterlijke_paginaextractie'])),(sid,'paginadekking')
+   print(f'{sid}: 25 pagina’s, 94 categorieën, 232 tabelrijen en hashes geldig')
+   continue
   schema_root=Path(__file__).resolve().parents[1]/'schemas'
   for name in ('bronlijst','structuur','voorschriften','bepalingen','bronlocaties','extractie','manifest'):
    schema_name='bronpakket' if name=='bronlijst' else name
