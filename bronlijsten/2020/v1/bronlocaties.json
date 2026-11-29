@@ -1,0 +1,5522 @@
+[
+  {
+    "record_id": "pagina-001",
+    "pdf_pagina": 1,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-002",
+    "pdf_pagina": 2,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-003",
+    "pdf_pagina": 3,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-004",
+    "pdf_pagina": 4,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-005",
+    "pdf_pagina": 5,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-006",
+    "pdf_pagina": 6,
+    "gedrukt_paginanummer": "4",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-007",
+    "pdf_pagina": 7,
+    "gedrukt_paginanummer": "5",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-008",
+    "pdf_pagina": 8,
+    "gedrukt_paginanummer": "6",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-009",
+    "pdf_pagina": 9,
+    "gedrukt_paginanummer": "7",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-010",
+    "pdf_pagina": 10,
+    "gedrukt_paginanummer": "8",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-011",
+    "pdf_pagina": 11,
+    "gedrukt_paginanummer": "9",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-012",
+    "pdf_pagina": 12,
+    "gedrukt_paginanummer": "10",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-013",
+    "pdf_pagina": 13,
+    "gedrukt_paginanummer": "11",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-014",
+    "pdf_pagina": 14,
+    "gedrukt_paginanummer": "12",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-015",
+    "pdf_pagina": 15,
+    "gedrukt_paginanummer": "13",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-016",
+    "pdf_pagina": 16,
+    "gedrukt_paginanummer": "14",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-017",
+    "pdf_pagina": 17,
+    "gedrukt_paginanummer": "15",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-018",
+    "pdf_pagina": 18,
+    "gedrukt_paginanummer": "16",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-019",
+    "pdf_pagina": 19,
+    "gedrukt_paginanummer": "17",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-020",
+    "pdf_pagina": 20,
+    "gedrukt_paginanummer": "18",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-021",
+    "pdf_pagina": 21,
+    "gedrukt_paginanummer": "19",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-022",
+    "pdf_pagina": 22,
+    "gedrukt_paginanummer": "20",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-023",
+    "pdf_pagina": 23,
+    "gedrukt_paginanummer": "21",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-024",
+    "pdf_pagina": 24,
+    "gedrukt_paginanummer": "22",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-025",
+    "pdf_pagina": 25,
+    "gedrukt_paginanummer": "23",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-026",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-027",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-028",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-029",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-030",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-031",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-032",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-033",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-034",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-035",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-036",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-037",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-038",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-039",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-040",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-041",
+    "pdf_pagina": 41,
+    "gedrukt_paginanummer": "39",
+    "bbox": [
+      0.0,
+      0.0,
+      1190.55,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-042",
+    "pdf_pagina": 42,
+    "gedrukt_paginanummer": "40",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-043",
+    "pdf_pagina": 43,
+    "gedrukt_paginanummer": "41",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-044",
+    "pdf_pagina": 44,
+    "gedrukt_paginanummer": "42",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-045",
+    "pdf_pagina": 45,
+    "gedrukt_paginanummer": "43",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-046",
+    "pdf_pagina": 46,
+    "gedrukt_paginanummer": "44",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-047",
+    "pdf_pagina": 47,
+    "gedrukt_paginanummer": "45",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-048",
+    "pdf_pagina": 48,
+    "gedrukt_paginanummer": "46",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-049",
+    "pdf_pagina": 49,
+    "gedrukt_paginanummer": "47",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-050",
+    "pdf_pagina": 50,
+    "gedrukt_paginanummer": "48",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-051",
+    "pdf_pagina": 51,
+    "gedrukt_paginanummer": "49",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-052",
+    "pdf_pagina": 52,
+    "gedrukt_paginanummer": "50",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-053",
+    "pdf_pagina": 53,
+    "gedrukt_paginanummer": "51",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-054",
+    "pdf_pagina": 54,
+    "gedrukt_paginanummer": "52",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-055",
+    "pdf_pagina": 55,
+    "gedrukt_paginanummer": "53",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-056",
+    "pdf_pagina": 56,
+    "gedrukt_paginanummer": "54",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-057",
+    "pdf_pagina": 57,
+    "gedrukt_paginanummer": "55",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-058",
+    "pdf_pagina": 58,
+    "gedrukt_paginanummer": "56",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-059",
+    "pdf_pagina": 59,
+    "gedrukt_paginanummer": "57",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-060",
+    "pdf_pagina": 60,
+    "gedrukt_paginanummer": "58",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-061",
+    "pdf_pagina": 61,
+    "gedrukt_paginanummer": "59",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-062",
+    "pdf_pagina": 62,
+    "gedrukt_paginanummer": "60",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-063",
+    "pdf_pagina": 63,
+    "gedrukt_paginanummer": "61",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-064",
+    "pdf_pagina": 64,
+    "gedrukt_paginanummer": "62",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-065",
+    "pdf_pagina": 65,
+    "gedrukt_paginanummer": "63",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-066",
+    "pdf_pagina": 66,
+    "gedrukt_paginanummer": "64",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-067",
+    "pdf_pagina": 67,
+    "gedrukt_paginanummer": "65",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-068",
+    "pdf_pagina": 68,
+    "gedrukt_paginanummer": "66",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-069",
+    "pdf_pagina": 69,
+    "gedrukt_paginanummer": "67",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-070",
+    "pdf_pagina": 70,
+    "gedrukt_paginanummer": "68",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-071",
+    "pdf_pagina": 71,
+    "gedrukt_paginanummer": "69",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-072",
+    "pdf_pagina": 72,
+    "gedrukt_paginanummer": "70",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-073",
+    "pdf_pagina": 73,
+    "gedrukt_paginanummer": "71",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-074",
+    "pdf_pagina": 74,
+    "gedrukt_paginanummer": "72",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-075",
+    "pdf_pagina": 75,
+    "gedrukt_paginanummer": "73",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-076",
+    "pdf_pagina": 76,
+    "gedrukt_paginanummer": "74",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-077",
+    "pdf_pagina": 77,
+    "gedrukt_paginanummer": "75",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-078",
+    "pdf_pagina": 78,
+    "gedrukt_paginanummer": "76",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-079",
+    "pdf_pagina": 79,
+    "gedrukt_paginanummer": "77",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-080",
+    "pdf_pagina": 80,
+    "gedrukt_paginanummer": "78",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-081",
+    "pdf_pagina": 81,
+    "gedrukt_paginanummer": "79",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-082",
+    "pdf_pagina": 82,
+    "gedrukt_paginanummer": "80",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-083",
+    "pdf_pagina": 83,
+    "gedrukt_paginanummer": "81",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-084",
+    "pdf_pagina": 84,
+    "gedrukt_paginanummer": "82",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-085",
+    "pdf_pagina": 85,
+    "gedrukt_paginanummer": "83",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-086",
+    "pdf_pagina": 86,
+    "gedrukt_paginanummer": "84",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-087",
+    "pdf_pagina": 87,
+    "gedrukt_paginanummer": "85",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-088",
+    "pdf_pagina": 88,
+    "gedrukt_paginanummer": "86",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-089",
+    "pdf_pagina": 89,
+    "gedrukt_paginanummer": "87",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-090",
+    "pdf_pagina": 90,
+    "gedrukt_paginanummer": "88",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-091",
+    "pdf_pagina": 91,
+    "gedrukt_paginanummer": "89",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-092",
+    "pdf_pagina": 92,
+    "gedrukt_paginanummer": "90",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-093",
+    "pdf_pagina": 93,
+    "gedrukt_paginanummer": "91",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-094",
+    "pdf_pagina": 94,
+    "gedrukt_paginanummer": "92",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-095",
+    "pdf_pagina": 95,
+    "gedrukt_paginanummer": "93",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-096",
+    "pdf_pagina": 96,
+    "gedrukt_paginanummer": "94",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-097",
+    "pdf_pagina": 97,
+    "gedrukt_paginanummer": "95",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-098",
+    "pdf_pagina": 98,
+    "gedrukt_paginanummer": "96",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-099",
+    "pdf_pagina": 99,
+    "gedrukt_paginanummer": "97",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-100",
+    "pdf_pagina": 100,
+    "gedrukt_paginanummer": "98",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-101",
+    "pdf_pagina": 101,
+    "gedrukt_paginanummer": "99",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-102",
+    "pdf_pagina": 102,
+    "gedrukt_paginanummer": "100",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-103",
+    "pdf_pagina": 103,
+    "gedrukt_paginanummer": "101",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-104",
+    "pdf_pagina": 104,
+    "gedrukt_paginanummer": "102",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-105",
+    "pdf_pagina": 105,
+    "gedrukt_paginanummer": "103",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-106",
+    "pdf_pagina": 106,
+    "gedrukt_paginanummer": "104",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-107",
+    "pdf_pagina": 107,
+    "gedrukt_paginanummer": "105",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-108",
+    "pdf_pagina": 108,
+    "gedrukt_paginanummer": "106",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-109",
+    "pdf_pagina": 109,
+    "gedrukt_paginanummer": "107",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-110",
+    "pdf_pagina": 110,
+    "gedrukt_paginanummer": "108",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-111",
+    "pdf_pagina": 111,
+    "gedrukt_paginanummer": "109",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-112",
+    "pdf_pagina": 112,
+    "gedrukt_paginanummer": "110",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "pagina-113",
+    "pdf_pagina": 113,
+    "gedrukt_paginanummer": "111",
+    "bbox": [
+      0.0,
+      0.0,
+      595.28,
+      841.89
+    ],
+    "soort": "volledige_pagina"
+  },
+  {
+    "record_id": "resultaat-0001",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      95.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0002",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      95.41,
+      1160.0,
+      140.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0003",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      140.25,
+      1160.0,
+      185.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0004",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      185.08,
+      1160.0,
+      229.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0005",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      229.92,
+      1160.0,
+      274.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0006",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      274.75,
+      1160.0,
+      319.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0007",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      319.59,
+      1160.0,
+      364.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0008",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      364.42,
+      1160.0,
+      409.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0009",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      409.26,
+      1160.0,
+      466.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0010",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      466.09,
+      1160.0,
+      522.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0011",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      522.93,
+      1160.0,
+      579.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0012",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      579.76,
+      1160.0,
+      636.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0013",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      636.59,
+      1160.0,
+      693.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0014",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      693.43,
+      1160.0,
+      750.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0015",
+    "pdf_pagina": 26,
+    "gedrukt_paginanummer": "24",
+    "bbox": [
+      29.0,
+      750.26,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0016",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      83.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0017",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      83.41,
+      1160.0,
+      110.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0018",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      110.25,
+      1160.0,
+      137.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0019",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      137.08,
+      1160.0,
+      163.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0020",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      163.92,
+      1160.0,
+      202.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0021",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      202.75,
+      1160.0,
+      241.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0022",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      241.59,
+      1160.0,
+      268.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0023",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      268.42,
+      1160.0,
+      295.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0024",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      295.26,
+      1160.0,
+      322.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0025",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      322.09,
+      1160.0,
+      348.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0026",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      348.93,
+      1160.0,
+      375.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0027",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      375.76,
+      1160.0,
+      402.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0028",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      402.6,
+      1160.0,
+      429.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0029",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      429.43,
+      1160.0,
+      450.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0030",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      450.27,
+      1160.0,
+      477.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0031",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      477.1,
+      1160.0,
+      503.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0032",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      503.93,
+      1160.0,
+      524.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0033",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      524.77,
+      1160.0,
+      551.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0034",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      551.6,
+      1160.0,
+      578.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0035",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      578.44,
+      1160.0,
+      599.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0036",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      599.27,
+      1160.0,
+      626.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0037",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      626.11,
+      1160.0,
+      652.94
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0038",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      652.94,
+      1160.0,
+      679.78
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0039",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      679.78,
+      1160.0,
+      700.61
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0040",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      700.61,
+      1160.0,
+      721.45
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0041",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      721.45,
+      1160.0,
+      742.28
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0042",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      742.28,
+      1160.0,
+      763.12
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0043",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      763.12,
+      1160.0,
+      789.95
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0044",
+    "pdf_pagina": 27,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      789.95,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0045",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      77.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0046",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      77.41,
+      1160.0,
+      116.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0047",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      116.25,
+      1160.0,
+      155.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0048",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      155.08,
+      1160.0,
+      193.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0049",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      193.92,
+      1160.0,
+      232.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0050",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      232.75,
+      1160.0,
+      283.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0051",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      283.59,
+      1160.0,
+      322.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0052",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      322.42,
+      1160.0,
+      361.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0053",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      361.26,
+      1160.0,
+      400.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0054",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      400.09,
+      1160.0,
+      438.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0055",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      438.93,
+      1160.0,
+      477.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0056",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      477.76,
+      1160.0,
+      528.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0057",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      528.6,
+      1160.0,
+      567.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0058",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      567.43,
+      1160.0,
+      606.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0059",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      606.26,
+      1160.0,
+      645.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0060",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      645.1,
+      1160.0,
+      683.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0061",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      683.93,
+      1160.0,
+      722.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0062",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      722.77,
+      1160.0,
+      761.61
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0063",
+    "pdf_pagina": 28,
+    "gedrukt_paginanummer": "26",
+    "bbox": [
+      29.0,
+      761.61,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0064",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      95.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0065",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      95.41,
+      1160.0,
+      134.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0066",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      134.25,
+      1160.0,
+      173.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0067",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      173.08,
+      1160.0,
+      211.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0068",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      211.92,
+      1160.0,
+      250.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0069",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      250.75,
+      1160.0,
+      289.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0070",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      289.59,
+      1160.0,
+      328.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0071",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      328.42,
+      1160.0,
+      367.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0072",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      367.26,
+      1160.0,
+      406.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0073",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      406.09,
+      1160.0,
+      474.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0074",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      474.93,
+      1160.0,
+      513.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0075",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      513.76,
+      1160.0,
+      552.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0076",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      552.6,
+      1160.0,
+      591.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0077",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      591.43,
+      1160.0,
+      630.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0078",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      630.26,
+      1160.0,
+      669.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0079",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      669.1,
+      1160.0,
+      737.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0080",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      737.93,
+      1160.0,
+      776.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0081",
+    "pdf_pagina": 29,
+    "gedrukt_paginanummer": "27",
+    "bbox": [
+      29.0,
+      776.77,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0082",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      83.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0083",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      83.41,
+      1160.0,
+      128.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0084",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      128.25,
+      1160.0,
+      173.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0085",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      173.08,
+      1160.0,
+      199.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0086",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      199.92,
+      1160.0,
+      244.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0087",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      244.75,
+      1160.0,
+      289.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0088",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      289.59,
+      1160.0,
+      316.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0089",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      316.42,
+      1160.0,
+      343.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0090",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      343.26,
+      1160.0,
+      370.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0091",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      370.09,
+      1160.0,
+      396.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0092",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      396.93,
+      1160.0,
+      423.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0093",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      423.76,
+      1160.0,
+      468.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0094",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      468.6,
+      1160.0,
+      495.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0095",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      495.43,
+      1160.0,
+      522.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0096",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      522.26,
+      1160.0,
+      549.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0097",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      549.1,
+      1160.0,
+      575.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0098",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      575.93,
+      1160.0,
+      602.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0099",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      602.77,
+      1160.0,
+      629.61
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0100",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      629.61,
+      1160.0,
+      662.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0101",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      662.44,
+      1160.0,
+      689.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0102",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      689.27,
+      1160.0,
+      716.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0103",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      716.11,
+      1160.0,
+      748.95
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0104",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      748.95,
+      1160.0,
+      787.78
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0105",
+    "pdf_pagina": 30,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      787.78,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0106",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      83.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0107",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      83.41,
+      1160.0,
+      110.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0108",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      110.25,
+      1160.0,
+      143.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0109",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      143.08,
+      1160.0,
+      187.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0110",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      187.92,
+      1160.0,
+      220.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0111",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      220.75,
+      1160.0,
+      253.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0112",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      253.59,
+      1160.0,
+      286.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0113",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      286.42,
+      1160.0,
+      319.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0114",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      319.26,
+      1160.0,
+      352.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0115",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      352.09,
+      1160.0,
+      384.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0116",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      384.93,
+      1160.0,
+      417.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0117",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      417.76,
+      1160.0,
+      450.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0118",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      450.6,
+      1160.0,
+      483.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0119",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      483.43,
+      1160.0,
+      516.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0120",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      516.26,
+      1160.0,
+      549.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0121",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      549.1,
+      1160.0,
+      581.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0122",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      581.93,
+      1160.0,
+      614.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0123",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      614.77,
+      1160.0,
+      647.61
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0124",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      647.61,
+      1160.0,
+      680.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0125",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      680.44,
+      1160.0,
+      713.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0126",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      713.27,
+      1160.0,
+      752.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0127",
+    "pdf_pagina": 31,
+    "gedrukt_paginanummer": "29",
+    "bbox": [
+      29.0,
+      752.11,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0128",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      89.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0129",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      89.41,
+      1160.0,
+      122.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0130",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      122.25,
+      1160.0,
+      155.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0131",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      155.08,
+      1160.0,
+      187.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0132",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      187.92,
+      1160.0,
+      220.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0133",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      220.75,
+      1160.0,
+      253.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0134",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      253.59,
+      1160.0,
+      286.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0135",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      286.42,
+      1160.0,
+      349.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0136",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      349.26,
+      1160.0,
+      382.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0137",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      382.09,
+      1160.0,
+      414.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0138",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      414.93,
+      1160.0,
+      447.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0139",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      447.76,
+      1160.0,
+      480.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0140",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      480.59,
+      1160.0,
+      513.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0141",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      513.43,
+      1160.0,
+      546.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0142",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      546.26,
+      1160.0,
+      579.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0143",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      579.1,
+      1160.0,
+      611.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0144",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      611.93,
+      1160.0,
+      644.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0145",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      644.77,
+      1160.0,
+      677.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0146",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      677.6,
+      1160.0,
+      710.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0147",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      710.44,
+      1160.0,
+      743.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0148",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      743.27,
+      1160.0,
+      776.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0149",
+    "pdf_pagina": 32,
+    "gedrukt_paginanummer": "30",
+    "bbox": [
+      29.0,
+      776.11,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0150",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      119.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0151",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      119.41,
+      1160.0,
+      152.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0152",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      152.25,
+      1160.0,
+      185.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0153",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      185.08,
+      1160.0,
+      217.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0154",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      217.92,
+      1160.0,
+      250.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0155",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      250.75,
+      1160.0,
+      283.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0156",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      283.59,
+      1160.0,
+      316.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0157",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      316.42,
+      1160.0,
+      349.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0158",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      349.26,
+      1160.0,
+      370.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0159",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      370.09,
+      1160.0,
+      390.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0160",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      390.93,
+      1160.0,
+      417.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0161",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      417.76,
+      1160.0,
+      438.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0162",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      438.6,
+      1160.0,
+      465.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0163",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      465.43,
+      1160.0,
+      492.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0164",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      492.27,
+      1160.0,
+      513.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0165",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      513.1,
+      1160.0,
+      581.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0166",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      581.93,
+      1160.0,
+      614.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0167",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      614.77,
+      1160.0,
+      635.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0168",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      635.6,
+      1160.0,
+      668.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0169",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      668.44,
+      1160.0,
+      701.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0170",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      701.27,
+      1160.0,
+      722.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0171",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      722.11,
+      1160.0,
+      760.94
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0172",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      760.94,
+      1160.0,
+      781.78
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0173",
+    "pdf_pagina": 33,
+    "gedrukt_paginanummer": null,
+    "bbox": [
+      29.0,
+      781.78,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0174",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      83.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0175",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      83.41,
+      1160.0,
+      104.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0176",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      104.25,
+      1160.0,
+      125.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0177",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      125.08,
+      1160.0,
+      145.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0178",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      145.92,
+      1160.0,
+      172.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0179",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      172.75,
+      1160.0,
+      241.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0180",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      241.59,
+      1160.0,
+      268.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0181",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      268.42,
+      1160.0,
+      337.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0182",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      337.26,
+      1160.0,
+      358.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0183",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      358.09,
+      1160.0,
+      378.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0184",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      378.93,
+      1160.0,
+      411.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0185",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      411.76,
+      1160.0,
+      444.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0186",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      444.6,
+      1160.0,
+      477.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0187",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      477.43,
+      1160.0,
+      510.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0188",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      510.26,
+      1160.0,
+      543.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0189",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      543.1,
+      1160.0,
+      575.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0190",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      575.93,
+      1160.0,
+      608.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0191",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      608.77,
+      1160.0,
+      641.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0192",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      641.6,
+      1160.0,
+      674.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0193",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      674.44,
+      1160.0,
+      707.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0194",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      707.27,
+      1160.0,
+      776.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0195",
+    "pdf_pagina": 34,
+    "gedrukt_paginanummer": "32",
+    "bbox": [
+      29.0,
+      776.11,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0196",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      89.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0197",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      89.41,
+      1160.0,
+      122.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0198",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      122.25,
+      1160.0,
+      155.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0199",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      155.08,
+      1160.0,
+      187.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0200",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      187.92,
+      1160.0,
+      220.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0201",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      220.75,
+      1160.0,
+      253.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0202",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      253.59,
+      1160.0,
+      304.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0203",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      304.42,
+      1160.0,
+      337.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0204",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      337.26,
+      1160.0,
+      370.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0205",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      370.09,
+      1160.0,
+      402.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0206",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      402.93,
+      1160.0,
+      435.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0207",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      435.76,
+      1160.0,
+      468.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0208",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      468.6,
+      1160.0,
+      501.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0209",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      501.43,
+      1160.0,
+      528.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0210",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      528.26,
+      1160.0,
+      561.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0211",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      561.1,
+      1160.0,
+      587.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0212",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      587.93,
+      1160.0,
+      614.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0213",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      614.77,
+      1160.0,
+      641.61
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0214",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      641.61,
+      1160.0,
+      668.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0215",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      668.44,
+      1160.0,
+      695.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0216",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      695.27,
+      1160.0,
+      716.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0217",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      716.11,
+      1160.0,
+      736.95
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0218",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      736.95,
+      1160.0,
+      757.78
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0219",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      757.78,
+      1160.0,
+      778.62
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0220",
+    "pdf_pagina": 35,
+    "gedrukt_paginanummer": "33",
+    "bbox": [
+      29.0,
+      778.62,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0221",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      77.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0222",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      77.41,
+      1160.0,
+      98.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0223",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      98.25,
+      1160.0,
+      119.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0224",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      119.08,
+      1160.0,
+      139.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0225",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      139.92,
+      1160.0,
+      160.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0226",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      160.75,
+      1160.0,
+      181.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0227",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      181.59,
+      1160.0,
+      202.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0228",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      202.42,
+      1160.0,
+      223.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0229",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      223.26,
+      1160.0,
+      244.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0230",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      244.09,
+      1160.0,
+      270.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0231",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      270.93,
+      1160.0,
+      291.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0232",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      291.76,
+      1160.0,
+      312.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0233",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      312.6,
+      1160.0,
+      333.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0234",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      333.43,
+      1160.0,
+      366.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0235",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      366.27,
+      1160.0,
+      393.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0236",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      393.1,
+      1160.0,
+      419.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0237",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      419.93,
+      1160.0,
+      440.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0238",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      440.77,
+      1160.0,
+      467.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0239",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      467.6,
+      1160.0,
+      494.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0240",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      494.44,
+      1160.0,
+      515.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0241",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      515.27,
+      1160.0,
+      548.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0242",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      548.11,
+      1160.0,
+      568.94
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0243",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      568.94,
+      1160.0,
+      595.78
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0244",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      595.78,
+      1160.0,
+      622.61
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0245",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      622.61,
+      1160.0,
+      649.45
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0246",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      649.45,
+      1160.0,
+      670.28
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0247",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      670.28,
+      1160.0,
+      697.12
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0248",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      697.12,
+      1160.0,
+      723.95
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0249",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      723.95,
+      1160.0,
+      750.79
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0250",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      750.79,
+      1160.0,
+      771.62
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0251",
+    "pdf_pagina": 36,
+    "gedrukt_paginanummer": "34",
+    "bbox": [
+      29.0,
+      771.62,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0252",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      83.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0253",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      83.41,
+      1160.0,
+      110.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0254",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      110.25,
+      1160.0,
+      137.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0255",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      137.08,
+      1160.0,
+      157.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0256",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      157.92,
+      1160.0,
+      184.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0257",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      184.75,
+      1160.0,
+      211.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0258",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      211.59,
+      1160.0,
+      232.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0259",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      232.42,
+      1160.0,
+      265.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0260",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      265.26,
+      1160.0,
+      298.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0261",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      298.09,
+      1160.0,
+      330.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0262",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      330.93,
+      1160.0,
+      363.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0263",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      363.76,
+      1160.0,
+      396.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0264",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      396.6,
+      1160.0,
+      429.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0265",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      429.43,
+      1160.0,
+      444.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0266",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      444.27,
+      1160.0,
+      471.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0267",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      471.1,
+      1160.0,
+      503.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0268",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      503.93,
+      1160.0,
+      536.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0269",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      536.77,
+      1160.0,
+      563.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0270",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      563.6,
+      1160.0,
+      590.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0271",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      590.44,
+      1160.0,
+      617.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0272",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      617.27,
+      1160.0,
+      644.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0273",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      644.11,
+      1160.0,
+      670.94
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0274",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      670.94,
+      1160.0,
+      697.78
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0275",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      697.78,
+      1160.0,
+      724.61
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0276",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      724.61,
+      1160.0,
+      751.45
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0277",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      751.45,
+      1160.0,
+      778.28
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0278",
+    "pdf_pagina": 37,
+    "gedrukt_paginanummer": "35",
+    "bbox": [
+      29.0,
+      778.28,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0279",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      83.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0280",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      83.41,
+      1160.0,
+      128.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0281",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      128.25,
+      1160.0,
+      161.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0282",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      161.08,
+      1160.0,
+      193.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0283",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      193.92,
+      1160.0,
+      220.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0284",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      220.75,
+      1160.0,
+      247.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0285",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      247.59,
+      1160.0,
+      292.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0286",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      292.42,
+      1160.0,
+      319.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0287",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      319.26,
+      1160.0,
+      346.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0288",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      346.09,
+      1160.0,
+      372.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0289",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      372.93,
+      1160.0,
+      399.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0290",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      399.76,
+      1160.0,
+      432.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0291",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      432.6,
+      1160.0,
+      459.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0292",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      459.43,
+      1160.0,
+      486.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0293",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      486.26,
+      1160.0,
+      513.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0294",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      513.1,
+      1160.0,
+      533.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0295",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      533.93,
+      1160.0,
+      554.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0296",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      554.77,
+      1160.0,
+      575.61
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0297",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      575.61,
+      1160.0,
+      596.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0298",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      596.44,
+      1160.0,
+      617.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0299",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      617.27,
+      1160.0,
+      638.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0300",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      638.11,
+      1160.0,
+      658.95
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0301",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      658.95,
+      1160.0,
+      679.78
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0302",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      679.78,
+      1160.0,
+      700.62
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0303",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      700.62,
+      1160.0,
+      715.45
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0304",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      715.45,
+      1160.0,
+      742.28
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0305",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      742.28,
+      1160.0,
+      757.12
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0306",
+    "pdf_pagina": 38,
+    "gedrukt_paginanummer": "36",
+    "bbox": [
+      29.0,
+      757.12,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0307",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      83.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0308",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      83.41,
+      1160.0,
+      98.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0309",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      98.25,
+      1160.0,
+      113.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0310",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      113.08,
+      1160.0,
+      139.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0311",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      139.92,
+      1160.0,
+      202.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0312",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      202.75,
+      1160.0,
+      235.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0313",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      235.59,
+      1160.0,
+      262.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0314",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      262.42,
+      1160.0,
+      289.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0315",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      289.26,
+      1160.0,
+      310.09
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0316",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      310.09,
+      1160.0,
+      324.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0317",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      324.93,
+      1160.0,
+      345.76
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0318",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      345.76,
+      1160.0,
+      378.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0319",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      378.6,
+      1160.0,
+      411.43
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0320",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      411.43,
+      1160.0,
+      432.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0321",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      432.27,
+      1160.0,
+      453.1
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0322",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      453.1,
+      1160.0,
+      467.93
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0323",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      467.93,
+      1160.0,
+      488.77
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0324",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      488.77,
+      1160.0,
+      503.6
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0325",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      503.6,
+      1160.0,
+      524.44
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0326",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      524.44,
+      1160.0,
+      539.27
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0327",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      539.27,
+      1160.0,
+      554.11
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0328",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      554.11,
+      1160.0,
+      568.94
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0329",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      568.94,
+      1160.0,
+      601.78
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0330",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      601.78,
+      1160.0,
+      622.61
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0331",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      622.61,
+      1160.0,
+      649.45
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0332",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      649.45,
+      1160.0,
+      676.28
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0333",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      676.28,
+      1160.0,
+      697.12
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0334",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      697.12,
+      1160.0,
+      717.95
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0335",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      717.95,
+      1160.0,
+      744.79
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0336",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      744.79,
+      1160.0,
+      777.62
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0337",
+    "pdf_pagina": 39,
+    "gedrukt_paginanummer": "37",
+    "bbox": [
+      29.0,
+      777.62,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0338",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      29.0,
+      56.58,
+      1160.0,
+      77.41
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0339",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      29.0,
+      77.41,
+      1160.0,
+      98.25
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0340",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      29.0,
+      98.25,
+      1160.0,
+      119.08
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0341",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      29.0,
+      119.08,
+      1160.0,
+      139.92
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0342",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      29.0,
+      139.92,
+      1160.0,
+      160.75
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0343",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      29.0,
+      160.75,
+      1160.0,
+      181.59
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0344",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      29.0,
+      181.59,
+      1160.0,
+      202.42
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0345",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      29.0,
+      202.42,
+      1160.0,
+      223.26
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "resultaat-0346",
+    "pdf_pagina": 40,
+    "gedrukt_paginanummer": "38",
+    "bbox": [
+      29.0,
+      223.26,
+      1160.0,
+      805.0
+    ],
+    "soort": "resultaatrij"
+  },
+  {
+    "record_id": "afbeelding-hotspotmonitor",
+    "pdf_pagina": 17,
+    "gedrukt_paginanummer": "15",
+    "bbox": [
+      113.39,
+      405.14,
+      375.84,
+      602.39
+    ],
+    "soort": "afbeelding_met_brontekst"
+  }
+]

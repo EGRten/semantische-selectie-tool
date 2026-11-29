@@ -1,0 +1,7 @@
+{
+  "volledige_extracties": 2,
+  "bytegelijk": true,
+  "aantal_bestanden": 60,
+  "boom_sha256": "df9702422216dd44992cdf01ef8800dac10508473d95048a23f661811bcbe671",
+  "beperking": "Bytegelijkheid bewijst determinisme, geen volledige inhoudelijke verificatie."
+}

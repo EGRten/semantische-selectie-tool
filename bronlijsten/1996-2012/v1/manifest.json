@@ -1,0 +1,253 @@
+{
+  "versie": "v1",
+  "bron_id": "1996-2012",
+  "sha256_pdf": "f8c265d61dfdb9fd97bc42fc83a1852287bbe8552979eae8e9090edd92ff1c2a",
+  "extractiedatum": "2026-11-29",
+  "scripts": [
+    "bronlijsten/scripts/genereer.py",
+    "bronlijsten/scripts/extract_tables.py"
+  ],
+  "aantallen": {
+    "pdf_paginas": 120,
+    "resultaat_of_fragmentrecords": 878,
+    "geometrisch_herkende_resultaatcodes": 0,
+    "structuurfragmenten": 631,
+    "bronlocaties": 1015,
+    "verificatiemeldingen": 56
+  },
+  "validatiestatus": "technische extractie; inhoudelijke volledigheid en tabelsegmentatie niet volledig geverifieerd",
+  "bekende_extractiebeperkingen": [
+    {
+      "pdf_pagina": 18,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 19,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 20,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 21,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 22,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 23,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 24,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 25,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 26,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 27,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 28,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 29,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 30,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 31,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 32,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 33,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 34,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 35,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 36,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 37,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 38,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 39,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 40,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 41,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 42,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 43,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 44,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 45,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 46,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 47,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 48,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 49,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 50,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 51,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 52,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 53,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 54,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 55,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 56,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 57,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 58,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 59,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 60,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 61,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 62,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 63,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 64,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 65,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 66,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 67,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 68,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 69,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 70,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 71,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 72,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 73,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    }
+  ],
+  "bestanden_sha256": {
+    "bronlijst.json": "a9a13e8036aa4697195bbf3c7073c05536d47fe168ad52f83ec1a2dbb3d3d8e4",
+    "structuur.json": "c47586967c4207d39cc36b287c7b60b21f8a54f9f8416c60eee986cd97531c6f",
+    "voorschriften.json": "0ad5afbb476e4d5367dabdadcc656ce01118fecceae4f68d05e4be2132fb3804",
+    "bepalingen.json": "cd595fecd9acad7c01913783d805b86ebbec68ccd26857dd450a7755f1a5e514",
+    "bronlocaties.json": "933868fbf261f0c464f95babf1af89e7c0be6cb7f6996ce487be8c78cfcc162b",
+    "extractie.json": "7d102ffdbc4ffbb8667ee5fd20cb55bbbc1bb462c1921a3b97c676732cf3d424"
+  }
+}

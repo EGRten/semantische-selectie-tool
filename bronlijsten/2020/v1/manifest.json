@@ -1,0 +1,49 @@
+{
+  "versie": "v1",
+  "bron_id": "2020",
+  "sha256_pdf": "c72c5ab1ab32fcb54466a9c3fad186eefbbf0c250f9fdada2c446e3c220b24bf",
+  "extractiedatum": "2026-11-29",
+  "scripts": [
+    "bronlijsten/scripts/genereer.py",
+    "bronlijsten/scripts/extract_tables.py"
+  ],
+  "aantallen": {
+    "pdf_paginas": 113,
+    "resultaat_of_fragmentrecords": 346,
+    "geometrisch_herkende_resultaatcodes": 346,
+    "structuurfragmenten": 346,
+    "bronlocaties": 460,
+    "verificatiemeldingen": 1
+  },
+  "validatiestatus": "technische extractie; inhoudelijke volledigheid en tabelsegmentatie niet volledig geverifieerd",
+  "bekende_extractiebeperkingen": [
+    {
+      "pdf_pagina": 2,
+      "reden": "Geen bruikbare tekstlaag op deze pagina; visuele controle vereist."
+    }
+  ],
+  "bestanden_sha256": {
+    "bronlijst.json": "7cef7509832efaa0a1c35ac07e6c7d4cf5660e117d49461e3438df3c00a2208b",
+    "structuur.json": "2a7f98c5ddfa7abc0f16b216c899a5f691159f371d24221ae44a5cdb4fd80e72",
+    "voorschriften.json": "55ccfd8f565b148ec2b3d6983dfe0d723be8a45d3f67675bc2adc9f9c15ca42f",
+    "bepalingen.json": "f39af46bb23c1ab0cac1b84bc2746912aa836b638a56bc581e5d7f3bce4d2810",
+    "bronlocaties.json": "79c2c76d7249a53bf393b5ede6f4a13a7ea533f0d898e8747f03a2434544e771",
+    "extractie.json": "c881c513f77af98dad3a4283ff763f5c8c48815aaa6d93a58a9a00c1a304341d",
+    "afbeeldingen/029c4990d62f413808e2c334c6cdcc8fb54f398a4a8257459ba848f30d908f2c.png": "029c4990d62f413808e2c334c6cdcc8fb54f398a4a8257459ba848f30d908f2c",
+    "afbeeldingen/0dd678280ec02632afe136044adf9b0a76dcfc6016f18f19febb3337ed6f30e5.png": "0dd678280ec02632afe136044adf9b0a76dcfc6016f18f19febb3337ed6f30e5",
+    "afbeeldingen/1403eea87f29c64bfec9a6d0435a1a8c08f67b0a943b21cc670b275ae8cf48d1.png": "1403eea87f29c64bfec9a6d0435a1a8c08f67b0a943b21cc670b275ae8cf48d1",
+    "afbeeldingen/2ed98821550ddb3cc74024a76067eaf8a3f4a89af92eec22a99f5a740e88e6e0.png": "2ed98821550ddb3cc74024a76067eaf8a3f4a89af92eec22a99f5a740e88e6e0",
+    "afbeeldingen/3356c9405176e029656102a25edc04dd4e5e5c114c2728e889a77381dd46a35d.png": "3356c9405176e029656102a25edc04dd4e5e5c114c2728e889a77381dd46a35d",
+    "afbeeldingen/566cbe9d0dcb15443688d94db7c1bd5e1d69c2496280d79274778e0402c43d9a.jpeg": "566cbe9d0dcb15443688d94db7c1bd5e1d69c2496280d79274778e0402c43d9a",
+    "afbeeldingen/682daab1ee919ae11c8dc9a521510fc700c3e40a57fde9e9500ef4dcd846a018.png": "682daab1ee919ae11c8dc9a521510fc700c3e40a57fde9e9500ef4dcd846a018",
+    "afbeeldingen/8a82df65ad70571ec5ef91ccebedcd87e2e74ef6ebb72e35ac28cad018fdcb31.png": "8a82df65ad70571ec5ef91ccebedcd87e2e74ef6ebb72e35ac28cad018fdcb31",
+    "afbeeldingen/a1f7209cdf862d21d82687a7f974258b2941d9115dbae45ea33290a75826341f.png": "a1f7209cdf862d21d82687a7f974258b2941d9115dbae45ea33290a75826341f",
+    "afbeeldingen/bfdb6d1864a79b03786223db8bfa7ad54d69210f28411bd43a2dfdec96abf330.png": "bfdb6d1864a79b03786223db8bfa7ad54d69210f28411bd43a2dfdec96abf330",
+    "afbeeldingen/d6c336a5eb3367bc91e8feaab6228922123c6a4c55ef25899e226ccb3490ec11.png": "d6c336a5eb3367bc91e8feaab6228922123c6a4c55ef25899e226ccb3490ec11",
+    "afbeeldingen/daf0f61a5de718d99ebc815270957ae6c1287127ae79b477a6af2bc017fa48db.png": "daf0f61a5de718d99ebc815270957ae6c1287127ae79b477a6af2bc017fa48db",
+    "afbeeldingen/df419e6d79f524f55fe873a15b37ad1278183ada6a1456ceeda84c2a46b272d3.png": "df419e6d79f524f55fe873a15b37ad1278183ada6a1456ceeda84c2a46b272d3",
+    "afbeeldingen/eb79d1597784be31f61ee22ee73b5bc9fbfdab9a17dac1dcacfbe8fb1d2d15ad.png": "eb79d1597784be31f61ee22ee73b5bc9fbfdab9a17dac1dcacfbe8fb1d2d15ad",
+    "afbeeldingen/f0912116a32b0597f44eb0ca2f619166ad5a1e70aaf1b46a01d5cf70fd0aa9c7.png": "f0912116a32b0597f44eb0ca2f619166ad5a1e70aaf1b46a01d5cf70fd0aa9c7",
+    "afbeeldingen/f9834d1b298a3d0375b024ee29313ca9bffed9c555290ea6be70523f49835f13.png": "f9834d1b298a3d0375b024ee29313ca9bffed9c555290ea6be70523f49835f13"
+  }
+}

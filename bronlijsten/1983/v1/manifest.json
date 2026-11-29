@@ -1,0 +1,113 @@
+{
+  "versie": "v1",
+  "bron_id": "1983",
+  "sha256_pdf": "9941712959c3d7df23db7fe6ef27219bc1bb55fec0073a1324a2bae04c49a29a",
+  "extractiedatum": "2026-11-29",
+  "scripts": [
+    "bronlijsten/scripts/genereer.py",
+    "bronlijsten/scripts/extract_tables.py"
+  ],
+  "aantallen": {
+    "pdf_paginas": 25,
+    "resultaat_of_fragmentrecords": 370,
+    "geometrisch_herkende_resultaatcodes": 0,
+    "structuurfragmenten": 328,
+    "bronlocaties": 416,
+    "verificatiemeldingen": 21
+  },
+  "validatiestatus": "technische extractie; inhoudelijke volledigheid en tabelsegmentatie niet volledig geverifieerd",
+  "bekende_extractiebeperkingen": [
+    {
+      "pdf_pagina": 5,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 6,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 7,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 8,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 9,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 10,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 11,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 12,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 13,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 14,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 15,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 16,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 17,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 18,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 19,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 20,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 21,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 22,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 23,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 24,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    },
+    {
+      "pdf_pagina": 25,
+      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
+    }
+  ],
+  "bestanden_sha256": {
+    "bronlijst.json": "cec56836a20746bc80c0d77e0b7c187554e9a5c21e7608fd8149399db9e8ebc0",
+    "structuur.json": "0598f6808cdcbb7c7dbf33cc3b43bbac4d7deca74861739ed3a26819829ae79e",
+    "voorschriften.json": "a6945567f4f6418170732dad801adf99b23ab55fb6c53c87947cf73a80f3cc4b",
+    "bepalingen.json": "4d8b904ef080cbfa23e32f63c1c1bbedd95250be21b1fd1442b1163a487856b2",
+    "bronlocaties.json": "7e5b3e048fdb8ef6c022a1577bef69638383053ea646a1ff487e8a26c3982629",
+    "extractie.json": "45a681987e83bff8d2873a1d76c85f1f66ad0ee75230da9e02c719083592aed0"
+  }
+}
