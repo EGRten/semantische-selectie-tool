@@ -1,12 +1,11 @@
-# Validatie 1996-2012
+# Validatie bronextractie 1996/2012
 
-- PDF-SHA-256: `f8c265d61dfdb9fd97bc42fc83a1852287bbe8552979eae8e9090edd92ff1c2a` — gelijk aan opgegeven hash.
-- Fysieke pagina’s: 120 — volledig in `extractie.json`.
-- Technische resultaat- of fragmentrecords: 878.
-- Geometrisch herkende resultaatcodes: 0.
-- Verificatiemeldingen: 56.
-- Voorschriftgrenzen: niet vastgesteld; fragmenten zijn geen officiële voorschriften.
-- Interne JSON-hashes, schema’s en bronlocaties: controle via `valideer.py`.
-- Inhoudelijke volledigheid van normatieve tabelcellen: niet integraal visueel bevestigd.
+Bron: uitsluitend `Selectielijst 1996 (2012).pdf`, SHA-256 `f8c265d61dfdb9fd97bc42fc83a1852287bbe8552979eae8e9090edd92ff1c2a`. De bron is de in 2012 vastgestelde actualisatie voor archiefbescheiden vanaf 1996.
 
-Zie `dekking-1996-2012.csv` voor iedere PDF-pagina.
+- **Dekking:** 120/120 fysieke PDF-pagina’s, inclusief algemene toelichting en bijlagen; 90 officiële categorieën in hoofdstuk 2 en 3.1–3.16.
+- **Selectievoorschriften:** 489 afzonderlijk herkenbare tabelrijen, waarvan 222 met `B` en 267 met een vernietigingstermijn. De 267 vernietigingsrijen bevatten 78 verschillende letterlijke termijnteksten. Het werkdatasetgetal 494 is uitsluitend achteraf vergeleken en niet als extractiedoel gebruikt.
+- **Visuele controle:** alle tabelpagina’s 18–73 zijn als paginabeeld met kleurmarkeringen voor omschrijving en termijn nagekeken. Doorlopende regels bij onder meer vergunningen (pagina 20–21), metadata (22–23), BAG (37–38 en 44–45), gezondheidszorg (53–54), verkeer (63–64) en welzijnszorg (68–69) zijn afzonderlijk gecontroleerd. De PDF heeft gedeelde cellen zonder horizontale binnenlijnen; de volledige bronfragmenten en coördinaten blijven daarom bij iedere categorie beschikbaar.
+- **Resterende onzekerheden:** zes rijafbakeningen hebben een brongebonden onzekerheidsmelding (categorie 2.6, twee rijen; categorie 3.11.1, vier rijen met gedeelde regel). Bij categorie 3.7.1 staat `Benoeming van de ambtenaar burgerlijke stand` zonder afzonderlijk zichtbare waarderingscel. Dit staat als onafgebakend bronfragment met `null`-waardering bij de categorie; er is niets uit vergelijkbare rijen ingevuld.
+- **Reproduceerbaarheid:** twee afzonderlijke runs van `extracteer-definitief-1996-2012.py` met dezelfde PDF leverden bytegelijke JSON-bestanden op. Het script stopt bij afwijkende bronhash of pagina-aantal. Alle JSON-bestanden zijn syntactisch geldig; de manifesthashes en de 120 letterlijke paginateksten zijn met de PDF gecontroleerd.
+- **Integriteit:** de eenmalige uitzondering in `controleer-pr.py` is uitsluitend voor `1996-2012/v1` beschikbaar en wordt niet door de reguliere workflow aangeroepen. De gewone controle blokkeert wijzigingen aan een geaccepteerde `v1`.
+- **Afbakening:** de bronpakketten 1983, 2017 en 2020, `datasets/`, `publicatie/`, webapplicatie, zoekfuncties en concordans zijn ongewijzigd. De Pages-workflow uploadt uitsluitend `dist/site`; `bronlijsten/1996-2012/v1/` hoort niet bij die build.
