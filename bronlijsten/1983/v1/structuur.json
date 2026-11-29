@@ -1,0 +1,4314 @@
+[
+  {
+    "id": "kop-00001",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "24 augustus 1983/nr. 4130I",
+    "pdf_pagina": 1,
+    "bbox": [
+      92.64,
+      170.6,
+      210.44,
+      183.86
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00002",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "7 november 1983/nr. 83-4072/3715",
+    "pdf_pagina": 1,
+    "bbox": [
+      92.64,
+      198.2,
+      242.36,
+      209.78
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00003",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "hoofdstuk 3.7. Gezondheidszorg, aangevuld met de in de bijlage bij deze beschikking opgenomen",
+    "pdf_pagina": 2,
+    "bbox": [
+      92.64,
+      143.72,
+      502.15,
+      155.3
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00004",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "6 maart 1948, nr. 56931, zoals deze laatstelijk bij beschikking van 20 oktober 1978, nr. CA 78/1415,",
+    "pdf_pagina": 3,
+    "bbox": [
+      92.64,
+      195.56,
+      510.08,
+      207.15
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00005",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "26 maart 1968, S.200 (Archiefbesluit), gebruik gemaakt moeten worden.",
+    "pdf_pagina": 3,
+    "bbox": [
+      92.63,
+      416.12,
+      395.59,
+      427.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00006",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  De organisatie en/of",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      216.36,
+      172.5,
+      225.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00007",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 5,
+    "bbox": [
+      425.64,
+      216.36,
+      446.57,
+      225.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00008",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Benoemingen in",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      351.24,
+      159.53,
+      360.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00009",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar na het verstrijken van",
+    "pdf_pagina": 5,
+    "bbox": [
+      425.64,
+      351.24,
+      520.26,
+      360.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00010",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Vergaderingen,",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      413.52,
+      156.66,
+      422.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00011",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 5,
+    "bbox": [
+      425.64,
+      413.52,
+      446.57,
+      422.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00012",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "hoofdstuk 3.1 \"Financiën\" onder categorie 4 \"Subsidies\".",
+    "pdf_pagina": 5,
+    "bbox": [
+      197.4,
+      517.32,
+      387.53,
+      526.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00013",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 5,
+    "bbox": [
+      425.63,
+      486.24,
+      446.57,
+      495.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00014",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Representatie.",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      558.84,
+      154.14,
+      568.19
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00015",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5.  Bemiddeling.",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      600.36,
+      148.74,
+      609.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00016",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "6.  Voorschriften.",
+    "pdf_pagina": 6,
+    "bbox": [
+      92.64,
+      65.88,
+      151.62,
+      75.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00017",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "7.  Bekendmakingen.",
+    "pdf_pagina": 6,
+    "bbox": [
+      92.64,
+      159.24,
+      165.42,
+      168.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00018",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 6,
+    "bbox": [
+      425.64,
+      159.24,
+      446.57,
+      168.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00019",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "8.  Vergunningen,",
+    "pdf_pagina": 6,
+    "bbox": [
+      92.64,
+      190.44,
+      154.13,
+      199.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00020",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar na vervallen van de",
+    "pdf_pagina": 6,
+    "bbox": [
+      425.64,
+      190.44,
+      514.01,
+      199.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00021",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar na afdoening.",
+    "pdf_pagina": 6,
+    "bbox": [
+      425.63,
+      263.04,
+      494.33,
+      272.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00022",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 6,
+    "bbox": [
+      425.63,
+      325.32,
+      446.57,
+      334.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00023",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 6,
+    "bbox": [
+      425.63,
+      335.76,
+      446.57,
+      345.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00024",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "9.  Opgaven,",
+    "pdf_pagina": 6,
+    "bbox": [
+      92.63,
+      533.04,
+      137.81,
+      542.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00025",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 6,
+    "bbox": [
+      425.63,
+      533.04,
+      446.57,
+      542.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00026",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 6,
+    "bbox": [
+      425.63,
+      574.56,
+      446.57,
+      583.91
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00027",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 6,
+    "bbox": [
+      425.64,
+      605.64,
+      446.58,
+      614.99
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00028",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 6,
+    "bbox": [
+      425.64,
+      636.72,
+      446.57,
+      646.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00029",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10. Inkomstenopgaven.",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      65.88,
+      172.98,
+      75.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00030",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar, mits de eventueel",
+    "pdf_pagina": 7,
+    "bbox": [
+      425.64,
+      65.88,
+      509.82,
+      75.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00031",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "11. Toezicht, controle,",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      107.4,
+      168.66,
+      116.75
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00032",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar na vervallen.",
+    "pdf_pagina": 7,
+    "bbox": [
+      425.64,
+      169.68,
+      491.45,
+      179.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00033",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar na afdoening.",
+    "pdf_pagina": 7,
+    "bbox": [
+      425.64,
+      180.0,
+      494.33,
+      189.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00034",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "12. Gegevens verwerkt in",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      211.2,
+      180.05,
+      220.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00035",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 7,
+    "bbox": [
+      425.64,
+      304.56,
+      446.57,
+      313.91
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00036",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 7,
+    "bbox": [
+      425.64,
+      315.0,
+      446.57,
+      324.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00037",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "13. Hulpadministraties.",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      335.76,
+      171.29,
+      345.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00038",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "14. Voor kennisgeving",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.63,
+      501.72,
+      169.13,
+      511.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00039",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 7,
+    "bbox": [
+      425.63,
+      501.72,
+      446.57,
+      511.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00040",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "15. Niet-doorgegane of",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.63,
+      543.24,
+      171.77,
+      552.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00041",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 7,
+    "bbox": [
+      425.63,
+      543.24,
+      446.57,
+      552.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00042",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "16. Bescheiden, ontstaan als",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      667.8,
+      191.34,
+      677.15
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00043",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "17. Tekeningen.",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.64,
+      270.84,
+      148.74,
+      280.19
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00044",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar na afdoening.",
+    "pdf_pagina": 8,
+    "bbox": [
+      425.64,
+      270.84,
+      498.53,
+      280.19
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00045",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "18. Dubbelen, afschriften,",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.64,
+      343.44,
+      180.41,
+      352.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00046",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 8,
+    "bbox": [
+      425.63,
+      343.44,
+      446.57,
+      352.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00047",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "19. Geleide-, overdrachts-,",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.63,
+      519.96,
+      183.77,
+      529.31
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00048",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "20. Offertes, aanbestedingen",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.63,
+      561.48,
+      191.69,
+      570.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00049",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "21. Oefeningen en",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.63,
+      634.08,
+      156.65,
+      643.43
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00050",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "22. Jaarstukken.",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.63,
+      675.6,
+      149.92,
+      684.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00051",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 8,
+    "bbox": [
+      425.62,
+      675.6,
+      446.56,
+      684.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00052",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 9,
+    "bbox": [
+      425.64,
+      65.88,
+      446.57,
+      75.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00053",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.1 \"Financiën\", categorie 5 \"Garanties\".",
+    "pdf_pagina": 9,
+    "bbox": [
+      197.4,
+      242.28,
+      333.53,
+      251.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00054",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "hoofdstuk 3.1 \"Financiën\", categorie 4 \"Subsidies\".",
+    "pdf_pagina": 9,
+    "bbox": [
+      197.4,
+      263.04,
+      368.33,
+      272.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00055",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 9,
+    "bbox": [
+      425.63,
+      180.0,
+      446.57,
+      189.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00056",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Algemeen financieel",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.64,
+      138.6,
+      172.98,
+      147.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00057",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      138.6,
+      379.02,
+      147.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00058",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Belastingen: Door de",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.64,
+      190.44,
+      175.5,
+      199.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00059",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      190.44,
+      379.02,
+      199.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00060",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      200.76,
+      379.02,
+      210.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00061",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      211.2,
+      379.02,
+      220.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00062",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      252.72,
+      379.02,
+      262.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00063",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      273.48,
+      379.02,
+      282.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00064",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Geldleningen,",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.64,
+      315.0,
+      151.62,
+      324.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00065",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      315.0,
+      379.02,
+      324.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00066",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      346.08,
+      379.01,
+      355.43
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00067",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      366.84,
+      379.01,
+      376.19
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00068",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      377.28,
+      379.01,
+      386.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00069",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Subsidies en",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.64,
+      408.36,
+      148.25,
+      417.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00070",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.08,
+      408.36,
+      379.01,
+      417.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00071",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.07,
+      512.16,
+      379.01,
+      521.51
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00072",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5.  Garanties.",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.63,
+      605.52,
+      139.97,
+      614.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00073",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.07,
+      605.52,
+      379.01,
+      614.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00074",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.07,
+      626.28,
+      379.01,
+      635.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00075",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "6.  Boekhoudkundige",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.63,
+      657.48,
+      165.41,
+      666.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00076",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 10,
+    "bbox": [
+      358.07,
+      657.48,
+      383.2,
+      666.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00077",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1. De verzamelstaten van de volgnummers der",
+    "pdf_pagina": 11,
+    "bbox": [
+      188.88,
+      148.92,
+      346.86,
+      158.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00078",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2. De grootboeken van inkomsten en uitgaven",
+    "pdf_pagina": 11,
+    "bbox": [
+      188.88,
+      221.52,
+      344.57,
+      230.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00079",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3. De staten en overzicht die in geval van",
+    "pdf_pagina": 11,
+    "bbox": [
+      188.88,
+      273.48,
+      328.61,
+      282.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00080",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4. De overige al of niet wettelijk voorgeschreven",
+    "pdf_pagina": 11,
+    "bbox": [
+      188.88,
+      315.0,
+      350.69,
+      324.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00081",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 11,
+    "bbox": [
+      358.08,
+      335.76,
+      379.01,
+      345.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00082",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 11,
+    "bbox": [
+      358.07,
+      377.28,
+      379.01,
+      386.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00083",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "7.  Verzekeringen.",
+    "pdf_pagina": 11,
+    "bbox": [
+      92.64,
+      408.36,
+      155.69,
+      417.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00084",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 11,
+    "bbox": [
+      358.07,
+      408.36,
+      379.01,
+      417.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00085",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 11,
+    "bbox": [
+      358.07,
+      449.88,
+      379.01,
+      459.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00086",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 11,
+    "bbox": [
+      358.07,
+      512.16,
+      379.01,
+      521.51
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00087",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 11,
+    "bbox": [
+      358.07,
+      532.92,
+      379.01,
+      542.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00088",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "8.  Declaraties.",
+    "pdf_pagina": 11,
+    "bbox": [
+      92.63,
+      553.68,
+      145.01,
+      563.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00089",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 11,
+    "bbox": [
+      358.07,
+      553.68,
+      379.01,
+      563.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00090",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "9.  Overige.",
+    "pdf_pagina": 11,
+    "bbox": [
+      92.63,
+      605.52,
+      133.73,
+      614.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00091",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 11,
+    "bbox": [
+      358.07,
+      605.52,
+      379.01,
+      614.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00092",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 11,
+    "bbox": [
+      358.07,
+      626.28,
+      379.01,
+      635.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00093",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Aanschaf.",
+    "pdf_pagina": 12,
+    "bbox": [
+      92.64,
+      164.52,
+      138.66,
+      173.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00094",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 12,
+    "bbox": [
+      358.08,
+      174.84,
+      379.02,
+      184.19
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00095",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 12,
+    "bbox": [
+      358.08,
+      185.28,
+      379.02,
+      194.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00096",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 12,
+    "bbox": [
+      358.08,
+      268.32,
+      379.01,
+      277.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00097",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "hoofdstuk 2 \"Algemene categorieën,",
+    "pdf_pagina": 12,
+    "bbox": [
+      393.0,
+      340.92,
+      516.05,
+      350.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00098",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Gebruik.",
+    "pdf_pagina": 12,
+    "bbox": [
+      92.64,
+      361.68,
+      133.73,
+      371.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00099",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 12,
+    "bbox": [
+      358.07,
+      361.68,
+      379.01,
+      371.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00100",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 12,
+    "bbox": [
+      358.07,
+      372.0,
+      379.01,
+      381.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00101",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Onderhoud, water- en",
+    "pdf_pagina": 12,
+    "bbox": [
+      92.63,
+      444.72,
+      178.25,
+      454.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00102",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 12,
+    "bbox": [
+      358.07,
+      455.04,
+      379.01,
+      464.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00103",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 12,
+    "bbox": [
+      358.07,
+      465.48,
+      379.01,
+      474.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00104",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Verkoop, inruil en",
+    "pdf_pagina": 12,
+    "bbox": [
+      92.63,
+      486.24,
+      163.73,
+      495.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00105",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 12,
+    "bbox": [
+      358.07,
+      486.24,
+      379.01,
+      495.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00106",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Verkrijging en verlies.",
+    "pdf_pagina": 13,
+    "bbox": [
+      92.64,
+      307.2,
+      177.18,
+      316.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00107",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 13,
+    "bbox": [
+      358.08,
+      307.2,
+      383.22,
+      316.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00108",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Stichting, aanleg,",
+    "pdf_pagina": 13,
+    "bbox": [
+      92.64,
+      390.24,
+      162.89,
+      399.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00109",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 13,
+    "bbox": [
+      358.07,
+      545.88,
+      383.21,
+      555.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00110",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 13,
+    "bbox": [
+      358.07,
+      639.24,
+      383.21,
+      648.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00111",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 13,
+    "bbox": [
+      358.07,
+      711.96,
+      383.21,
+      721.31
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00112",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Gebruik:",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      104.76,
+      133.74,
+      114.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00113",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 14,
+    "bbox": [
+      358.08,
+      104.76,
+      379.02,
+      114.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00114",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 14,
+    "bbox": [
+      358.08,
+      146.28,
+      379.02,
+      155.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00115",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Gewoon onderhoud,",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      219.0,
+      173.21,
+      228.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00116",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1. Jaarlijkse voorzieningen.",
+    "pdf_pagina": 14,
+    "bbox": [
+      188.88,
+      229.32,
+      281.69,
+      238.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00117",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2. Meerjaarlijkse voorzieningen: na vervallen.",
+    "pdf_pagina": 14,
+    "bbox": [
+      188.88,
+      239.76,
+      341.57,
+      249.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00118",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 14,
+    "bbox": [
+      358.08,
+      229.32,
+      379.01,
+      238.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00119",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 14,
+    "bbox": [
+      358.08,
+      239.76,
+      379.01,
+      249.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00120",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5.  Bewaking en",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      343.44,
+      148.13,
+      352.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00121",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 14,
+    "bbox": [
+      358.08,
+      343.44,
+      379.01,
+      352.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00122",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "6.  Exploitatie.",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      374.64,
+      142.01,
+      383.99
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00123",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 14,
+    "bbox": [
+      358.08,
+      374.64,
+      379.01,
+      383.99
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00124",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "7.  Verzekering.",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      395.4,
+      147.41,
+      404.75
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00125",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Individuele",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      488.76,
+      141.18,
+      498.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00126",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2 jaar",
+    "pdf_pagina": 14,
+    "bbox": [
+      348.12,
+      571.8,
+      369.05,
+      581.15
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00127",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 14,
+    "bbox": [
+      348.12,
+      592.56,
+      369.05,
+      601.91
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00128",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 14,
+    "bbox": [
+      348.11,
+      613.32,
+      373.13,
+      622.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00129",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Sollicitatiestukken.",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.63,
+      208.56,
+      167.09,
+      217.91
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00130",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Salarisadministratie.",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.63,
+      250.08,
+      172.97,
+      259.43
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00131",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 15,
+    "bbox": [
+      348.11,
+      250.08,
+      373.13,
+      259.43
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00132",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Dag- en",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.64,
+      343.44,
+      131.94,
+      352.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00133",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 15,
+    "bbox": [
+      348.12,
+      343.44,
+      369.06,
+      352.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00134",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 15,
+    "bbox": [
+      348.12,
+      416.16,
+      369.05,
+      425.51
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00135",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.1.  Justitiële",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.64,
+      457.68,
+      140.69,
+      467.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00136",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 15,
+    "bbox": [
+      348.11,
+      457.68,
+      369.05,
+      467.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00137",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 15,
+    "bbox": [
+      348.11,
+      530.28,
+      369.05,
+      539.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00138",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 15,
+    "bbox": [
+      348.11,
+      602.88,
+      369.05,
+      612.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00139",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 15,
+    "bbox": [
+      348.11,
+      654.84,
+      373.13,
+      664.19
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00140",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "20 jaar",
+    "pdf_pagina": 15,
+    "bbox": [
+      348.11,
+      675.6,
+      373.13,
+      684.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00141",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.2.  Overige",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.63,
+      696.36,
+      137.81,
+      705.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00142",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 15,
+    "bbox": [
+      348.11,
+      696.36,
+      369.05,
+      705.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00143",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Opsporing en bewaring",
+    "pdf_pagina": 16,
+    "bbox": [
+      92.64,
+      64.68,
+      182.82,
+      74.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00144",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 16,
+    "bbox": [
+      348.12,
+      64.68,
+      369.06,
+      74.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00145",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 16,
+    "bbox": [
+      348.12,
+      95.76,
+      369.06,
+      105.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00146",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      65.88,
+      369.06,
+      75.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00147",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      86.64,
+      369.06,
+      95.99
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00148",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Hulpmiddelen ter",
+    "pdf_pagina": 17,
+    "bbox": [
+      92.64,
+      117.84,
+      162.06,
+      127.19
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00149",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      117.84,
+      369.06,
+      127.19
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00150",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      159.24,
+      373.14,
+      168.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00151",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      169.68,
+      369.06,
+      179.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00152",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      190.44,
+      373.13,
+      199.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00153",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      231.96,
+      369.05,
+      241.31
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00154",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      263.04,
+      369.05,
+      272.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00155",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.11,
+      283.8,
+      369.05,
+      293.15
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00156",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5.  Verkeersveiligheid.",
+    "pdf_pagina": 17,
+    "bbox": [
+      92.63,
+      315.0,
+      168.77,
+      324.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00157",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.11,
+      315.0,
+      369.05,
+      324.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00158",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "6.  Toezicht op",
+    "pdf_pagina": 17,
+    "bbox": [
+      92.63,
+      356.52,
+      144.05,
+      365.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00159",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.11,
+      356.52,
+      373.13,
+      365.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00160",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Burgerlijke stand.",
+    "pdf_pagina": 17,
+    "bbox": [
+      92.64,
+      460.2,
+      163.38,
+      469.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00161",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      460.2,
+      369.06,
+      469.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00162",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.12,
+      522.48,
+      369.05,
+      531.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00163",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 17,
+    "bbox": [
+      348.11,
+      678.12,
+      369.05,
+      687.47
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00164",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.12,
+      73.68,
+      369.06,
+      83.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00165",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Bevolking.",
+    "pdf_pagina": 18,
+    "bbox": [
+      92.64,
+      146.28,
+      139.97,
+      155.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00166",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "31 maart 1936, S 342):",
+    "pdf_pagina": 18,
+    "bbox": [
+      188.64,
+      187.8,
+      267.77,
+      197.15
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00167",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.12,
+      146.28,
+      369.05,
+      155.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00168",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.12,
+      208.56,
+      369.05,
+      217.91
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00169",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.12,
+      229.32,
+      369.05,
+      238.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00170",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.11,
+      395.4,
+      369.05,
+      404.75
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00171",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.11,
+      447.24,
+      369.04,
+      456.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00172",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Nationaliteit.",
+    "pdf_pagina": 18,
+    "bbox": [
+      92.63,
+      509.52,
+      146.68,
+      518.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00173",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.11,
+      509.52,
+      369.04,
+      518.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00174",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.1,
+      602.88,
+      369.04,
+      612.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00175",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.1,
+      613.32,
+      373.12,
+      622.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00176",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Paspoorten,",
+    "pdf_pagina": 18,
+    "bbox": [
+      92.62,
+      634.08,
+      145.72,
+      643.43
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00177",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.1,
+      644.4,
+      369.04,
+      653.75
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00178",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.1,
+      665.16,
+      369.04,
+      674.51
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00179",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.1,
+      675.6,
+      369.04,
+      684.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00180",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "6 mnd.",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.1,
+      685.92,
+      373.24,
+      695.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00181",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5.  Volkstelling.",
+    "pdf_pagina": 18,
+    "bbox": [
+      92.62,
+      706.68,
+      145.36,
+      716.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00182",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 18,
+    "bbox": [
+      348.1,
+      706.68,
+      369.04,
+      716.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00183",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "6.  Straatnaamgeving.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      73.68,
+      168.3,
+      83.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00184",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 19,
+    "bbox": [
+      348.12,
+      73.68,
+      369.06,
+      83.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00185",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "7.  Huisnummering.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      104.76,
+      160.02,
+      114.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00186",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 19,
+    "bbox": [
+      348.12,
+      104.76,
+      369.06,
+      114.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00187",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "8.  Landsverdediging.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      146.28,
+      166.74,
+      155.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00188",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  De voorbereiding tot de vervulling en de",
+    "pdf_pagina": 19,
+    "bbox": [
+      188.64,
+      177.48,
+      334.26,
+      186.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00189",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 19,
+    "bbox": [
+      348.12,
+      177.48,
+      369.06,
+      186.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00190",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  De vergoedingen wegens dienstplicht,",
+    "pdf_pagina": 19,
+    "bbox": [
+      188.64,
+      198.24,
+      328.38,
+      207.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00191",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 19,
+    "bbox": [
+      348.12,
+      198.24,
+      369.06,
+      207.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00192",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  De militaire vorderingen, waaronder de",
+    "pdf_pagina": 19,
+    "bbox": [
+      188.64,
+      229.32,
+      330.77,
+      238.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00193",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 19,
+    "bbox": [
+      348.12,
+      229.32,
+      369.05,
+      238.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00194",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  De vergoedingen wegens militaire",
+    "pdf_pagina": 19,
+    "bbox": [
+      188.64,
+      260.52,
+      314.57,
+      269.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00195",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 19,
+    "bbox": [
+      348.12,
+      260.52,
+      369.06,
+      269.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00196",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "26 maart 1968, S 200 (Archiefbesluit)",
+    "pdf_pagina": 19,
+    "bbox": [
+      394.2,
+      239.76,
+      520.97,
+      249.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00197",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "9.  Verkiezingen en",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      291.6,
+      159.06,
+      300.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00198",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 19,
+    "bbox": [
+      348.12,
+      291.6,
+      369.06,
+      300.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00199",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 19,
+    "bbox": [
+      348.11,
+      488.76,
+      369.05,
+      498.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00200",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10. Inentingen.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.63,
+      519.96,
+      144.53,
+      529.31
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00201",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "11. Leerplicht.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.63,
+      540.72,
+      142.01,
+      550.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00202",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "12. Vreemdelingenwet.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.63,
+      561.48,
+      171.65,
+      570.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00203",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Gezondheidszorg ten",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      644.4,
+      176.58,
+      653.75
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00204",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 19,
+    "bbox": [
+      348.12,
+      644.4,
+      369.06,
+      653.75
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00205",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Gezondheidszorg ten",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      685.92,
+      176.57,
+      695.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00206",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "hoofdstuk 3.11. Onderwijs,",
+    "pdf_pagina": 19,
+    "bbox": [
+      394.2,
+      706.68,
+      485.45,
+      716.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00207",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 20,
+    "bbox": [
+      348.12,
+      52.92,
+      369.06,
+      62.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00208",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 20,
+    "bbox": [
+      348.12,
+      73.68,
+      369.05,
+      83.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00209",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  volwassenen",
+    "pdf_pagina": 21,
+    "bbox": [
+      188.64,
+      76.32,
+      244.74,
+      85.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00210",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      76.32,
+      369.06,
+      85.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00211",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  minderjarigen: na het bereiken van hun",
+    "pdf_pagina": 21,
+    "bbox": [
+      188.64,
+      86.64,
+      331.74,
+      95.99
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00212",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      86.64,
+      369.06,
+      95.99
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00213",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  volwassenen",
+    "pdf_pagina": 21,
+    "bbox": [
+      188.64,
+      148.92,
+      244.74,
+      158.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00214",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      148.92,
+      373.14,
+      158.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00215",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  minderjarigen: na het bereiken van hun",
+    "pdf_pagina": 21,
+    "bbox": [
+      188.64,
+      169.68,
+      331.74,
+      179.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00216",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      159.24,
+      373.14,
+      168.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00217",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "110 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      190.44,
+      377.46,
+      199.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00218",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      231.96,
+      369.05,
+      241.31
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00219",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      263.04,
+      369.05,
+      272.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00220",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Besmettelijke ziekten.",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.64,
+      304.56,
+      177.89,
+      313.91
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00221",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      304.56,
+      369.05,
+      313.91
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00222",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Ambulancevervoer.",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.64,
+      356.52,
+      169.97,
+      365.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00223",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.11,
+      356.52,
+      373.13,
+      365.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00224",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.11,
+      377.28,
+      369.05,
+      386.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00225",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5.  Lijkbezorging.",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.63,
+      398.04,
+      151.49,
+      407.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00226",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.11,
+      398.04,
+      369.05,
+      407.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00227",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.11,
+      408.36,
+      369.05,
+      417.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00228",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "6.  Levensmiddelen en",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.63,
+      439.44,
+      170.33,
+      448.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00229",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.11,
+      439.44,
+      369.05,
+      448.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00230",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Regeling.",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.64,
+      556.2,
+      136.98,
+      565.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00231",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      556.2,
+      369.06,
+      565.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00232",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar na",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      576.96,
+      379.49,
+      586.31
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00233",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      618.48,
+      369.05,
+      627.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00234",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Stichting (bouw en",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.64,
+      660.0,
+      166.85,
+      669.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00235",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 21,
+    "bbox": [
+      348.12,
+      660.0,
+      369.05,
+      669.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00236",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      128.16,
+      373.13,
+      137.51
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00237",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      159.24,
+      369.05,
+      168.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00238",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      169.68,
+      369.05,
+      179.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00239",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      190.44,
+      369.05,
+      199.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00240",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Toezicht.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      221.52,
+      135.77,
+      230.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00241",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Financiering,",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.63,
+      252.72,
+      148.25,
+      262.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00242",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5.  Woningwetwoningen.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.63,
+      325.32,
+      176.57,
+      334.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00243",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.11,
+      325.32,
+      369.05,
+      334.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00244",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.1 \"Financiën\" en 3.3",
+    "pdf_pagina": 22,
+    "bbox": [
+      394.19,
+      346.08,
+      469.85,
+      355.43
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00245",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.11,
+      377.28,
+      373.13,
+      386.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00246",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.11,
+      398.04,
+      369.05,
+      407.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00247",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.11,
+      408.36,
+      373.13,
+      417.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00248",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Leiding- en",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      530.28,
+      142.38,
+      539.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00249",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Aanleg, gebruik en verwijdering: na",
+    "pdf_pagina": 22,
+    "bbox": [
+      188.64,
+      540.72,
+      318.78,
+      550.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00250",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      540.72,
+      369.06,
+      550.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00251",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Bewaking, controle, meting en onderhoud",
+    "pdf_pagina": 22,
+    "bbox": [
+      188.64,
+      561.48,
+      339.9,
+      570.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00252",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      561.48,
+      369.06,
+      570.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00253",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Aansluitingen.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      582.24,
+      152.46,
+      591.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00254",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      582.24,
+      369.06,
+      591.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00255",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      602.88,
+      373.14,
+      612.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00256",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      613.32,
+      369.06,
+      622.67
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00257",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Producten.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      634.08,
+      141.66,
+      643.43
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00258",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.1.  Verkrijging.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      644.4,
+      149.21,
+      653.75
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00259",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      644.4,
+      373.13,
+      653.75
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00260",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      665.16,
+      369.05,
+      674.51
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00261",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.2.  Behandeling.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      685.92,
+      155.45,
+      695.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00262",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 22,
+    "bbox": [
+      348.12,
+      685.92,
+      369.05,
+      695.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00263",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.3.  Levering.",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      65.88,
+      142.5,
+      75.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00264",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 23,
+    "bbox": [
+      348.12,
+      65.88,
+      369.06,
+      75.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00265",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "hoofdstuk 2 \"Algemene categorieën\"",
+    "pdf_pagina": 23,
+    "bbox": [
+      394.2,
+      148.92,
+      517.85,
+      158.27
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00266",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Verhuur van apparaten.",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      180.0,
+      182.09,
+      189.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00267",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5.  Installateurs en fitters.",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      211.2,
+      178.86,
+      220.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00268",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 23,
+    "bbox": [
+      348.12,
+      211.2,
+      369.06,
+      220.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00269",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Bijstand, hulpverlening. Bescheiden betreffende de individuele",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      294.24,
+      318.42,
+      303.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00270",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 23,
+    "bbox": [
+      348.12,
+      315.0,
+      369.06,
+      324.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00271",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "hoofdstuk 2 \"Algemene categorieën\",",
+    "pdf_pagina": 23,
+    "bbox": [
+      394.19,
+      429.12,
+      519.89,
+      438.47
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00272",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  Organisatie van",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      553.68,
+      157.86,
+      563.03
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00273",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 23,
+    "bbox": [
+      348.12,
+      564.0,
+      369.06,
+      573.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00274",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 23,
+    "bbox": [
+      348.12,
+      574.44,
+      369.06,
+      583.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00275",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 23,
+    "bbox": [
+      348.12,
+      605.52,
+      369.06,
+      614.87
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00276",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 23,
+    "bbox": [
+      348.12,
+      615.96,
+      369.05,
+      625.31
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00277",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  Financiële",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      647.04,
+      139.49,
+      656.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00278",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.12,
+      177.48,
+      373.13,
+      186.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00279",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.12,
+      198.24,
+      373.13,
+      207.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00280",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.12,
+      219.0,
+      369.05,
+      228.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00281",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      291.6,
+      369.05,
+      300.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00282",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3.  Leerlingenadministratie",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      333.12,
+      183.05,
+      342.47
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00283",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      333.12,
+      369.05,
+      342.47
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00284",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      405.72,
+      369.05,
+      415.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00285",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      416.16,
+      369.05,
+      425.51
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00286",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      426.48,
+      369.05,
+      435.83
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00287",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "4.  Onderwijsresultaten",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      468.0,
+      171.65,
+      477.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00288",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "3 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      468.0,
+      369.05,
+      477.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00289",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "10 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      519.96,
+      373.13,
+      529.31
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00290",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "50 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      530.28,
+      373.13,
+      539.63
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00291",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5.  Leerplicht.",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      551.04,
+      139.96,
+      560.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00292",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      551.04,
+      369.04,
+      560.39
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00293",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      571.8,
+      369.04,
+      581.15
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00294",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 24,
+    "bbox": [
+      348.11,
+      582.24,
+      369.04,
+      591.59
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00295",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "6.  Schoolgebouwen en –",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      602.88,
+      177.46,
+      612.23
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00296",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "7.  Personeel.",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      665.16,
+      141.16,
+      674.51
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00297",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "hoofdstuk 2 \"Algemene categorieën\",",
+    "pdf_pagina": 25,
+    "bbox": [
+      394.2,
+      63.36,
+      519.9,
+      72.71
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00298",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "8.  Schoolgelden.",
+    "pdf_pagina": 25,
+    "bbox": [
+      92.64,
+      94.44,
+      152.94,
+      103.79
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00299",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 25,
+    "bbox": [
+      348.12,
+      208.56,
+      369.06,
+      217.91
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00300",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "hoofdstuk 2 \"Algemene categorieën\".",
+    "pdf_pagina": 25,
+    "bbox": [
+      394.2,
+      239.76,
+      517.85,
+      249.11
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00301",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 25,
+    "bbox": [
+      348.12,
+      291.6,
+      369.06,
+      300.95
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00302",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1.  vallende onder de werking van het",
+    "pdf_pagina": 25,
+    "bbox": [
+      188.64,
+      333.12,
+      315.9,
+      342.47
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00303",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "2.  overige noodwachters: na beëindiging van",
+    "pdf_pagina": 25,
+    "bbox": [
+      188.64,
+      364.2,
+      342.3,
+      373.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00304",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "1 jaar",
+    "pdf_pagina": 25,
+    "bbox": [
+      348.12,
+      364.2,
+      369.05,
+      373.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00305",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 25,
+    "bbox": [
+      348.12,
+      468.0,
+      369.06,
+      477.35
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00306",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 25,
+    "bbox": [
+      348.12,
+      499.2,
+      369.05,
+      508.55
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00307",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 25,
+    "bbox": [
+      348.12,
+      519.96,
+      369.05,
+      529.31
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "kop-00308",
+    "type": "mogelijke_bronkop",
+    "letterlijke_tekst": "5 jaar",
+    "pdf_pagina": 25,
+    "bbox": [
+      348.12,
+      540.72,
+      369.05,
+      550.07
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  }
+]

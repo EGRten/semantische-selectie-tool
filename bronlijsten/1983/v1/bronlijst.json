@@ -1,0 +1,25 @@
+{
+  "bron_id": "1983",
+  "oorspronkelijke_bestandsnaam": "Vernietigingslijst 1983.pdf",
+  "opgegeven_bestandsnaam": "Vernietigingslijst 1983.pdf",
+  "sha256_pdf": "9941712959c3d7df23db7fe6ef27219bc1bb55fec0073a1324a2bae04c49a29a",
+  "bestandsgrootte_bytes": 184613,
+  "pdf_paginas": 25,
+  "titel_letterlijke_bronregel": "LIJST VAN VOOR VERNIETIGING IN AANMERKING",
+  "jaargang": "1983",
+  "vaststelling_en_publicatie": "NEDERLANDSE STAATSCOURANT \n \n \n     DINSDAG 20 DECEMBER 1983 – Nr. 247 \n \nWELZIJN, VOLKSGEZONDHEID EN CULTUUR \n \n \nLIJST VAN VOOR VERNIETIGING IN AANMERKING \nKOMENDE STUKKEN IN GEMEENTEARCHIEVEN \n \n24 augustus 1983/nr. 4130I  \nDirectie Musea, Monumenten en Archieven, Afd. Archieven \n7 november 1983/nr. 83-4072/3715 \nDirectie Overheidsorganisaties en Automatisering \n \n \nDe minister van welzijn, volksgezondheid en cultuur en de minister van binnenlandse zaken; \n \ngelet op artikel 3, eerste en derde lid, onder e, van het Archiefbesluit; \n \nde Archiefraad gehoord (advies van 30 mei 1983, nr. 260); \n \n \nBESLUITEN: \n \n \nArtikel I \nDe bij beschikking van de ministers van binnenlandse zaken en van onderwijs, kunsten en \nwetenschappen van 14 januari 1948, nr. 11995, Afdeling B.B., Bureau Bestuurszaken, en 6 maart \n1948, nr. 56931, Afdeling O.K.N., vastgestelde lijst, houdende opgaaf van voor vernietiging in \naanmerking komende stukken in de gemeentearchieven dagtekenende van ná 1850*, wordt \ningetrokken. \n \nArtikel II \nVastgesteld wordt de bij deze beschikking in de bijlage opgenomen lijst van voor vernietiging in \naanmerking komende bescheiden uit de archieven van gemeentelijke en intergem",
+  "toepassingsbereik": null,
+  "technische_extractieversie": "v1.0; PyMuPDF 1.26.6",
+  "bestanden": [
+    "structuur.json",
+    "voorschriften.json",
+    "bepalingen.json",
+    "bronlocaties.json",
+    "extractie.json",
+    "manifest.json"
+  ],
+  "bronstatus_1985": {
+    "pdf_pagina": 2,
+    "beschrijving": "Afzonderlijke vermelding van de aanvulling 1985 op hoofdstuk 3.7 Gezondheidszorg; zie letterlijke passage in bepalingen.json."
+  }
+}

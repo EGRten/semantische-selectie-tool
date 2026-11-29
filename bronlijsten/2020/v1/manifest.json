@@ -1,0 +1,33 @@
+{
+  "versie": "v1",
+  "bron_id": "2020",
+  "sha256_pdf": "c72c5ab1ab32fcb54466a9c3fad186eefbbf0c250f9fdada2c446e3c220b24bf",
+  "extractiedatum": "2026-11-29",
+  "scripts": [
+    "bronlijsten/scripts/genereer.py",
+    "bronlijsten/scripts/extract_tables.py"
+  ],
+  "aantallen": {
+    "pdf_paginas": 113,
+    "resultaat_of_fragmentrecords": 346,
+    "geometrisch_herkende_resultaatcodes": 346,
+    "structuurfragmenten": 346,
+    "bronlocaties": 459,
+    "verificatiemeldingen": 1
+  },
+  "validatiestatus": "technische extractie; inhoudelijke volledigheid en tabelsegmentatie niet volledig geverifieerd",
+  "bekende_extractiebeperkingen": [
+    {
+      "pdf_pagina": 2,
+      "reden": "Geen bruikbare tekstlaag op deze pagina; visuele controle vereist."
+    }
+  ],
+  "bestanden_sha256": {
+    "bronlijst.json": "30abc3f6a65341d2680df43aee4e826d3495e86d73cd0f05b12ea4bfde1c028c",
+    "structuur.json": "2a7f98c5ddfa7abc0f16b216c899a5f691159f371d24221ae44a5cdb4fd80e72",
+    "voorschriften.json": "55ccfd8f565b148ec2b3d6983dfe0d723be8a45d3f67675bc2adc9f9c15ca42f",
+    "bepalingen.json": "dbccf2296986f202629bd22245facda4804cd451791cdbcf966dcff6bd1bf69d",
+    "bronlocaties.json": "c6117af6c77f77f4e780c4f2c0a5b30b7fe79b9952b6608571e5bee84cfe2d06",
+    "extractie.json": "3de0735d943575b13f998acbedb344fcc068717ce2ee1f5d2cac1071449eb322"
+  }
+}

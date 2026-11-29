@@ -1,0 +1,21 @@
+{
+  "bron_id": "2017",
+  "oorspronkelijke_bestandsnaam": "Selectielijst 2017.pdf",
+  "opgegeven_bestandsnaam": "Selectielijst 2017.pdf",
+  "sha256_pdf": "7398d4e499079ea6b988572fc6a80af33ff9e47cb6ae2f69ecc5a264741b7689",
+  "bestandsgrootte_bytes": 1087005,
+  "pdf_paginas": 101,
+  "titel_letterlijke_bronregel": "Selectielijst gemeenten en",
+  "jaargang": "2017",
+  "vaststelling_en_publicatie": "Selectielijst gemeenten en \nintergemeentelijke organen 2017\nVASTGESTELD STAATSCOURANT 38013, 6 JULI 2017\n",
+  "toepassingsbereik": null,
+  "technische_extractieversie": "v1.0; PyMuPDF 1.26.6",
+  "bestanden": [
+    "structuur.json",
+    "voorschriften.json",
+    "bepalingen.json",
+    "bronlocaties.json",
+    "extractie.json",
+    "manifest.json"
+  ]
+}

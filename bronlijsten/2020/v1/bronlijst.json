@@ -1,0 +1,25 @@
+{
+  "bron_id": "2020",
+  "oorspronkelijke_bestandsnaam": "Selectielijst 2020.pdf",
+  "opgegeven_bestandsnaam": "Selectielijst 2020.pdf",
+  "sha256_pdf": "c72c5ab1ab32fcb54466a9c3fad186eefbbf0c250f9fdada2c446e3c220b24bf",
+  "bestandsgrootte_bytes": 869069,
+  "pdf_paginas": 113,
+  "titel_letterlijke_bronregel": "Selectielijst gemeenten en",
+  "jaargang": "2020",
+  "vaststelling_en_publicatie": "Selectielijst gemeenten en \nintergemeentelijke organen 2020\nVASTGESTELD STAATSCOURANT 11143, 26 februari 2020.\n",
+  "toepassingsbereik": null,
+  "technische_extractieversie": "v1.0; PyMuPDF 1.26.6",
+  "bestanden": [
+    "structuur.json",
+    "voorschriften.json",
+    "bepalingen.json",
+    "bronlocaties.json",
+    "extractie.json",
+    "manifest.json"
+  ],
+  "bijlage_8": {
+    "status": "Paginabron behouden; exacte bijlagegrenzen nog te verifiëren",
+    "mogelijke_paginas": "zie bepalingen.json"
+  }
+}
