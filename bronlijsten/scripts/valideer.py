@@ -15,6 +15,7 @@ def read(path): return json.loads(path.read_text(encoding='utf-8'))
 def main():
  p=argparse.ArgumentParser();p.add_argument('--map',type=Path,default=Path('bronlijsten'))
  p.add_argument('--pdf-map',type=Path,help='Controleer ook alle woorden van de 2017/2020-tabelrijen tegen de originele PDF')
+ p.add_argument('--pdf-1996',type=Path,help='Controleer de definitieve 1996/2012-extractie rechtstreeks tegen de PDF')
  a=p.parse_args()
  for sid,(_,expected,pages) in SOURCES.items():
   root=a.map/sid/'v1';m=read(root/'manifest.json');assert m['sha256_pdf']==expected
@@ -38,6 +39,32 @@ def main():
     assert all(doc[i].get_text('text',sort=False)==row['letterlijke_extractie']
                for i,row in enumerate(b['letterlijke_paginaextractie'])),(sid,'paginadekking')
    print(f'{sid}: 25 pagina’s, 94 categorieën, 232 tabelrijen en hashes geldig')
+   continue
+  if sid=='1996-2012' and m.get('validatiestatus')=='definitieve_machineleesbare_bronrepresentatie_met_geregistreerde_onzekerheden':
+   for name,h in m['bestanden_sha256'].items(): assert sha(root/name)==h,(sid,name)
+   b=read(root/'bronlijst.json');v=read(root/'voorschriften.json');provisions=read(root/'bepalingen.json')
+   assert b['sha256_pdf']==expected and b['pdf_paginas']==pages==120
+   page_rows=b['letterlijke_paginaextractie']
+   assert [x['pdf_pagina'] for x in page_rows]==list(range(1,121))
+   assert len(v)==m['aantallen']['categorieen']
+   ids=[x['id'] for x in v];assert len(ids)==len(set(ids))
+   assert all(x['bronlocatie']['pdf_paginas'] and x['categorie_letterlijk'] for x in v)
+   rows=[r for category in v for r in category['tabelrijen']]
+   assert len(rows)==m['aantallen']['afzonderlijke_voorschriften']
+   assert len({r['id'] for r in rows})==len(rows)
+   assert all(r['termijn_letterlijk'] and r['waardering'] in ('bewaren','vernietigen') for r in rows)
+   assert all(r['bronlocatie']['pdf_paginas'] and r['termijn_bronlocatie']['regels'] for r in rows)
+   assert sum(r['waardering']=='bewaren' for r in rows)==m['aantallen']['waardering_bewaren']
+   assert sum(r['waardering']=='vernietigen' for r in rows)==m['aantallen']['waardering_vernietigen']
+   assert sum(r['segmentatiestatus']!='visueel_gecontroleerd' for r in rows)==m['aantallen']['onzekere_rijafbakeningen']
+   assert sum('onafgebakend_fragment' in x for x in v)==m['aantallen']['onafgebakende_bronfragmenten']
+   assert all(1<=page<=120 for x in v for page in x['bronlocatie']['pdf_paginas'])
+   assert all(1<=page<=120 for x in provisions for page in x['bronlocatie'].get('pdf_paginas',[x['pdf_pagina']]))
+   if a.pdf_1996:
+    assert sha(a.pdf_1996)==expected,(sid,'pdf-hash')
+    doc=fitz.open(a.pdf_1996);assert len(doc)==120
+    assert all(doc[i].get_text('text',sort=False)==page_rows[i]['letterlijke_extractie'] for i in range(120)),(sid,'paginadekking')
+   print(f'{sid}: 120 pagina’s, {len(v)} categorieën, {len(rows)} tabelrijen en hashes geldig')
    continue
   schema_root=Path(__file__).resolve().parents[1]/'schemas'
   for name in ('bronlijst','structuur','voorschriften','bepalingen','bronlocaties','extractie','manifest'):
