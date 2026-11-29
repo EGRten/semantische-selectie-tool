@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Technische bronpakketbasis v1",
+  "type": "object",
+  "required": ["bron_id", "sha256_pdf", "pdf_paginas"],
+  "properties": {
+    "bron_id": {"enum": ["1983", "1996-2012", "2017", "2020"]},
+    "sha256_pdf": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "pdf_paginas": {"type": "integer", "minimum": 1}
+  }
+}
