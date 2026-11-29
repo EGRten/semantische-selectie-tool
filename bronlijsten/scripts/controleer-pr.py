@@ -5,7 +5,7 @@ import sys
 base,head=sys.argv[1:3]
 def files(commit):
  raw=subprocess.check_output(['git','ls-tree','-r','--name-only',commit,'--','bronlijsten']).decode()
- return {p for p in raw.splitlines() if '/v1/' in p and p.endswith('.json')}
+ return {p for p in raw.splitlines() if '/v1/' in p}
 previous=files(base)
 if not previous:
  print('Nog geen geaccepteerde v1 in de basiscommit; eerste toevoeging toegestaan.')

@@ -1,25 +1,62 @@
 #!/usr/bin/env python3
 """Controleer interne hashes, pagina's, ID's en bronlocaties van v1."""
 import argparse
+from collections import Counter
 import hashlib
 import json
 from pathlib import Path
+import re
+import fitz
+from jsonschema import Draft202012Validator
 from genereer import SOURCES
 
 def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 def read(path): return json.loads(path.read_text(encoding='utf-8'))
 def main():
- p=argparse.ArgumentParser();p.add_argument('--map',type=Path,default=Path('bronlijsten'));a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--map',type=Path,default=Path('bronlijsten'))
+ p.add_argument('--pdf-map',type=Path,help='Controleer ook alle woorden van de 2017/2020-tabelrijen tegen de originele PDF')
+ a=p.parse_args()
  for sid,(_,expected,pages) in SOURCES.items():
   root=a.map/sid/'v1';m=read(root/'manifest.json');assert m['sha256_pdf']==expected
+  schema_root=Path(__file__).resolve().parents[1]/'schemas'
+  for name in ('bronlijst','structuur','voorschriften','bepalingen','bronlocaties','extractie','manifest'):
+   schema_name='bronpakket' if name=='bronlijst' else name
+   validator=Draft202012Validator(read(schema_root/f'{schema_name}.schema.json'))
+   validator.validate(read(root/f'{name}.json'))
   for name,h in m['bestanden_sha256'].items(): assert sha(root/name)==h,(sid,name)
   e=read(root/'extractie.json');v=read(root/'voorschriften.json');l=read(root/'bronlocaties.json')
   assert len(e)==pages and [x['pdf_pagina'] for x in e]==list(range(1,pages+1))
+  for page in e:
+   for image in page['afbeeldingen']:
+    image_file=image['bestand']
+    assert image_file in m['bestanden_sha256']
+    assert sha(root/image_file)==image['sha256']
   ids=[x['id'] for x in v];assert len(ids)==len(set(ids))
   linked={x['record_id'] for x in l};assert set(ids)<=linked
   assert all(1<=x['pdf_pagina']<=pages for x in l)
   if sid in ('2017','2020'):
    codes=[x['officiele_code'] for x in v];assert len(codes)==len(set(codes)) and all(codes)
   else:assert all(x['officiele_code'] is None for x in v)
+  if a.pdf_map:
+   name,_,_=SOURCES[sid];pdf=a.pdf_map/name
+   assert sha(pdf)==expected,(sid,'pdf-hash')
+   doc=fitz.open(pdf);assert len(doc)==pages
+   # Ruwe paginabron mag geen tekst verliezen: exact dezelfde extractiemethode.
+   assert all(doc[i].get_text('text',sort=False)==row['ruwe_tekst'] for i,row in enumerate(e)),(sid,'paginadekking')
+   if sid in ('2017','2020'):
+    matched=0
+    for row in v:
+     b=row['bbox'];page=doc[row['pdf_pagina']-1]
+     pdf_words=[word[4] for word in page.get_text('words')
+                if b[0]<=word[0]<b[2] and b[1]<=word[1]<b[3]]
+     record_words=re.findall(r'\S+',' '.join(value or '' for value in row['velden'].values()))
+     assert Counter(pdf_words)==Counter(record_words),(sid,row['officiele_code'],'tabelwoorden')
+     matched+=len(pdf_words)
+    print(f'{sid}: {matched} tabelwoorden zonder verlies gekoppeld aan {len(v)} resultaatrijen')
+   if sid=='1983':
+    passage=next(x for x in read(root/'bepalingen.json') if x['id']=='aanvulling-1985-3-7-punten-3-6')
+    assert all(fragment in passage['letterlijke_extracted_tekst'] for fragment in
+               ('3.  Besmettelijke ziekten.','4.  Ambulancevervoer.','5.  Lijkbezorging.','6.  Levensmiddelen'))
+    assert '3.8.' not in passage['letterlijke_extracted_tekst']
   print(f'{sid}: {pages} pagina’s, {len(v)} records/fragmenten, hashes en verwijzingen geldig')
 if __name__=='__main__':main()
