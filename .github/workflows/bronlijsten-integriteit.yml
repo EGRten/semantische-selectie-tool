@@ -1,0 +1,22 @@
+name: Bronlijsten integriteit
+on:
+  pull_request_target:
+    paths:
+      - 'bronlijsten/**'
+permissions:
+  contents: read
+jobs:
+  bevroren-bestanden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Controleer bestaande bronpakketten tegen main
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch --no-tags origin "$HEAD_SHA"
+          python bronlijsten/scripts/controleer-pr.py "$BASE_SHA" "$HEAD_SHA"
