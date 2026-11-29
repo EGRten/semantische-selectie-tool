@@ -9,18 +9,14 @@
   ],
   "aantallen": {
     "pdf_paginas": 25,
-    "resultaat_of_fragmentrecords": 279,
+    "resultaat_of_fragmentrecords": 370,
     "geometrisch_herkende_resultaatcodes": 0,
-    "structuurfragmenten": 308,
-    "bronlocaties": 304,
-    "verificatiemeldingen": 22
+    "structuurfragmenten": 328,
+    "bronlocaties": 416,
+    "verificatiemeldingen": 21
   },
   "validatiestatus": "technische extractie; inhoudelijke volledigheid en tabelsegmentatie niet volledig geverifieerd",
   "bekende_extractiebeperkingen": [
-    {
-      "pdf_pagina": 4,
-      "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
-    },
     {
       "pdf_pagina": 5,
       "reden": "Gedeelde of doorlopende tabelcellen: voorschriftsegmentatie niet volledig visueel geverifieerd."
@@ -107,11 +103,11 @@
     }
   ],
   "bestanden_sha256": {
-    "bronlijst.json": "72395842eba76d324a2b771e51d8d50fe451a4c3fa655bf9a747922ef76dee95",
-    "structuur.json": "55668a14e160473920c67237a2ebd07af1f89f1e8ecfc289fdec0cd2885bcfad",
-    "voorschriften.json": "352ae8687bceda04a80edf38ee6c1bf434536423b87d6796a3a895ac26dd552b",
-    "bepalingen.json": "28833b9db0045a31debb788d7e1a3409c99d5da35dbe39733e53078df00f2ac7",
-    "bronlocaties.json": "083890e291fd5282e1430ece62788b337203a83fe62da4e7677b76bb842f08b0",
-    "extractie.json": "c5eb453971af198afc517f6d1a6b78f9b9b5ca53e689c7ee15032a4a182ec395"
+    "bronlijst.json": "cec56836a20746bc80c0d77e0b7c187554e9a5c21e7608fd8149399db9e8ebc0",
+    "structuur.json": "0598f6808cdcbb7c7dbf33cc3b43bbac4d7deca74861739ed3a26819829ae79e",
+    "voorschriften.json": "a6945567f4f6418170732dad801adf99b23ab55fb6c53c87947cf73a80f3cc4b",
+    "bepalingen.json": "4d8b904ef080cbfa23e32f63c1c1bbedd95250be21b1fd1442b1163a487856b2",
+    "bronlocaties.json": "7e5b3e048fdb8ef6c022a1577bef69638383053ea646a1ff487e8a26c3982629",
+    "extractie.json": "45a681987e83bff8d2873a1d76c85f1f66ad0ee75230da9e02c719083592aed0"
   }
 }

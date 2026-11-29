@@ -19,7 +19,9 @@
     "manifest.json"
   ],
   "bronstatus_1985": {
-    "pdf_pagina": 2,
-    "beschrijving": "Afzonderlijke vermelding van de aanvulling 1985 op hoofdstuk 3.7 Gezondheidszorg; zie letterlijke passage in bepalingen.json."
+    "vaststellingsvermelding_pdf_pagina": 2,
+    "toegevoegde_tekst_pdf_pagina": 21,
+    "bepaling_id": "aanvulling-1985-3-7-punten-3-6",
+    "beschrijving": "Punten 3 t/m 6 onder hoofdstuk 3.7 Gezondheidszorg; de rest van pagina 21 heeft gemengde herkomst."
   }
 }

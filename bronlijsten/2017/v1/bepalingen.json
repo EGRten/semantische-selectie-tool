@@ -705,5 +705,26 @@
     "pdf_pagina": 101,
     "letterlijke_extracted_tekst": "99\nVereniging van Nederlandse Gemeenten\nIn bijlage 3:\nToevoegen aan de wetten, bovenaan: \n•\t Aanbestedingswet 2012\nToevoegen aan de lijst van artikelen, bovenaan:\n•\t Aanbestedingswet 2012\nArtikel 2.56 \n1. \tDe aanbestedende dienst documenteert het verloop van een aanbestedingsprocedure, opdat de \naanbestedende dienst de genomen beslissingen in alle stadia van die procedure kan motiveren.\n2. \tDe in het eerste lid bedoelde gegevens worden gedurende ten minste drie jaar na de datum van \ngunning van de overheidsopdracht bewaard.\nBij de Wet bijzondere opnemingen in psychiatrische ziekenhuizen:\nArtikel 56 en volgende tekst schrappen en vervangen door: Artikel 23 lid 2. \n1. \tDe burgemeester tekent zo spoedig mogelijk op de beschikking, bedoeld in artikel 20, eerste lid, \nde door hem ontvangen gegevens omtrent toepassing van de overige artikelen van deze paragraaf \naan.\n2. \tDe schriftelijke beschikking van de burgemeester, de in artikel 21 bedoelde geneeskundige verkla­\nring en een afschrift van het opgemaakte proces-verbaal, worden gedurende vijf jaren ter gemeen­\ntesecretarie bewaard en vervolgens vernietigd. De in de loop van deze termijn ontvangen stukken \nbetreffende deze patiënt worden daarbij gevoegd.\n3. \tDe in het tweede lid bedoelde persoonsgegevens worden verzameld met het oog op de rechtsposi­\ntie van de patiënt en zijn vertegenwoordigers alsmede met het oog op het toezicht in het kader van \ndeze wet.\n4. \tIs de beschikking niet ten uitvoer gelegd, dan wordt daarop de reden van niet-tenuitvoerlegging \naangetekend. Het tweede lid is van toepassing.\n",
     "afbakening": "pagina"
+  },
+  {
+    "id": "afbeelding-hotspotmonitor",
+    "type": "afbeelding_met_brontekst",
+    "pdf_pagina": 18,
+    "bbox": [
+      113.39,
+      164.2,
+      375.84,
+      361.45
+    ],
+    "afbeeldingsbestand": "afbeeldingen/87d16dc7b5bf05d67c17fdd2f6e41860da581d7c9795e41d64aac0a5ddbc09b8.png",
+    "letterlijke_extracted_tekst": "",
+    "visueel_gecontroleerde_labels": [
+      "Signaleren hotspots",
+      "Adviseren selectie",
+      "Besluiten",
+      "Publiceren",
+      "periodiek herhalen"
+    ],
+    "verificatiestatus": "labels visueel leesbaar; kleine titeltekst niet getranscribeerd; originele afbeelding bewaard"
   }
 ]

@@ -1,19 +1,5 @@
 [
   {
-    "id": "fragment-004-b000",
-    "officiele_code": null,
-    "letterlijk_bronfragment": "Plaatselijke specificaties \nHet kan in sommige gevallen aanbeveling verdienen als uitwerking van de lijst plaatselijk zogenaamde \n\"stukkenlijsten\" samen te stellen. De vermelding van voorkomende bescheiden (formulieren en \ndergelijke) maakt het mogelijk de selectie en de vernietiging te vereenvoudigen en te delegeren. \nDergelijke plaatselijke lijsten moeten binnen het kader van de algemene lijst blijven. Zij zijn dan niet \naan de formele vaststellingsprocedure volgens het Besluit algemene richtlijnen vaststelling \nvernietigingslijsten archiefbescheiden onderworpen. Het verdient overigens aanbeveling dat bij de \nvaststelling van dergelijke lijsten de gemeentearchivaris van de desbetreffende gemeente of, indien \nzodanige functionaris niet is benoemd, de provinciale inspecteur der archieven wordt betrokken. \n \n1.3. \nBeginselen voor bewaring en vernietiging \nIn principe dienen bescheiden bewaard te blijven op die plaatsen, die binnen het kader van verleende \nbevoegdheden, daarvoor in aanmerking komen. Hierbij dient in aanmerking te worden genomen de \nsamenhang tussen de bij verschillende diensten voorkomende bescheiden, zoals die in de fases van \nvoorbereiding, beslissing en uitvoering ontstaan. Voor eensluidende bescheiden in archieven van één \nof meer gemeentelijke organen, wordt daarom de aandacht gevestigd op het gestelde onder punt 2.18 \nvan het hoofdstuk algemene categorieën (dubbelen, afschriften en dergelijke). \nHet grote aantal bescheiden dat uitvoeringsbesluiten bevat, zal in het algemeen voor vernietiging in \naanmerking komen; slechts een klein deel bescheiden, dat principebesluiten met betrekking tot de \nbeleidsbepaling, alsmede hoofdzaken van het verloop van de uitvoering van gemeentelijke taken \nbehelst, zal bewaard moeten blijven. \nDe bewaring geschiedt omwille van het belang van de in bescheiden voorkomende gegevens voor de \ngemeentelijke en intergemeentelijke organen, de recht- of bewijszoekenden en het historisch \nonderzoek. \nVoorbeelden van gevallen waarin bewaring dient plaats te vinden, zijn bescheiden die betrekking \nhebben op: \na. zaken of gebeurtenissen met een voor de eigen gemeente uniek of bijzonder karakter; \nb. objecten die door vorm of (vroegere) bestemming op zichzelf, voor het stadsbeeld of voor de \ngemeente karakteristiek of van bijzondere aard zijn; \nc. personen die op enig gebied van bijzondere betekenis (geweest) zijn. \nBij twijfel hieromtrent verdient bewaring of overleg aanbeveling. \n \n1.4. \nVernietigingstermijnen \nDe in de lijst genoemde termijnen zijn minimumtermijnen. In het kader van het overleg tussen \narchiefgebruiker en –beheerder zal daarom rekening gehouden dienen te worden met plaatselijke \nfactoren die tot verlenging aanleiding kunnen geven. \nDergelijke omstandigheden doen zich voor afhankelijk van de vaststelling van de jaarrekeningen, bij \nvaststelling of afrekening van vergoedingen en bijdragen of wanneer op grond van artikel 54 van de \nAlgemene wet rijksbelastingen inlichtingen verstrekt of bescheiden overgelegd moeten worden, onder \nmeer voor de heffing van omzetbelasting. \n \n ",
-    "pdf_pagina": 4,
-    "bbox": [
-      92.63,
-      52.88,
-      520.4,
-      596.31
-    ],
-    "extractiemethode": "tekstblok; geen voorschriftafgrenzing",
-    "verificatiestatus": "niet als afzonderlijk voorschrift geverifieerd"
-  },
-  {
     "id": "fragment-005-b000",
     "officiele_code": null,
     "letterlijk_bronfragment": "2. \nALGEMENE CATEGORIEËN \n \nDit hoofdstuk voorziet in de vermelding van die bescheiden, welke bij meerdere onderdelen van de \nlijst kunnen voorkomen. Dientengevolge zijn zij bij de beschrijving van de functies in hoofdstuk 3 als \nregel buiten beschouwing gelaten. \nDe hier genoemde bescheiden komen voor vernietiging in aanmerking, tenzij: \na. bij de functiehoofdstukken afwijkende termijnen zijn genoemd; \nb. zij overigens van belang zijn voor bestuur en administratie; \nc. zij gegevens van belang voor historisch onderzoek bevatten. \nZie hiervoor de algemene toelichting punt 1.4. \n ",
@@ -3904,5 +3890,1385 @@
     ],
     "extractiemethode": "tekstblok; geen voorschriftafgrenzing",
     "verificatiestatus": "niet als afzonderlijk voorschrift geverifieerd"
+  },
+  {
+    "id": "categorie-0001",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  De organisatie en/of",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      216.36,
+      172.5,
+      225.71
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0002",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Benoemingen in",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      351.24,
+      159.53,
+      360.59
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0003",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Vergaderingen,",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      413.52,
+      156.66,
+      422.87
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0004",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Representatie.",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      558.84,
+      154.14,
+      568.19
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0005",
+    "officiele_code": null,
+    "officiele_nummering": "5.",
+    "letterlijk_kopbegin": "5.  Bemiddeling.",
+    "pdf_pagina": 5,
+    "bbox": [
+      92.64,
+      600.36,
+      148.74,
+      609.71
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0006",
+    "officiele_code": null,
+    "officiele_nummering": "6.",
+    "letterlijk_kopbegin": "6.  Voorschriften.",
+    "pdf_pagina": 6,
+    "bbox": [
+      92.64,
+      65.88,
+      151.62,
+      75.23
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0007",
+    "officiele_code": null,
+    "officiele_nummering": "7.",
+    "letterlijk_kopbegin": "7.  Bekendmakingen.",
+    "pdf_pagina": 6,
+    "bbox": [
+      92.64,
+      159.24,
+      165.42,
+      168.59
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0008",
+    "officiele_code": null,
+    "officiele_nummering": "8.",
+    "letterlijk_kopbegin": "8.  Vergunningen,",
+    "pdf_pagina": 6,
+    "bbox": [
+      92.64,
+      190.44,
+      154.13,
+      199.79
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0009",
+    "officiele_code": null,
+    "officiele_nummering": "9.",
+    "letterlijk_kopbegin": "9.  Opgaven,",
+    "pdf_pagina": 6,
+    "bbox": [
+      92.63,
+      533.04,
+      137.81,
+      542.39
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0010",
+    "officiele_code": null,
+    "officiele_nummering": "10.",
+    "letterlijk_kopbegin": "10. Inkomstenopgaven.",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      65.88,
+      172.98,
+      75.23
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0011",
+    "officiele_code": null,
+    "officiele_nummering": "11.",
+    "letterlijk_kopbegin": "11. Toezicht, controle,",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      107.4,
+      168.66,
+      116.75
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0012",
+    "officiele_code": null,
+    "officiele_nummering": "12.",
+    "letterlijk_kopbegin": "12. Gegevens verwerkt in",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      211.2,
+      180.05,
+      220.55
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0013",
+    "officiele_code": null,
+    "officiele_nummering": "13.",
+    "letterlijk_kopbegin": "13. Hulpadministraties.",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      335.76,
+      171.29,
+      345.11
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0014",
+    "officiele_code": null,
+    "officiele_nummering": "14.",
+    "letterlijk_kopbegin": "14. Voor kennisgeving",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.63,
+      501.72,
+      169.13,
+      511.07
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0015",
+    "officiele_code": null,
+    "officiele_nummering": "15.",
+    "letterlijk_kopbegin": "15. Niet-doorgegane of",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.63,
+      543.24,
+      171.77,
+      552.59
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0016",
+    "officiele_code": null,
+    "officiele_nummering": "16.",
+    "letterlijk_kopbegin": "16. Bescheiden, ontstaan als",
+    "pdf_pagina": 7,
+    "bbox": [
+      92.64,
+      667.8,
+      191.34,
+      677.15
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0017",
+    "officiele_code": null,
+    "officiele_nummering": "17.",
+    "letterlijk_kopbegin": "17. Tekeningen.",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.64,
+      270.84,
+      148.74,
+      280.19
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0018",
+    "officiele_code": null,
+    "officiele_nummering": "18.",
+    "letterlijk_kopbegin": "18. Dubbelen, afschriften,",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.64,
+      343.44,
+      180.41,
+      352.79
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0019",
+    "officiele_code": null,
+    "officiele_nummering": "19.",
+    "letterlijk_kopbegin": "19. Geleide-, overdrachts-,",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.63,
+      519.96,
+      183.77,
+      529.31
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0020",
+    "officiele_code": null,
+    "officiele_nummering": "20.",
+    "letterlijk_kopbegin": "20. Offertes, aanbestedingen",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.63,
+      561.48,
+      191.69,
+      570.83
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0021",
+    "officiele_code": null,
+    "officiele_nummering": "21.",
+    "letterlijk_kopbegin": "21. Oefeningen en",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.63,
+      634.08,
+      156.65,
+      643.43
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0022",
+    "officiele_code": null,
+    "officiele_nummering": "22.",
+    "letterlijk_kopbegin": "22. Jaarstukken.",
+    "pdf_pagina": 8,
+    "bbox": [
+      92.63,
+      675.6,
+      149.92,
+      684.95
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0023",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Algemeen financieel",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.64,
+      138.6,
+      172.98,
+      147.95
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0024",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Belastingen: Door de",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.64,
+      190.44,
+      175.5,
+      199.79
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0025",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Geldleningen,",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.64,
+      315.0,
+      151.62,
+      324.35
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0026",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Subsidies en",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.64,
+      408.36,
+      148.25,
+      417.71
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0027",
+    "officiele_code": null,
+    "officiele_nummering": "5.",
+    "letterlijk_kopbegin": "5.  Garanties.",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.63,
+      605.52,
+      139.97,
+      614.87
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0028",
+    "officiele_code": null,
+    "officiele_nummering": "6.",
+    "letterlijk_kopbegin": "6.  Boekhoudkundige",
+    "pdf_pagina": 10,
+    "bbox": [
+      92.63,
+      657.48,
+      165.41,
+      666.83
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0029",
+    "officiele_code": null,
+    "officiele_nummering": "7.",
+    "letterlijk_kopbegin": "7.  Verzekeringen.",
+    "pdf_pagina": 11,
+    "bbox": [
+      92.64,
+      408.36,
+      155.69,
+      417.71
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0030",
+    "officiele_code": null,
+    "officiele_nummering": "8.",
+    "letterlijk_kopbegin": "8.  Declaraties.",
+    "pdf_pagina": 11,
+    "bbox": [
+      92.63,
+      553.68,
+      145.01,
+      563.03
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0031",
+    "officiele_code": null,
+    "officiele_nummering": "9.",
+    "letterlijk_kopbegin": "9.  Overige.",
+    "pdf_pagina": 11,
+    "bbox": [
+      92.63,
+      605.52,
+      133.73,
+      614.87
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0032",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Aanschaf.",
+    "pdf_pagina": 12,
+    "bbox": [
+      92.64,
+      164.52,
+      138.66,
+      173.87
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0033",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Gebruik.",
+    "pdf_pagina": 12,
+    "bbox": [
+      92.64,
+      361.68,
+      133.73,
+      371.03
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0034",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Onderhoud, water- en",
+    "pdf_pagina": 12,
+    "bbox": [
+      92.63,
+      444.72,
+      178.25,
+      454.07
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0035",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Verkoop, inruil en",
+    "pdf_pagina": 12,
+    "bbox": [
+      92.63,
+      486.24,
+      163.73,
+      495.59
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0036",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Verkrijging en verlies.",
+    "pdf_pagina": 13,
+    "bbox": [
+      92.64,
+      307.2,
+      177.18,
+      316.55
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0037",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Stichting, aanleg,",
+    "pdf_pagina": 13,
+    "bbox": [
+      92.64,
+      390.24,
+      162.89,
+      399.59
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0038",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Gebruik:",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      104.76,
+      133.74,
+      114.11
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0039",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Gewoon onderhoud,",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      219.0,
+      173.21,
+      228.35
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0040",
+    "officiele_code": null,
+    "officiele_nummering": "5.",
+    "letterlijk_kopbegin": "5.  Bewaking en",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      343.44,
+      148.13,
+      352.79
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0041",
+    "officiele_code": null,
+    "officiele_nummering": "6.",
+    "letterlijk_kopbegin": "6.  Exploitatie.",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      374.64,
+      142.01,
+      383.99
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0042",
+    "officiele_code": null,
+    "officiele_nummering": "7.",
+    "letterlijk_kopbegin": "7.  Verzekering.",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      395.4,
+      147.41,
+      404.75
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0043",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Individuele",
+    "pdf_pagina": 14,
+    "bbox": [
+      92.64,
+      488.76,
+      141.18,
+      498.11
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0044",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Sollicitatiestukken.",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.63,
+      208.56,
+      167.09,
+      217.91
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0045",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Salarisadministratie.",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.63,
+      250.08,
+      172.97,
+      259.43
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0046",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Dag- en",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.64,
+      343.44,
+      131.94,
+      352.79
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0047",
+    "officiele_code": null,
+    "officiele_nummering": "2.1.",
+    "letterlijk_kopbegin": "2.1.  Justitiële",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.64,
+      457.68,
+      140.69,
+      467.03
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0048",
+    "officiele_code": null,
+    "officiele_nummering": "2.2.",
+    "letterlijk_kopbegin": "2.2.  Overige",
+    "pdf_pagina": 15,
+    "bbox": [
+      92.63,
+      696.36,
+      137.81,
+      705.71
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0049",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Opsporing en bewaring",
+    "pdf_pagina": 16,
+    "bbox": [
+      92.64,
+      64.68,
+      182.82,
+      74.03
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0050",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Hulpmiddelen ter",
+    "pdf_pagina": 17,
+    "bbox": [
+      92.64,
+      117.84,
+      162.06,
+      127.19
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0051",
+    "officiele_code": null,
+    "officiele_nummering": "5.",
+    "letterlijk_kopbegin": "5.  Verkeersveiligheid.",
+    "pdf_pagina": 17,
+    "bbox": [
+      92.63,
+      315.0,
+      168.77,
+      324.35
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0052",
+    "officiele_code": null,
+    "officiele_nummering": "6.",
+    "letterlijk_kopbegin": "6.  Toezicht op",
+    "pdf_pagina": 17,
+    "bbox": [
+      92.63,
+      356.52,
+      144.05,
+      365.87
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0053",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Burgerlijke stand.",
+    "pdf_pagina": 17,
+    "bbox": [
+      92.64,
+      460.2,
+      163.38,
+      469.55
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0054",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Bevolking.",
+    "pdf_pagina": 18,
+    "bbox": [
+      92.64,
+      146.28,
+      139.97,
+      155.63
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0055",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Nationaliteit.",
+    "pdf_pagina": 18,
+    "bbox": [
+      92.63,
+      509.52,
+      146.68,
+      518.87
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0056",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Paspoorten,",
+    "pdf_pagina": 18,
+    "bbox": [
+      92.62,
+      634.08,
+      145.72,
+      643.43
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0057",
+    "officiele_code": null,
+    "officiele_nummering": "5.",
+    "letterlijk_kopbegin": "5.  Volkstelling.",
+    "pdf_pagina": 18,
+    "bbox": [
+      92.62,
+      706.68,
+      145.36,
+      716.03
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0058",
+    "officiele_code": null,
+    "officiele_nummering": "6.",
+    "letterlijk_kopbegin": "6.  Straatnaamgeving.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      73.68,
+      168.3,
+      83.03
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0059",
+    "officiele_code": null,
+    "officiele_nummering": "7.",
+    "letterlijk_kopbegin": "7.  Huisnummering.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      104.76,
+      160.02,
+      114.11
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0060",
+    "officiele_code": null,
+    "officiele_nummering": "8.",
+    "letterlijk_kopbegin": "8.  Landsverdediging.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      146.28,
+      166.74,
+      155.63
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0061",
+    "officiele_code": null,
+    "officiele_nummering": "9.",
+    "letterlijk_kopbegin": "9.  Verkiezingen en",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      291.6,
+      159.06,
+      300.95
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0062",
+    "officiele_code": null,
+    "officiele_nummering": "10.",
+    "letterlijk_kopbegin": "10. Inentingen.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.63,
+      519.96,
+      144.53,
+      529.31
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0063",
+    "officiele_code": null,
+    "officiele_nummering": "11.",
+    "letterlijk_kopbegin": "11. Leerplicht.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.63,
+      540.72,
+      142.01,
+      550.07
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0064",
+    "officiele_code": null,
+    "officiele_nummering": "12.",
+    "letterlijk_kopbegin": "12. Vreemdelingenwet.",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.63,
+      561.48,
+      171.65,
+      570.83
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0065",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Gezondheidszorg ten",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      644.4,
+      176.58,
+      653.75
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0066",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Gezondheidszorg ten",
+    "pdf_pagina": 19,
+    "bbox": [
+      92.64,
+      685.92,
+      176.57,
+      695.27
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0067",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Besmettelijke ziekten.",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.64,
+      304.56,
+      177.89,
+      313.91
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0068",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Ambulancevervoer.",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.64,
+      356.52,
+      169.97,
+      365.87
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0069",
+    "officiele_code": null,
+    "officiele_nummering": "5.",
+    "letterlijk_kopbegin": "5.  Lijkbezorging.",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.63,
+      398.04,
+      151.49,
+      407.39
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0070",
+    "officiele_code": null,
+    "officiele_nummering": "6.",
+    "letterlijk_kopbegin": "6.  Levensmiddelen en",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.63,
+      439.44,
+      170.33,
+      448.79
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0071",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Regeling.",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.64,
+      556.2,
+      136.98,
+      565.55
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0072",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Stichting (bouw en",
+    "pdf_pagina": 21,
+    "bbox": [
+      92.64,
+      660.0,
+      166.85,
+      669.35
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0073",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Toezicht.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      221.52,
+      135.77,
+      230.87
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0074",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Financiering,",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.63,
+      252.72,
+      148.25,
+      262.07
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0075",
+    "officiele_code": null,
+    "officiele_nummering": "5.",
+    "letterlijk_kopbegin": "5.  Woningwetwoningen.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.63,
+      325.32,
+      176.57,
+      334.67
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0076",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Leiding- en",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      530.28,
+      142.38,
+      539.63
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0077",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Aansluitingen.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      582.24,
+      152.46,
+      591.59
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0078",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Producten.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      634.08,
+      141.66,
+      643.43
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0079",
+    "officiele_code": null,
+    "officiele_nummering": "3.1.",
+    "letterlijk_kopbegin": "3.1.  Verkrijging.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      644.4,
+      149.21,
+      653.75
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0080",
+    "officiele_code": null,
+    "officiele_nummering": "3.2.",
+    "letterlijk_kopbegin": "3.2.  Behandeling.",
+    "pdf_pagina": 22,
+    "bbox": [
+      92.64,
+      685.92,
+      155.45,
+      695.27
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0081",
+    "officiele_code": null,
+    "officiele_nummering": "3.3.",
+    "letterlijk_kopbegin": "3.3.  Levering.",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      65.88,
+      142.5,
+      75.23
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0082",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Verhuur van apparaten.",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      180.0,
+      182.09,
+      189.35
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0083",
+    "officiele_code": null,
+    "officiele_nummering": "5.",
+    "letterlijk_kopbegin": "5.  Installateurs en fitters.",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      211.2,
+      178.86,
+      220.55
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0084",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Bijstand, hulpverlening. Bescheiden betreffende de individuele",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      294.24,
+      318.42,
+      303.59
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0085",
+    "officiele_code": null,
+    "officiele_nummering": "1.",
+    "letterlijk_kopbegin": "1.  Organisatie van",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      553.68,
+      157.86,
+      563.03
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0086",
+    "officiele_code": null,
+    "officiele_nummering": "2.",
+    "letterlijk_kopbegin": "2.  Financiële",
+    "pdf_pagina": 23,
+    "bbox": [
+      92.64,
+      647.04,
+      139.49,
+      656.39
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0087",
+    "officiele_code": null,
+    "officiele_nummering": "3.",
+    "letterlijk_kopbegin": "3.  Leerlingenadministratie",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      333.12,
+      183.05,
+      342.47
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0088",
+    "officiele_code": null,
+    "officiele_nummering": "4.",
+    "letterlijk_kopbegin": "4.  Onderwijsresultaten",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      468.0,
+      171.65,
+      477.35
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0089",
+    "officiele_code": null,
+    "officiele_nummering": "5.",
+    "letterlijk_kopbegin": "5.  Leerplicht.",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      551.04,
+      139.96,
+      560.39
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0090",
+    "officiele_code": null,
+    "officiele_nummering": "6.",
+    "letterlijk_kopbegin": "6.  Schoolgebouwen en –",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      602.88,
+      177.46,
+      612.23
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0091",
+    "officiele_code": null,
+    "officiele_nummering": "7.",
+    "letterlijk_kopbegin": "7.  Personeel.",
+    "pdf_pagina": 24,
+    "bbox": [
+      92.63,
+      665.16,
+      141.16,
+      674.51
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
+  },
+  {
+    "id": "categorie-0092",
+    "officiele_code": null,
+    "officiele_nummering": "8.",
+    "letterlijk_kopbegin": "8.  Schoolgelden.",
+    "pdf_pagina": 25,
+    "bbox": [
+      92.64,
+      94.44,
+      152.94,
+      103.79
+    ],
+    "extractiemethode": "nummering in linkertabelkolom met bronlettertype",
+    "verificatiestatus": "kopregel herkend; volledig categorievoorschrift niet afgebakend"
   }
 ]

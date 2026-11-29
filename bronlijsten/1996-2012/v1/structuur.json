@@ -8594,5 +8594,260 @@
     ],
     "ouder_id": null,
     "verificatiestatus": "automatisch herkend; hiërarchie niet vastgesteld"
+  },
+  {
+    "id": "sectie-2",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "2",
+    "letterlijke_naam": null,
+    "pdf_pagina": 18,
+    "bbox": [
+      92.52,
+      114.94,
+      168.29,
+      133.22
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-1",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.1",
+    "letterlijke_naam": "Financieel beheer",
+    "pdf_pagina": 29,
+    "bbox": [
+      92.52,
+      116.21,
+      190.87,
+      130.58
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-2",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.2",
+    "letterlijke_naam": "Personeel beheer",
+    "pdf_pagina": 32,
+    "bbox": [
+      92.52,
+      115.25,
+      185.47,
+      129.62
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-3",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.3",
+    "letterlijke_naam": "Beheer van eigendommen en werken",
+    "pdf_pagina": 34,
+    "bbox": [
+      92.52,
+      115.25,
+      272.47,
+      129.62
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-4",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.4",
+    "letterlijke_naam": "Beheer van benodigdheden en hulpmiddelen",
+    "pdf_pagina": 36,
+    "bbox": [
+      92.52,
+      115.25,
+      306.43,
+      129.62
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-5",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.5",
+    "letterlijke_naam": "Bestuur en organisatie",
+    "pdf_pagina": 37,
+    "bbox": [
+      92.52,
+      127.75,
+      209.95,
+      142.22
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-6",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.6",
+    "letterlijke_naam": "Ruimtelijke ordening en volkshuisvesting",
+    "pdf_pagina": 41,
+    "bbox": [
+      92.52,
+      126.05,
+      292.99,
+      140.42
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-7",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.7",
+    "letterlijke_naam": "Burgerlijke stand en Bevolking/GBA.",
+    "pdf_pagina": 47,
+    "bbox": [
+      92.52,
+      125.95,
+      275.95,
+      140.42
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-8",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.8",
+    "letterlijke_naam": "Gezondheidszorg",
+    "pdf_pagina": 53,
+    "bbox": [
+      92.52,
+      116.21,
+      186.91,
+      130.58
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-9",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.9",
+    "letterlijke_naam": "Milieu",
+    "pdf_pagina": 56,
+    "bbox": [
+      109.44,
+      126.77,
+      157.15,
+      141.14
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-10",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.10",
+    "letterlijke_naam": "Openbare orde en veiligheid",
+    "pdf_pagina": 60,
+    "bbox": [
+      92.52,
+      128.45,
+      240.79,
+      142.82
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-11",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.11",
+    "letterlijke_naam": "Verkeer en vervoer",
+    "pdf_pagina": 63,
+    "bbox": [
+      92.52,
+      128.45,
+      203.83,
+      142.82
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-12",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.12",
+    "letterlijke_naam": "Economie",
+    "pdf_pagina": 65,
+    "bbox": [
+      92.52,
+      128.47,
+      159.19,
+      142.94
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-13",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.13",
+    "letterlijke_naam": "Arbeid",
+    "pdf_pagina": 66,
+    "bbox": [
+      92.52,
+      141.43,
+      146.71,
+      155.9
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-14",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.14",
+    "letterlijke_naam": "Welzijn en sociale zorg",
+    "pdf_pagina": 67,
+    "bbox": [
+      92.52,
+      115.25,
+      217.03,
+      129.62
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-15",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.15",
+    "letterlijke_naam": "Onderwijs",
+    "pdf_pagina": 70,
+    "bbox": [
+      92.52,
+      115.15,
+      162.31,
+      129.62
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
+  },
+  {
+    "id": "sectie-3-16",
+    "type": "expliciete_sectiekop",
+    "officiele_nummering": "3.16",
+    "letterlijke_naam": "Cultuur, recreatie en sport",
+    "pdf_pagina": 72,
+    "bbox": [
+      92.52,
+      115.25,
+      234.07,
+      129.62
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "letterlijke kopregel en paginapositie vastgesteld"
   }
 ]
