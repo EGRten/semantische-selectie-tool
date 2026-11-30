@@ -1,0 +1,28 @@
+{
+  "selectielijst_id": "1983",
+  "datasetversie": "1.0.0",
+  "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+  "bronversie": "v1",
+  "bron_pdf_sha256": "9941712959c3d7df23db7fe6ef27219bc1bb55fec0073a1324a2bae04c49a29a",
+  "bronbestanden_sha256": {
+    "bronlijst.json": "5b999c70a2ca3a42709a797e85e9be1b1d8c9c826230be42597ce74f2f562602",
+    "voorschriften.json": "f16ae6ee187fa1e3a6302bc6ca5730ab84005ec22f76b71fb48f348c2a2cd0ff",
+    "bepalingen.json": "d8338ed4dc36344515090f2e1f6ae24c375538fd1498765616f104ec5cbbb975",
+    "manifest.json": "f18f3ca42e044934cef98b2849b2065a1a26fdba4db904d29ae3cc5e7bd9318b"
+  },
+  "generator": "scripts/genereer-werkdataset-1983.py",
+  "aantallen": {
+    "categorieen": 94,
+    "structuuronderdelen": 110,
+    "tabelrijen": 232,
+    "rijen_met_expliciete_termijn": 206,
+    "rijen_zonder_expliciete_termijn": 26,
+    "categorieen_oorspronkelijke_lijst_1983": 90,
+    "categorieen_aanvulling_1985": 4
+  },
+  "bestanden_sha256": {
+    "structuur.json": "6f58e98ea47e43b036349282ad4745c77007ff2ab0aa53526468b765c66b6b3a",
+    "selectiegegevens.json": "377c79ef1fab4571ef6103ec0be435be418c8a9a5036c2ddcf3b1f5effda099f",
+    "bepalingen.json": "a6f7549669677a155772136d98b71cbe28770b28d2a3149ed950370f9b3b1444"
+  }
+}

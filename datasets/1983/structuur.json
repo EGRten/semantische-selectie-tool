@@ -1,0 +1,3334 @@
+[
+  {
+    "id": "1983:hoofdstuk:1",
+    "type": "hoofdstuk",
+    "officiele_nummering": "1",
+    "benaming_letterlijk": "ALGEMENE TOELICHTING",
+    "parent_id": null,
+    "volgorde": 1,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        3,
+        4
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:hoofdstuk:2",
+    "type": "hoofdstuk",
+    "officiele_nummering": "2",
+    "benaming_letterlijk": "ALGEMENE CATEGORIEËN",
+    "parent_id": null,
+    "volgorde": 2,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-2-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "1. De organisatie en/of\nuitvoering van jaarlijks\nterugkomende activiteiten.",
+    "benaming_leesweergave": "1. De organisatie en/of uitvoering van jaarlijks terugkomende activiteiten.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 3,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        5
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          216.36,
+          170.34,
+          225.71
+        ],
+        [
+          92.64,
+          226.8,
+          166.61,
+          236.15
+        ],
+        [
+          92.64,
+          237.12,
+          180.42,
+          246.47
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-1"
+  },
+  {
+    "id": "1983:categorie:1983-2-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "2. Benoemingen in\ncommissies en dergelijke en\nde aanwijzing van\ngemeentelijke\nvertegenwoordigers.",
+    "benaming_leesweergave": "2. Benoemingen in commissies en dergelijke en de aanwijzing van gemeentelijke vertegenwoordigers.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 4,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        5
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          351.24,
+          157.43,
+          360.59
+        ],
+        [
+          92.64,
+          361.68,
+          187.19,
+          371.03
+        ],
+        [
+          92.64,
+          372.0,
+          152.51,
+          381.35
+        ],
+        [
+          92.64,
+          382.44,
+          139.07,
+          391.79
+        ],
+        [
+          92.64,
+          392.76,
+          160.61,
+          402.11
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-2"
+  },
+  {
+    "id": "1983:categorie:1983-2-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "3. Vergaderingen,\n(jaar)verslagen.",
+    "benaming_leesweergave": "3. Vergaderingen, (jaar)verslagen.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 5,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        5
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          413.52,
+          154.5,
+          422.87
+        ],
+        [
+          92.64,
+          423.96,
+          144.9,
+          433.31
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-3"
+  },
+  {
+    "id": "1983:categorie:1983-2-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "4. Representatie.",
+    "benaming_leesweergave": "4. Representatie.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 6,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        5
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          558.84,
+          151.98,
+          568.19
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-4"
+  },
+  {
+    "id": "1983:categorie:1983-2-5",
+    "type": "categorie",
+    "officiele_nummering": "5",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "5. Bemiddeling.",
+    "benaming_leesweergave": "5. Bemiddeling.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 7,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        5
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          600.36,
+          146.58,
+          609.71
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-5"
+  },
+  {
+    "id": "1983:categorie:1983-2-6",
+    "type": "categorie",
+    "officiele_nummering": "6",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "6. Voorschriften.",
+    "benaming_leesweergave": "6. Voorschriften.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 8,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        6
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          65.88,
+          149.46,
+          75.23
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-6"
+  },
+  {
+    "id": "1983:categorie:1983-2-7",
+    "type": "categorie",
+    "officiele_nummering": "7",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "7. Bekendmakingen.",
+    "benaming_leesweergave": "7. Bekendmakingen.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 9,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        6
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          159.24,
+          163.26,
+          168.59
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-7"
+  },
+  {
+    "id": "1983:categorie:1983-2-8",
+    "type": "categorie",
+    "officiele_nummering": "8",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "8. Vergunningen,\nmachtigingen, ontheffingen,\nverklaringen van geen\nbezwaar en dergelijke.\nWeigeringen, ingetrokken en\nvervallen verklaarde\nvergunningen.\nIngetrokken en niet-\ndoorgegane aanvragen.",
+    "benaming_leesweergave": "8. Vergunningen, machtigingen, ontheffingen, verklaringen van geen bezwaar en dergelijke. Weigeringen, ingetrokken en vervallen verklaarde vergunningen. Ingetrokken en niet- doorgegane aanvragen.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 10,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        6
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          190.44,
+          151.97,
+          199.79
+        ],
+        [
+          92.64,
+          200.76,
+          185.09,
+          210.11
+        ],
+        [
+          92.64,
+          211.2,
+          166.67,
+          220.55
+        ],
+        [
+          92.64,
+          221.52,
+          167.93,
+          230.87
+        ],
+        [
+          92.64,
+          231.96,
+          188.51,
+          241.31
+        ],
+        [
+          92.64,
+          242.28,
+          159.95,
+          251.63
+        ],
+        [
+          92.64,
+          252.72,
+          140.21,
+          262.07
+        ],
+        [
+          92.63,
+          263.04,
+          159.11,
+          272.39
+        ],
+        [
+          92.63,
+          273.48,
+          172.49,
+          282.83
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-8"
+  },
+  {
+    "id": "1983:categorie:1983-2-9",
+    "type": "categorie",
+    "officiele_nummering": "9",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "9. Opgaven,\nkennisgevingen, inlichtingen,\nvoorlichting, reclame en\nstatistiek.",
+    "benaming_leesweergave": "9. Opgaven, kennisgevingen, inlichtingen, voorlichting, reclame en statistiek.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 11,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        6
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          533.04,
+          135.77,
+          542.39
+        ],
+        [
+          92.63,
+          543.36,
+          188.81,
+          552.71
+        ],
+        [
+          92.63,
+          553.8,
+          172.19,
+          563.15
+        ],
+        [
+          92.63,
+          564.12,
+          124.01,
+          573.47
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-9"
+  },
+  {
+    "id": "1983:categorie:1983-2-10",
+    "type": "categorie",
+    "officiele_nummering": "10",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "10. Inkomstenopgaven.",
+    "benaming_leesweergave": "10. Inkomstenopgaven.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 12,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        7
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          65.88,
+          170.82,
+          75.23
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-10"
+  },
+  {
+    "id": "1983:categorie:1983-2-11",
+    "type": "categorie",
+    "officiele_nummering": "11",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "11. Toezicht, controle,\nrapportering,\naanschrijvingen,\nlastgevingen en klachten.",
+    "benaming_leesweergave": "11. Toezicht, controle, rapportering, aanschrijvingen, lastgevingen en klachten.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 13,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        7
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          107.4,
+          166.62,
+          116.75
+        ],
+        [
+          92.64,
+          117.84,
+          135.18,
+          127.19
+        ],
+        [
+          92.64,
+          128.16,
+          147.06,
+          137.51
+        ],
+        [
+          92.64,
+          138.6,
+          177.54,
+          147.95
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-11"
+  },
+  {
+    "id": "1983:categorie:1983-2-12",
+    "type": "categorie",
+    "officiele_nummering": "12",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "12. Gegevens verwerkt in\noverzichten, verslagen en\nrapporten.",
+    "benaming_leesweergave": "12. Gegevens verwerkt in overzichten, verslagen en rapporten.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 14,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        7
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          211.2,
+          177.95,
+          220.55
+        ],
+        [
+          92.64,
+          221.52,
+          178.43,
+          230.87
+        ],
+        [
+          92.64,
+          231.96,
+          126.77,
+          241.31
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-12"
+  },
+  {
+    "id": "1983:categorie:1983-2-13",
+    "type": "categorie",
+    "officiele_nummering": "13",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "13. Hulpadministraties.",
+    "benaming_leesweergave": "13. Hulpadministraties.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 15,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        7
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          335.76,
+          169.13,
+          345.11
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-13"
+  },
+  {
+    "id": "1983:categorie:1983-2-14",
+    "type": "categorie",
+    "officiele_nummering": "14",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "14. Voor kennisgeving\naangenomen stukken.",
+    "benaming_leesweergave": "14. Voor kennisgeving aangenomen stukken.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 16,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        7
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          501.72,
+          167.15,
+          511.07
+        ],
+        [
+          92.63,
+          512.16,
+          166.61,
+          521.51
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-14"
+  },
+  {
+    "id": "1983:categorie:1983-2-15",
+    "type": "categorie",
+    "officiele_nummering": "15",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "15. Niet-doorgegane of\ningetrokken zaken van\neenvoudige aard.",
+    "benaming_leesweergave": "15. Niet-doorgegane of ingetrokken zaken van eenvoudige aard.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 17,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        7
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          543.24,
+          169.61,
+          552.59
+        ],
+        [
+          92.63,
+          553.68,
+          167.99,
+          563.03
+        ],
+        [
+          92.63,
+          564.0,
+          150.77,
+          573.35
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-15"
+  },
+  {
+    "id": "1983:categorie:1983-2-16",
+    "type": "categorie",
+    "officiele_nummering": "16",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "16. Bescheiden, ontstaan als\nproduct van automatisering.",
+    "benaming_leesweergave": "16. Bescheiden, ontstaan als product van automatisering.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 18,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        7
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          667.8,
+          189.17,
+          677.15
+        ],
+        [
+          92.64,
+          678.12,
+          185.46,
+          687.47
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-16"
+  },
+  {
+    "id": "1983:categorie:1983-2-17",
+    "type": "categorie",
+    "officiele_nummering": "17",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "17. Tekeningen.",
+    "benaming_leesweergave": "17. Tekeningen.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 19,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        8
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          270.84,
+          146.58,
+          280.19
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-17"
+  },
+  {
+    "id": "1983:categorie:1983-2-18",
+    "type": "categorie",
+    "officiele_nummering": "18",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "18. Dubbelen, afschriften,\nkopieën en uittreksels.",
+    "benaming_leesweergave": "18. Dubbelen, afschriften, kopieën en uittreksels.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 20,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        8
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          343.44,
+          178.37,
+          352.79
+        ],
+        [
+          92.64,
+          353.88,
+          167.45,
+          363.23
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-18"
+  },
+  {
+    "id": "1983:categorie:1983-2-19",
+    "type": "categorie",
+    "officiele_nummering": "19",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "19. Geleide-, overdrachts-,\nontvangstbevestigings- en\nrappelbrieven.",
+    "benaming_leesweergave": "19. Geleide-, overdrachts-, ontvangstbevestigings- en rappelbrieven.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 21,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        8
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          519.96,
+          181.61,
+          529.31
+        ],
+        [
+          92.63,
+          530.28,
+          179.99,
+          539.63
+        ],
+        [
+          92.63,
+          540.72,
+          140.33,
+          550.07
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-19"
+  },
+  {
+    "id": "1983:categorie:1983-2-20",
+    "type": "categorie",
+    "officiele_nummering": "20",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "20. Offertes, aanbestedingen\nen leveringen.",
+    "benaming_leesweergave": "20. Offertes, aanbestedingen en leveringen.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 22,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        8
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          561.48,
+          189.71,
+          570.83
+        ],
+        [
+          92.63,
+          571.8,
+          139.97,
+          581.15
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-20"
+  },
+  {
+    "id": "1983:categorie:1983-2-21",
+    "type": "categorie",
+    "officiele_nummering": "21",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "21. Oefeningen en\ncursussen.",
+    "benaming_leesweergave": "21. Oefeningen en cursussen.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 23,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        8
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          634.08,
+          154.54,
+          643.43
+        ],
+        [
+          92.63,
+          644.4,
+          128.93,
+          653.75
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-21"
+  },
+  {
+    "id": "1983:categorie:1983-2-22",
+    "type": "categorie",
+    "officiele_nummering": "22",
+    "hoofdstuk_officiele_nummering": "2",
+    "benaming_letterlijk": "22. Jaarstukken.",
+    "benaming_leesweergave": "22. Jaarstukken.",
+    "parent_id": "1983:hoofdstuk:2",
+    "volgorde": 24,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        8
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          675.6,
+          147.76,
+          684.95
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-2-22"
+  },
+  {
+    "id": "1983:hoofdstuk:3",
+    "type": "hoofdstuk",
+    "officiele_nummering": "3",
+    "benaming_letterlijk": "FUNCTIES",
+    "parent_id": null,
+    "volgorde": 25,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        10
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:hoofdstuk:3.1",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.1",
+    "benaming_letterlijk": "Financiën",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 26,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        10,
+        11,
+        12
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-1-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.1",
+    "benaming_letterlijk": "1. Algemeen financieel\nbeleid en beheer",
+    "benaming_leesweergave": "1. Algemeen financieel beleid en beheer",
+    "parent_id": "1983:hoofdstuk:3.1",
+    "volgorde": 27,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        10
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          138.6,
+          170.87,
+          147.95
+        ],
+        [
+          92.64,
+          148.92,
+          148.67,
+          158.27
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-1-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-1-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "3.1",
+    "benaming_letterlijk": "2. Belastingen: Door de\ngemeente geheven of\ngeïnde belastingen.",
+    "benaming_leesweergave": "2. Belastingen: Door de gemeente geheven of geïnde belastingen.",
+    "parent_id": "1983:hoofdstuk:3.1",
+    "volgorde": 28,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        10
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          190.44,
+          173.39,
+          199.79
+        ],
+        [
+          92.64,
+          200.76,
+          165.42,
+          210.11
+        ],
+        [
+          92.64,
+          211.2,
+          158.34,
+          220.55
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-1-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-1-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.1",
+    "benaming_letterlijk": "3. Geldleningen,\nvoorschotten en kredieten.",
+    "benaming_leesweergave": "3. Geldleningen, voorschotten en kredieten.",
+    "parent_id": "1983:hoofdstuk:3.1",
+    "volgorde": 29,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        10
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          315.0,
+          149.46,
+          324.35
+        ],
+        [
+          92.64,
+          325.32,
+          181.38,
+          334.67
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-1-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-1-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "3.1",
+    "benaming_letterlijk": "4. Subsidies en\nbeschikbaarstelling van\nprijzen.",
+    "benaming_leesweergave": "4. Subsidies en beschikbaarstelling van prijzen.",
+    "parent_id": "1983:hoofdstuk:3.1",
+    "volgorde": 30,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        10
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          408.36,
+          146.15,
+          417.71
+        ],
+        [
+          92.64,
+          418.68,
+          170.87,
+          428.03
+        ],
+        [
+          92.64,
+          429.12,
+          116.81,
+          438.47
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-1-4"
+  },
+  {
+    "id": "1983:categorie:1983-3-1-5",
+    "type": "categorie",
+    "officiele_nummering": "5",
+    "hoofdstuk_officiele_nummering": "3.1",
+    "benaming_letterlijk": "5. Garanties.",
+    "benaming_leesweergave": "5. Garanties.",
+    "parent_id": "1983:hoofdstuk:3.1",
+    "volgorde": 31,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        10
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          605.52,
+          137.81,
+          614.87
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-1-5"
+  },
+  {
+    "id": "1983:categorie:1983-3-1-6",
+    "type": "categorie",
+    "officiele_nummering": "6",
+    "hoofdstuk_officiele_nummering": "3.1",
+    "benaming_letterlijk": "6. Boekhoudkundige\nbescheiden.",
+    "benaming_leesweergave": "6. Boekhoudkundige bescheiden.",
+    "parent_id": "1983:hoofdstuk:3.1",
+    "volgorde": 32,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        10
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          657.48,
+          163.3,
+          666.83
+        ],
+        [
+          92.63,
+          667.8,
+          133.25,
+          677.15
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-1-6"
+  },
+  {
+    "id": "1983:categorie:1983-3-1-7",
+    "type": "categorie",
+    "officiele_nummering": "7",
+    "hoofdstuk_officiele_nummering": "3.1",
+    "benaming_letterlijk": "7. Verzekeringen.",
+    "benaming_leesweergave": "7. Verzekeringen.",
+    "parent_id": "1983:hoofdstuk:3.1",
+    "volgorde": 33,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        11
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          408.36,
+          153.53,
+          417.71
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-1-7"
+  },
+  {
+    "id": "1983:categorie:1983-3-1-8",
+    "type": "categorie",
+    "officiele_nummering": "8",
+    "hoofdstuk_officiele_nummering": "3.1",
+    "benaming_letterlijk": "8. Declaraties.",
+    "benaming_leesweergave": "8. Declaraties.",
+    "parent_id": "1983:hoofdstuk:3.1",
+    "volgorde": 34,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        11
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          553.68,
+          142.85,
+          563.03
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-1-8"
+  },
+  {
+    "id": "1983:categorie:1983-3-1-9",
+    "type": "categorie",
+    "officiele_nummering": "9",
+    "hoofdstuk_officiele_nummering": "3.1",
+    "benaming_letterlijk": "9. Overige.",
+    "benaming_leesweergave": "9. Overige.",
+    "parent_id": "1983:hoofdstuk:3.1",
+    "volgorde": 35,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        11
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          605.52,
+          131.57,
+          614.87
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-1-9"
+  },
+  {
+    "id": "1983:hoofdstuk:3.2",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.2",
+    "benaming_letterlijk": "Beheersmiddelen",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 36,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        12
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-2-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.2",
+    "benaming_letterlijk": "1. Aanschaf.",
+    "benaming_leesweergave": "1. Aanschaf.",
+    "parent_id": "1983:hoofdstuk:3.2",
+    "volgorde": 37,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        12
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          164.52,
+          136.5,
+          173.87
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-2-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-2-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "3.2",
+    "benaming_letterlijk": "2. Gebruik.",
+    "benaming_leesweergave": "2. Gebruik.",
+    "parent_id": "1983:hoofdstuk:3.2",
+    "volgorde": 38,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        12
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          361.68,
+          131.57,
+          371.03
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-2-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-2-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.2",
+    "benaming_letterlijk": "3. Onderhoud, water- en\nenergievoorziening.",
+    "benaming_leesweergave": "3. Onderhoud, water- en energievoorziening.",
+    "parent_id": "1983:hoofdstuk:3.2",
+    "volgorde": 39,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        12
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          444.72,
+          176.15,
+          454.07
+        ],
+        [
+          92.63,
+          455.04,
+          158.21,
+          464.39
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-2-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-2-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "3.2",
+    "benaming_letterlijk": "4. Verkoop, inruil en\ndergelijke.",
+    "benaming_leesweergave": "4. Verkoop, inruil en dergelijke.",
+    "parent_id": "1983:hoofdstuk:3.2",
+    "volgorde": 40,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        12
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          486.24,
+          161.63,
+          495.59
+        ],
+        [
+          92.63,
+          496.56,
+          126.89,
+          505.91
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-2-4"
+  },
+  {
+    "id": "1983:hoofdstuk:3.3",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.3",
+    "benaming_letterlijk": "Eigendommen en werken",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 41,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        12,
+        13,
+        14
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-3-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.3",
+    "benaming_letterlijk": "1. Verkrijging en verlies.",
+    "benaming_leesweergave": "1. Verkrijging en verlies.",
+    "parent_id": "1983:hoofdstuk:3.3",
+    "volgorde": 42,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        13
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          307.2,
+          175.02,
+          316.55
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-3-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-3-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "3.3",
+    "benaming_letterlijk": "2. Stichting, aanleg,\nverbetering, restauratie,\nwijziging, regeling van de\nbestemming van en\nbijkomende voorzieningen\naan gebouwen, werken,\nterreinen en wegen,\ninstallaties, apparatuur en\nmachines.",
+    "benaming_leesweergave": "2. Stichting, aanleg, verbetering, restauratie, wijziging, regeling van de bestemming van en bijkomende voorzieningen aan gebouwen, werken, terreinen en wegen, installaties, apparatuur en machines.",
+    "parent_id": "1983:hoofdstuk:3.3",
+    "volgorde": 43,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        13
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          390.24,
+          160.73,
+          399.59
+        ],
+        [
+          92.64,
+          400.56,
+          172.01,
+          409.91
+        ],
+        [
+          92.64,
+          411.0,
+          176.75,
+          420.35
+        ],
+        [
+          92.64,
+          421.32,
+          158.39,
+          430.67
+        ],
+        [
+          92.64,
+          431.76,
+          179.87,
+          441.11
+        ],
+        [
+          92.64,
+          442.08,
+          172.37,
+          451.43
+        ],
+        [
+          92.64,
+          452.52,
+          158.93,
+          461.87
+        ],
+        [
+          92.64,
+          462.84,
+          178.79,
+          472.19
+        ],
+        [
+          92.64,
+          473.16,
+          126.89,
+          482.51
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-3-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-3-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.3",
+    "benaming_letterlijk": "3. Gebruik:\nZakelijke, persoonlijke en\nandere rechten als\nerfpacht, opstal,\nerfdienstbaarheid,\nvruchtgebruik, huur en\npacht, verhuur en\nverpachting\n(in)gebruikgeving, jacht-\nen visrecht en dergelijke.",
+    "benaming_leesweergave": "3. Gebruik: Zakelijke, persoonlijke en andere rechten als erfpacht, opstal, erfdienstbaarheid, vruchtgebruik, huur en pacht, verhuur en verpachting (in)gebruikgeving, jacht- en visrecht en dergelijke.",
+    "parent_id": "1983:hoofdstuk:3.3",
+    "volgorde": 44,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        14
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          104.76,
+          131.58,
+          114.11
+        ],
+        [
+          92.64,
+          115.2,
+          177.11,
+          124.55
+        ],
+        [
+          92.64,
+          125.52,
+          154.85,
+          134.87
+        ],
+        [
+          92.64,
+          135.96,
+          146.1,
+          145.31
+        ],
+        [
+          92.64,
+          146.28,
+          152.94,
+          155.63
+        ],
+        [
+          92.64,
+          156.72,
+          167.51,
+          166.07
+        ],
+        [
+          92.64,
+          167.04,
+          151.31,
+          176.39
+        ],
+        [
+          92.64,
+          177.48,
+          131.63,
+          186.83
+        ],
+        [
+          92.64,
+          187.8,
+          172.91,
+          197.15
+        ],
+        [
+          92.64,
+          198.24,
+          175.74,
+          207.59
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-3-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-3-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "3.3",
+    "benaming_letterlijk": "4. Gewoon onderhoud,\nschoonhouden, water- en\nenergievoorziening.",
+    "benaming_leesweergave": "4. Gewoon onderhoud, schoonhouden, water- en energievoorziening.",
+    "parent_id": "1983:hoofdstuk:3.3",
+    "volgorde": 45,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        14
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          219.0,
+          171.05,
+          228.35
+        ],
+        [
+          92.64,
+          229.32,
+          177.47,
+          238.67
+        ],
+        [
+          92.64,
+          239.76,
+          158.21,
+          249.11
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-3-4"
+  },
+  {
+    "id": "1983:categorie:1983-3-3-5",
+    "type": "categorie",
+    "officiele_nummering": "5",
+    "hoofdstuk_officiele_nummering": "3.3",
+    "benaming_letterlijk": "5. Bewaking en\nbescherming.",
+    "benaming_leesweergave": "5. Bewaking en bescherming.",
+    "parent_id": "1983:hoofdstuk:3.3",
+    "volgorde": 46,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        14
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          343.44,
+          146.03,
+          352.79
+        ],
+        [
+          92.64,
+          353.88,
+          137.81,
+          363.23
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-3-5"
+  },
+  {
+    "id": "1983:categorie:1983-3-3-6",
+    "type": "categorie",
+    "officiele_nummering": "6",
+    "hoofdstuk_officiele_nummering": "3.3",
+    "benaming_letterlijk": "6. Exploitatie.",
+    "benaming_leesweergave": "6. Exploitatie.",
+    "parent_id": "1983:hoofdstuk:3.3",
+    "volgorde": 47,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        14
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          374.64,
+          139.97,
+          383.99
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-3-6"
+  },
+  {
+    "id": "1983:categorie:1983-3-3-7",
+    "type": "categorie",
+    "officiele_nummering": "7",
+    "hoofdstuk_officiele_nummering": "3.3",
+    "benaming_letterlijk": "7. Verzekering.",
+    "benaming_leesweergave": "7. Verzekering.",
+    "parent_id": "1983:hoofdstuk:3.3",
+    "volgorde": 48,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        14
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          395.4,
+          145.25,
+          404.75
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-3-7"
+  },
+  {
+    "id": "1983:hoofdstuk:3.4",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.4",
+    "benaming_letterlijk": "Personeel",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 49,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        14,
+        15
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-4-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.4",
+    "benaming_letterlijk": "1. Individuele\npersoneelsbescheiden.",
+    "benaming_leesweergave": "1. Individuele personeelsbescheiden.",
+    "parent_id": "1983:hoofdstuk:3.4",
+    "volgorde": 50,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        14
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          488.76,
+          139.07,
+          498.11
+        ],
+        [
+          92.64,
+          499.2,
+          170.1,
+          508.55
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-4-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-4-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "3.4",
+    "benaming_letterlijk": "2. Sollicitatiestukken.",
+    "benaming_leesweergave": "2. Sollicitatiestukken.",
+    "parent_id": "1983:hoofdstuk:3.4",
+    "volgorde": 51,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        15
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          208.56,
+          164.93,
+          217.91
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-4-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-4-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.4",
+    "benaming_letterlijk": "3. Salarisadministratie.",
+    "benaming_leesweergave": "3. Salarisadministratie.",
+    "parent_id": "1983:hoofdstuk:3.4",
+    "volgorde": 52,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        15
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          250.08,
+          170.81,
+          259.43
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-4-3"
+  },
+  {
+    "id": "1983:hoofdstuk:3.5",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.5",
+    "benaming_letterlijk": "Politie",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 53,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        15,
+        16,
+        17
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-5-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.5",
+    "benaming_letterlijk": "1. Dag- en\nnachtrapporten.",
+    "benaming_leesweergave": "1. Dag- en nachtrapporten.",
+    "parent_id": "1983:hoofdstuk:3.5",
+    "volgorde": 54,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        15
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          343.44,
+          129.95,
+          352.79
+        ],
+        [
+          92.64,
+          353.88,
+          145.38,
+          363.23
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-5-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-5-2-1",
+    "type": "categorie",
+    "officiele_nummering": "2.1",
+    "hoofdstuk_officiele_nummering": "3.5",
+    "benaming_letterlijk": "2.1. Justitiële\nonderzoeken.",
+    "benaming_leesweergave": "2.1. Justitiële onderzoeken.",
+    "parent_id": "1983:hoofdstuk:3.5",
+    "volgorde": 55,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        15
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          457.68,
+          138.71,
+          467.03
+        ],
+        [
+          92.64,
+          468.0,
+          138.05,
+          477.35
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-5-2-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-5-2-2",
+    "type": "categorie",
+    "officiele_nummering": "2.2",
+    "hoofdstuk_officiele_nummering": "3.5",
+    "benaming_letterlijk": "2.2. Overige\nonderzoeken, niet vallend\nonder 2.1.",
+    "benaming_leesweergave": "2.2. Overige onderzoeken, niet vallend onder 2.1.",
+    "parent_id": "1983:hoofdstuk:3.5",
+    "volgorde": 56,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        15
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          696.36,
+          135.83,
+          705.71
+        ],
+        [
+          92.63,
+          706.68,
+          178.43,
+          716.03
+        ],
+        [
+          92.63,
+          717.12,
+          126.53,
+          726.47
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-5-2-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-5-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.5",
+    "benaming_letterlijk": "3. Opsporing en bewaring\nvan personen en\ngoederen.",
+    "benaming_leesweergave": "3. Opsporing en bewaring van personen en goederen.",
+    "parent_id": "1983:hoofdstuk:3.5",
+    "volgorde": 57,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        16
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          64.68,
+          180.71,
+          74.03
+        ],
+        [
+          92.64,
+          75.0,
+          148.79,
+          84.35
+        ],
+        [
+          92.64,
+          85.44,
+          126.42,
+          94.79
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-5-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-5-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "3.5",
+    "benaming_letterlijk": "4. Hulpmiddelen ter\nopsporing en herkenning.",
+    "benaming_leesweergave": "4. Hulpmiddelen ter opsporing en herkenning.",
+    "parent_id": "1983:hoofdstuk:3.5",
+    "volgorde": 58,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        17
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          117.84,
+          159.95,
+          127.19
+        ],
+        [
+          92.64,
+          128.16,
+          177.54,
+          137.51
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-5-4"
+  },
+  {
+    "id": "1983:categorie:1983-3-5-5",
+    "type": "categorie",
+    "officiele_nummering": "5",
+    "hoofdstuk_officiele_nummering": "3.5",
+    "benaming_letterlijk": "5. Verkeersveiligheid.",
+    "benaming_leesweergave": "5. Verkeersveiligheid.",
+    "parent_id": "1983:hoofdstuk:3.5",
+    "volgorde": 59,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        17
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          315.0,
+          166.61,
+          324.35
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-5-5"
+  },
+  {
+    "id": "1983:categorie:1983-3-5-6",
+    "type": "categorie",
+    "officiele_nummering": "6",
+    "hoofdstuk_officiele_nummering": "3.5",
+    "benaming_letterlijk": "6. Toezicht op\nvreemdelingen.",
+    "benaming_leesweergave": "6. Toezicht op vreemdelingen.",
+    "parent_id": "1983:hoofdstuk:3.5",
+    "volgorde": 60,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        17
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          356.52,
+          142.07,
+          365.87
+        ],
+        [
+          92.63,
+          366.84,
+          144.05,
+          376.19
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-5-6"
+  },
+  {
+    "id": "1983:hoofdstuk:3.6",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.6",
+    "benaming_letterlijk": "Burgerlijke stand, bevolking, militaire zaken en verkiezingen",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 61,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        17,
+        18,
+        19
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-6-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "1. Burgerlijke stand.",
+    "benaming_leesweergave": "1. Burgerlijke stand.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 62,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        17
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          460.2,
+          161.22,
+          469.55
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "2. Bevolking.",
+    "benaming_leesweergave": "2. Bevolking.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 63,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        18
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          146.28,
+          137.81,
+          155.63
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "3. Nationaliteit.",
+    "benaming_leesweergave": "3. Nationaliteit.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 64,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        18
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          509.52,
+          144.52,
+          518.87
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "4. Paspoorten,\ntoeristenkaarten en\nandere reispapieren.",
+    "benaming_leesweergave": "4. Paspoorten, toeristenkaarten en andere reispapieren.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 65,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        18
+      ],
+      "regel_bboxes": [
+        [
+          92.62,
+          634.08,
+          143.68,
+          643.43
+        ],
+        [
+          92.62,
+          644.4,
+          157.06,
+          653.75
+        ],
+        [
+          92.62,
+          654.84,
+          161.56,
+          664.19
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-4"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-5",
+    "type": "categorie",
+    "officiele_nummering": "5",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "5. Volkstelling.",
+    "benaming_leesweergave": "5. Volkstelling.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 66,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        18
+      ],
+      "regel_bboxes": [
+        [
+          92.62,
+          706.68,
+          143.2,
+          716.03
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-5"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-6",
+    "type": "categorie",
+    "officiele_nummering": "6",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "6. Straatnaamgeving.",
+    "benaming_leesweergave": "6. Straatnaamgeving.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 67,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          73.68,
+          166.26,
+          83.03
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-6"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-7",
+    "type": "categorie",
+    "officiele_nummering": "7",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "7. Huisnummering.",
+    "benaming_leesweergave": "7. Huisnummering.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 68,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          104.76,
+          157.86,
+          114.11
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-7"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-8",
+    "type": "categorie",
+    "officiele_nummering": "8",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "8. Landsverdediging.",
+    "benaming_leesweergave": "8. Landsverdediging.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 69,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          146.28,
+          164.58,
+          155.63
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-8"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-9",
+    "type": "categorie",
+    "officiele_nummering": "9",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "9. Verkiezingen en\nbenoeming leden\nvertegenwoordigende\nlichamen.",
+    "benaming_leesweergave": "9. Verkiezingen en benoeming leden vertegenwoordigende lichamen.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 70,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          291.6,
+          157.07,
+          300.95
+        ],
+        [
+          92.64,
+          302.04,
+          150.35,
+          311.39
+        ],
+        [
+          92.64,
+          312.36,
+          164.75,
+          321.71
+        ],
+        [
+          92.64,
+          322.8,
+          124.86,
+          332.15
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-9"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-10",
+    "type": "categorie",
+    "officiele_nummering": "10",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "10. Inentingen.",
+    "benaming_leesweergave": "10. Inentingen.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 71,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          519.96,
+          142.37,
+          529.31
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-10"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-11",
+    "type": "categorie",
+    "officiele_nummering": "11",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "11. Leerplicht.",
+    "benaming_leesweergave": "11. Leerplicht.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 72,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          540.72,
+          139.97,
+          550.07
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-11"
+  },
+  {
+    "id": "1983:categorie:1983-3-6-12",
+    "type": "categorie",
+    "officiele_nummering": "12",
+    "hoofdstuk_officiele_nummering": "3.6",
+    "benaming_letterlijk": "12. Vreemdelingenwet.",
+    "benaming_leesweergave": "12. Vreemdelingenwet.",
+    "parent_id": "1983:hoofdstuk:3.6",
+    "volgorde": 73,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          561.48,
+          169.49,
+          570.83
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-6-12"
+  },
+  {
+    "id": "1983:hoofdstuk:3.7",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.7",
+    "benaming_letterlijk": "Gezondheidszorg",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 74,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19,
+        20,
+        21
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-7-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.7",
+    "benaming_letterlijk": "1. Gezondheidszorg ten\naanzien van groepen van\npersonen.",
+    "benaming_leesweergave": "1. Gezondheidszorg ten aanzien van groepen van personen.",
+    "parent_id": "1983:hoofdstuk:3.7",
+    "volgorde": 75,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          644.4,
+          174.47,
+          653.75
+        ],
+        [
+          92.64,
+          654.84,
+          177.23,
+          664.19
+        ],
+        [
+          92.64,
+          665.16,
+          126.06,
+          674.51
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-7-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-7-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "3.7",
+    "benaming_letterlijk": "2. Gezondheidszorg ten\naanzien van individuele\npersonen en objecten.",
+    "benaming_leesweergave": "2. Gezondheidszorg ten aanzien van individuele personen en objecten.",
+    "parent_id": "1983:hoofdstuk:3.7",
+    "volgorde": 76,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        19
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          685.92,
+          174.47,
+          695.27
+        ],
+        [
+          92.64,
+          696.36,
+          170.87,
+          705.71
+        ],
+        [
+          92.64,
+          706.68,
+          167.09,
+          716.03
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-7-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-7-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.7",
+    "benaming_letterlijk": "3. Besmettelijke ziekten.",
+    "benaming_leesweergave": "3. Besmettelijke ziekten.",
+    "parent_id": "1983:hoofdstuk:3.7",
+    "volgorde": 77,
+    "bronstatus": "aanvulling_1985",
+    "bronjaar": 1985,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        21
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          304.56,
+          175.73,
+          313.91
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-7-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-7-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "3.7",
+    "benaming_letterlijk": "4. Ambulancevervoer.",
+    "benaming_leesweergave": "4. Ambulancevervoer.",
+    "parent_id": "1983:hoofdstuk:3.7",
+    "volgorde": 78,
+    "bronstatus": "aanvulling_1985",
+    "bronjaar": 1985,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        21
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          356.52,
+          167.93,
+          365.87
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-7-4"
+  },
+  {
+    "id": "1983:categorie:1983-3-7-5",
+    "type": "categorie",
+    "officiele_nummering": "5",
+    "hoofdstuk_officiele_nummering": "3.7",
+    "benaming_letterlijk": "5. Lijkbezorging.",
+    "benaming_leesweergave": "5. Lijkbezorging.",
+    "parent_id": "1983:hoofdstuk:3.7",
+    "volgorde": 79,
+    "bronstatus": "aanvulling_1985",
+    "bronjaar": 1985,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        21
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          398.04,
+          149.33,
+          407.39
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-7-5"
+  },
+  {
+    "id": "1983:categorie:1983-3-7-6",
+    "type": "categorie",
+    "officiele_nummering": "6",
+    "hoofdstuk_officiele_nummering": "3.7",
+    "benaming_letterlijk": "6. Levensmiddelen en\ngebruiksartikelen.",
+    "benaming_leesweergave": "6. Levensmiddelen en gebruiksartikelen.",
+    "parent_id": "1983:hoofdstuk:3.7",
+    "volgorde": 80,
+    "bronstatus": "aanvulling_1985",
+    "bronjaar": 1985,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        21
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          439.44,
+          168.35,
+          448.79
+        ],
+        [
+          92.63,
+          449.88,
+          151.61,
+          459.23
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-7-6"
+  },
+  {
+    "id": "1983:hoofdstuk:3.8",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.8",
+    "benaming_letterlijk": "Ruimtelijke ordening, (volks)huisvesting en bouwtoezicht",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 81,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        21,
+        22
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-8-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.8",
+    "benaming_letterlijk": "1. Regeling.",
+    "benaming_leesweergave": "1. Regeling.",
+    "parent_id": "1983:hoofdstuk:3.8",
+    "volgorde": 82,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        21
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          556.2,
+          134.82,
+          565.55
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-8-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-8-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "3.8",
+    "benaming_letterlijk": "2. Stichting (bouw en\naanleg) en gebruik.",
+    "benaming_leesweergave": "2. Stichting (bouw en aanleg) en gebruik.",
+    "parent_id": "1983:hoofdstuk:3.8",
+    "volgorde": 83,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        21
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          660.0,
+          164.75,
+          669.35
+        ],
+        [
+          92.64,
+          670.44,
+          157.01,
+          679.79
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-8-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-8-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.8",
+    "benaming_letterlijk": "3. Toezicht.",
+    "benaming_leesweergave": "3. Toezicht.",
+    "parent_id": "1983:hoofdstuk:3.8",
+    "volgorde": 84,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        22
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          221.52,
+          133.61,
+          230.87
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-8-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-8-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "3.8",
+    "benaming_letterlijk": "4. Financiering,\nsubsidiëring en bijdragen.",
+    "benaming_leesweergave": "4. Financiering, subsidiëring en bijdragen.",
+    "parent_id": "1983:hoofdstuk:3.8",
+    "volgorde": 85,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        22
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          252.72,
+          146.09,
+          262.07
+        ],
+        [
+          92.63,
+          263.04,
+          178.37,
+          272.39
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-8-4"
+  },
+  {
+    "id": "1983:categorie:1983-3-8-5",
+    "type": "categorie",
+    "officiele_nummering": "5",
+    "hoofdstuk_officiele_nummering": "3.8",
+    "benaming_letterlijk": "5. Woningwetwoningen.",
+    "benaming_leesweergave": "5. Woningwetwoningen.",
+    "parent_id": "1983:hoofdstuk:3.8",
+    "volgorde": 86,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        22
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          325.32,
+          174.41,
+          334.67
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-8-5"
+  },
+  {
+    "id": "1983:hoofdstuk:3.9",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.9",
+    "benaming_letterlijk": "Water- en energievoorziening",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 87,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        22,
+        23
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-9-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.9",
+    "benaming_letterlijk": "1. Leiding- en\nkabelnetten, installaties,\napparatuur en machines.",
+    "benaming_leesweergave": "1. Leiding- en kabelnetten, installaties, apparatuur en machines.",
+    "parent_id": "1983:hoofdstuk:3.9",
+    "volgorde": 88,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        22
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          530.28,
+          140.27,
+          539.63
+        ],
+        [
+          92.64,
+          540.72,
+          172.98,
+          550.07
+        ],
+        [
+          92.64,
+          551.04,
+          175.86,
+          560.39
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-9-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-9-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "3.9",
+    "benaming_letterlijk": "2. Aansluitingen.",
+    "benaming_leesweergave": "2. Aansluitingen.",
+    "parent_id": "1983:hoofdstuk:3.9",
+    "volgorde": 89,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        22
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          582.24,
+          150.3,
+          591.59
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-9-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-9-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.9",
+    "benaming_letterlijk": "3. Producten.",
+    "benaming_leesweergave": "3. Producten.",
+    "parent_id": "1983:hoofdstuk:3.9",
+    "volgorde": 90,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        22
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          634.08,
+          139.5,
+          643.43
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-9-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-9-3-1",
+    "type": "categorie",
+    "officiele_nummering": "3.1",
+    "hoofdstuk_officiele_nummering": "3.9",
+    "benaming_letterlijk": "3.1. Verkrijging.",
+    "benaming_leesweergave": "3.1. Verkrijging.",
+    "parent_id": "1983:hoofdstuk:3.9",
+    "volgorde": 91,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        22
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          644.4,
+          147.05,
+          653.75
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-9-3-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-9-3-2",
+    "type": "categorie",
+    "officiele_nummering": "3.2",
+    "hoofdstuk_officiele_nummering": "3.9",
+    "benaming_letterlijk": "3.2. Behandeling.",
+    "benaming_leesweergave": "3.2. Behandeling.",
+    "parent_id": "1983:hoofdstuk:3.9",
+    "volgorde": 92,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        22
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          685.92,
+          153.29,
+          695.27
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-9-3-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-9-3-3",
+    "type": "categorie",
+    "officiele_nummering": "3.3",
+    "hoofdstuk_officiele_nummering": "3.9",
+    "benaming_letterlijk": "3.3. Levering.",
+    "benaming_leesweergave": "3.3. Levering.",
+    "parent_id": "1983:hoofdstuk:3.9",
+    "volgorde": 93,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        23
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          65.88,
+          140.34,
+          75.23
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-9-3-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-9-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "3.9",
+    "benaming_letterlijk": "4. Verhuur van apparaten.",
+    "benaming_leesweergave": "4. Verhuur van apparaten.",
+    "parent_id": "1983:hoofdstuk:3.9",
+    "volgorde": 94,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        23
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          180.0,
+          182.09,
+          189.35
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-9-4"
+  },
+  {
+    "id": "1983:categorie:1983-3-9-5",
+    "type": "categorie",
+    "officiele_nummering": "5",
+    "hoofdstuk_officiele_nummering": "3.9",
+    "benaming_letterlijk": "5. Installateurs en fitters.",
+    "benaming_leesweergave": "5. Installateurs en fitters.",
+    "parent_id": "1983:hoofdstuk:3.9",
+    "volgorde": 95,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        23
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          211.2,
+          176.7,
+          220.55
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-9-5"
+  },
+  {
+    "id": "1983:hoofdstuk:3.10",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.10",
+    "benaming_letterlijk": "Sociale zorg",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 96,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        23
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-10-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.10",
+    "benaming_letterlijk": "1. Bijstand, hulpverlening.",
+    "benaming_leesweergave": "1. Bijstand, hulpverlening.",
+    "parent_id": "1983:hoofdstuk:3.10",
+    "volgorde": 97,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        23
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          294.24,
+          180.9,
+          303.59
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-10-1"
+  },
+  {
+    "id": "1983:hoofdstuk:3.11",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.11",
+    "benaming_letterlijk": "Onderwijs",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 98,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        23,
+        24,
+        25
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-11-1",
+    "type": "categorie",
+    "officiele_nummering": "1",
+    "hoofdstuk_officiele_nummering": "3.11",
+    "benaming_letterlijk": "1. Organisatie van\nonderwijs.",
+    "benaming_leesweergave": "1. Organisatie van onderwijs.",
+    "parent_id": "1983:hoofdstuk:3.11",
+    "volgorde": 99,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        23
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          553.68,
+          155.87,
+          563.03
+        ],
+        [
+          92.64,
+          564.0,
+          126.54,
+          573.35
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-11-1"
+  },
+  {
+    "id": "1983:categorie:1983-3-11-2",
+    "type": "categorie",
+    "officiele_nummering": "2",
+    "hoofdstuk_officiele_nummering": "3.11",
+    "benaming_letterlijk": "2. Financiële\naangelegenheden.",
+    "benaming_leesweergave": "2. Financiële aangelegenheden.",
+    "parent_id": "1983:hoofdstuk:3.11",
+    "volgorde": 100,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        23
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          647.04,
+          137.39,
+          656.39
+        ],
+        [
+          92.64,
+          657.48,
+          154.85,
+          666.83
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-11-2"
+  },
+  {
+    "id": "1983:categorie:1983-3-11-3",
+    "type": "categorie",
+    "officiele_nummering": "3",
+    "hoofdstuk_officiele_nummering": "3.11",
+    "benaming_letterlijk": "3. Leerlingenadministratie\nen –correspondentie.",
+    "benaming_leesweergave": "3. Leerlingenadministratie en –correspondentie.",
+    "parent_id": "1983:hoofdstuk:3.11",
+    "volgorde": 101,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        24
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          333.12,
+          180.95,
+          342.47
+        ],
+        [
+          92.63,
+          343.44,
+          163.25,
+          352.79
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-11-3"
+  },
+  {
+    "id": "1983:categorie:1983-3-11-4",
+    "type": "categorie",
+    "officiele_nummering": "4",
+    "hoofdstuk_officiele_nummering": "3.11",
+    "benaming_letterlijk": "4. Onderwijsresultaten\nvan leerlingen.",
+    "benaming_leesweergave": "4. Onderwijsresultaten van leerlingen.",
+    "parent_id": "1983:hoofdstuk:3.11",
+    "volgorde": 102,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        24
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          468.0,
+          169.66,
+          477.35
+        ],
+        [
+          92.63,
+          478.44,
+          141.65,
+          487.79
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-11-4"
+  },
+  {
+    "id": "1983:categorie:1983-3-11-5",
+    "type": "categorie",
+    "officiele_nummering": "5",
+    "hoofdstuk_officiele_nummering": "3.11",
+    "benaming_letterlijk": "5. Leerplicht.",
+    "benaming_leesweergave": "5. Leerplicht.",
+    "parent_id": "1983:hoofdstuk:3.11",
+    "volgorde": 103,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        24
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          551.04,
+          137.8,
+          560.39
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-11-5"
+  },
+  {
+    "id": "1983:categorie:1983-3-11-6",
+    "type": "categorie",
+    "officiele_nummering": "6",
+    "hoofdstuk_officiele_nummering": "3.11",
+    "benaming_letterlijk": "6. Schoolgebouwen en –\nterreinen.",
+    "benaming_leesweergave": "6. Schoolgebouwen en – terreinen.",
+    "parent_id": "1983:hoofdstuk:3.11",
+    "volgorde": 104,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        24
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          602.88,
+          177.46,
+          612.23
+        ],
+        [
+          92.63,
+          613.32,
+          124.36,
+          622.67
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-11-6"
+  },
+  {
+    "id": "1983:categorie:1983-3-11-7",
+    "type": "categorie",
+    "officiele_nummering": "7",
+    "hoofdstuk_officiele_nummering": "3.11",
+    "benaming_letterlijk": "7. Personeel.",
+    "benaming_leesweergave": "7. Personeel.",
+    "parent_id": "1983:hoofdstuk:3.11",
+    "volgorde": 105,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        24
+      ],
+      "regel_bboxes": [
+        [
+          92.63,
+          665.16,
+          139.0,
+          674.51
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-11-7"
+  },
+  {
+    "id": "1983:categorie:1983-3-11-8",
+    "type": "categorie",
+    "officiele_nummering": "8",
+    "hoofdstuk_officiele_nummering": "3.11",
+    "benaming_letterlijk": "8. Schoolgelden.",
+    "benaming_leesweergave": "8. Schoolgelden.",
+    "parent_id": "1983:hoofdstuk:3.11",
+    "volgorde": 106,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        25
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          94.44,
+          150.78,
+          103.79
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-11-8"
+  },
+  {
+    "id": "1983:hoofdstuk:3.12",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.12",
+    "benaming_letterlijk": "Bescherming bevolking",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 107,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        25
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-12-ongenummerd",
+    "type": "categorie",
+    "officiele_nummering": null,
+    "hoofdstuk_officiele_nummering": "3.12",
+    "benaming_letterlijk": "Bescherming bevolking.",
+    "benaming_leesweergave": "Bescherming bevolking.",
+    "parent_id": "1983:hoofdstuk:3.12",
+    "volgorde": 108,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        25
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          198.24,
+          172.5,
+          207.59
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-12-ongenummerd"
+  },
+  {
+    "id": "1983:hoofdstuk:3.13",
+    "type": "functiehoofdstuk",
+    "officiele_nummering": "3.13",
+    "benaming_letterlijk": "Verkeer",
+    "parent_id": "1983:hoofdstuk:3",
+    "volgorde": 109,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        25
+      ],
+      "regel_bboxes": []
+    }
+  },
+  {
+    "id": "1983:categorie:1983-3-13-ongenummerd",
+    "type": "categorie",
+    "officiele_nummering": null,
+    "hoofdstuk_officiele_nummering": "3.13",
+    "benaming_letterlijk": "Verkeer.",
+    "benaming_leesweergave": "Verkeer.",
+    "parent_id": "1983:hoofdstuk:3.13",
+    "volgorde": 110,
+    "bronstatus": "oorspronkelijke_lijst_1983",
+    "bronjaar": 1983,
+    "bronlocatie": {
+      "bron_id": "vernietigingslijst-gemeentearchieven-1983",
+      "pdf_paginas": [
+        25
+      ],
+      "regel_bboxes": [
+        [
+          92.64,
+          457.68,
+          121.14,
+          467.03
+        ]
+      ]
+    },
+    "bronrecord_id": "1983-3-13-ongenummerd"
+  }
+]

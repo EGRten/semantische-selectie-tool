@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zelfstandige werkdataset Vernietigingslijst 1983",
+  "type": "object",
+  "required": ["structuur", "selectiegegevens", "bepalingen", "manifest"],
+  "additionalProperties": false,
+  "properties": {
+    "structuur": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "officiele_nummering", "benaming_letterlijk", "parent_id", "volgorde", "bronlocatie"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^1983:(hoofdstuk|categorie):"},
+          "type": {"enum": ["hoofdstuk", "functiehoofdstuk", "categorie"]},
+          "officiele_nummering": {"type": ["string", "null"]},
+          "hoofdstuk_officiele_nummering": {"type": "string"},
+          "benaming_letterlijk": {"type": "string"},
+          "benaming_leesweergave": {"type": "string"},
+          "parent_id": {"type": ["string", "null"]},
+          "volgorde": {"type": "integer", "minimum": 1},
+          "bronstatus": {"enum": ["oorspronkelijke_lijst_1983", "aanvulling_1985"]},
+          "bronjaar": {"type": "integer"},
+          "bronrecord_id": {"type": "string"},
+          "bronlocatie": {"$ref": "#/$defs/bronlocatie"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "selectiegegevens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "structuur_id", "bronrecord_id", "categorie_bronrecord_id", "officiele_categorienummering", "hoofdstuk_officiele_nummering", "omschrijving_letterlijk", "omschrijving_leesweergave", "vernietigingstermijn_letterlijk", "vernietigingstermijn_leesweergave", "toelichting_letterlijk", "toelichting_leesweergave", "regeltype", "waardering", "bronstatus", "bronjaar", "bronlocatie"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^1983:regel:"},
+          "structuur_id": {"type": "string", "pattern": "^1983:categorie:"},
+          "bronrecord_id": {"type": "string"},
+          "categorie_bronrecord_id": {"type": "string"},
+          "officiele_categorienummering": {"type": ["string", "null"]},
+          "hoofdstuk_officiele_nummering": {"type": "string"},
+          "omschrijving_letterlijk": {"type": ["string", "null"]},
+          "omschrijving_leesweergave": {"type": ["string", "null"]},
+          "vernietigingstermijn_letterlijk": {"type": ["string", "null"]},
+          "vernietigingstermijn_leesweergave": {"type": ["string", "null"]},
+          "toelichting_letterlijk": {"type": ["string", "null"]},
+          "toelichting_leesweergave": {"type": ["string", "null"]},
+          "regeltype": {"enum": ["vernietigingsvoorschrift_met_expliciete_termijn", "inleidings_of_verwijzingsrij_zonder_expliciete_termijn"]},
+          "waardering": {
+            "type": "object",
+            "required": ["letterlijke_bronwaarde", "presentatie_indicatie", "herkomst_indicatie"],
+            "properties": {
+              "letterlijke_bronwaarde": {"type": "null"},
+              "presentatie_indicatie": {"enum": ["vernietigen", null]},
+              "herkomst_indicatie": {"enum": ["aard_en_toepassingsbereik_vernietigingslijst", null]}
+            },
+            "additionalProperties": false
+          },
+          "bronstatus": {"enum": ["oorspronkelijke_lijst_1983", "aanvulling_1985"]},
+          "bronjaar": {"enum": [1983, 1985]},
+          "bronlocatie": {"$ref": "#/$defs/bronlocatie"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "bepalingen": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "bronrecord_id", "soort", "bronjaar", "letterlijke_tekst", "bronlocatie"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^1983:bepaling:"},
+          "bronrecord_id": {"type": "string"},
+          "soort": {"type": "string"},
+          "bronjaar": {"type": "integer"},
+          "letterlijke_tekst": {"type": "string"},
+          "bronlocatie": {"$ref": "#/$defs/bronlocatie"},
+          "betreft": {}
+        },
+        "additionalProperties": false
+      }
+    },
+    "manifest": {
+      "type": "object",
+      "required": ["selectielijst_id", "datasetversie", "bron_id", "bronversie", "bron_pdf_sha256", "bronbestanden_sha256", "generator", "aantallen", "bestanden_sha256"],
+      "properties": {
+        "selectielijst_id": {"const": "1983"},
+        "datasetversie": {"type": "string"},
+        "bron_id": {"const": "vernietigingslijst-gemeentearchieven-1983"},
+        "bronversie": {"const": "v1"},
+        "bron_pdf_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "bronbestanden_sha256": {"$ref": "#/$defs/hashobject"},
+        "generator": {"type": "string"},
+        "aantallen": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+        "bestanden_sha256": {"$ref": "#/$defs/hashobject"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "bronlocatie": {
+      "type": "object",
+      "required": ["bron_id", "pdf_paginas", "regel_bboxes"],
+      "properties": {
+        "bron_id": {"const": "vernietigingslijst-gemeentearchieven-1983"},
+        "pdf_paginas": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1, "maximum": 25}},
+        "regel_bboxes": {"type": "array", "items": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}}}
+      },
+      "additionalProperties": false
+    },
+    "hashobject": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}
+  }
+}
