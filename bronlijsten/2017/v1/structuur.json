@@ -1,9 +1,343 @@
 [
   {
-    "id": "proces-0001",
-    "type": "procestype_fragment",
+    "id": "kop-0001",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1\t Algemene toelichting",
+    "pdf_pagina": 8,
+    "bbox": [
+      175.91,
+      349.8,
+      406.51,
+      373.5
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0002",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1.1\t Inleiding",
+    "pdf_pagina": 8,
+    "bbox": [
+      133.39,
+      415.85,
+      197.19,
+      427.7
+    ],
+    "ouder_id": "kop-0018",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0003",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1.2\t Uitgangspunten",
+    "pdf_pagina": 9,
+    "bbox": [
+      113.39,
+      132.38,
+      214.96,
+      144.23
+    ],
+    "ouder_id": "kop-0018",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0004",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1.3\t Beginselen voor bewaring en vernietiging",
+    "pdf_pagina": 11,
+    "bbox": [
+      113.39,
+      302.46,
+      336.86,
+      314.31
+    ],
+    "ouder_id": "kop-0018",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0005",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1.4\t Opbouw selectielijst",
+    "pdf_pagina": 12,
+    "bbox": [
+      113.39,
+      500.89,
+      231.64,
+      512.74
+    ],
+    "ouder_id": "kop-0018",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0006",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1.5\t Gebruik van de selectielijst door de zorgdrager",
+    "pdf_pagina": 16,
+    "bbox": [
+      113.39,
+      330.81,
+      356.68,
+      342.66
+    ],
+    "ouder_id": "kop-0018",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0007",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1.6\t Juridische werking van de Selectielijst",
+    "pdf_pagina": 18,
+    "bbox": [
+      113.39,
+      444.19,
+      313.9,
+      456.04
+    ],
+    "ouder_id": "kop-0018",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0008",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1.7\t Strategisch Informatieoverleg en vaststellingsprocedure",
+    "pdf_pagina": 21,
+    "bbox": [
+      113.39,
+      89.86,
+      401.88,
+      101.71
+    ],
+    "ouder_id": "kop-0018",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0009",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1.8\t Terminologie",
+    "pdf_pagina": 23,
+    "bbox": [
+      113.39,
+      458.37,
+      197.2,
+      470.22
+    ],
+    "ouder_id": "kop-0018",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0010",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "2\t Opsomming",
+    "pdf_pagina": 25,
+    "bbox": [
+      184.25,
+      349.8,
+      327.03,
+      373.5
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0011",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "3\t Bijlagen",
+    "pdf_pagina": 41,
+    "bbox": [
+      184.25,
+      349.8,
+      288.17,
+      373.5
+    ],
+    "ouder_id": null,
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0012",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "Bijlage 1. Nederlandse gemeenten per 1-1-2016 waarop de Selectielijst van toepassing is",
+    "pdf_pagina": 41,
+    "bbox": [
+      141.73,
+      415.85,
+      555.5,
+      427.7
+    ],
+    "ouder_id": "kop-0020",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0013",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "Bijlage 2. Intergemeentelijke organen",
+    "pdf_pagina": 44,
+    "bbox": [
+      113.39,
+      89.86,
+      292.91,
+      101.71
+    ],
+    "ouder_id": "kop-0020",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0014",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "Bijlage 3. Bewaartermijnen in wet- en regelgeving",
+    "pdf_pagina": 55,
+    "bbox": [
+      113.39,
+      89.86,
+      349.4,
+      101.71
+    ],
+    "ouder_id": "kop-0020",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0015",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "Bijlage 4. Blijvend te bewaren registers",
+    "pdf_pagina": 77,
+    "bbox": [
+      113.39,
+      89.86,
+      296.42,
+      101.71
+    ],
+    "ouder_id": "kop-0020",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0016",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "Bijlage 5. Concordans procestypen Selectielijst en bedrijfsprocessen GEMMA",
+    "pdf_pagina": 78,
+    "bbox": [
+      113.39,
+      89.86,
+      473.44,
+      101.71
+    ],
+    "ouder_id": "kop-0020",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0017",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "Bijlage 6. Verantwoording gevolgde methodiek Selectielijst 2017",
+    "pdf_pagina": 81,
+    "bbox": [
+      113.39,
+      89.86,
+      416.65,
+      101.71
+    ],
+    "ouder_id": "kop-0020",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0018",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "1  De nieuwe waarderingsmethodiek",
+    "pdf_pagina": 81,
+    "bbox": [
+      113.39,
+      119.61,
+      261.23,
+      129.68
+    ],
+    "ouder_id": "kop-0017",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0019",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "2  Gevolgde aanpak",
+    "pdf_pagina": 82,
+    "bbox": [
+      113.39,
+      373.33,
+      206.76,
+      385.18
+    ],
+    "ouder_id": "kop-0017",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0020",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "3  Consultatie",
+    "pdf_pagina": 88,
+    "bbox": [
+      113.39,
+      160.73,
+      177.85,
+      172.58
+    ],
+    "ouder_id": "kop-0017",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0021",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "4  Pilots",
+    "pdf_pagina": 88,
+    "bbox": [
+      113.39,
+      274.11,
+      150.07,
+      285.96
+    ],
+    "ouder_id": "kop-0017",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "kop-0022",
+    "bron_id": "2017",
+    "type": "genummerde_kop_of_bijlage",
+    "letterlijke_tekst": "Bijlage 7. Aanpassingen in overleg met het Nationaal Archief en naar aanleiding van",
+    "pdf_pagina": 89,
+    "bbox": [
+      113.39,
+      89.86,
+      512.77,
+      101.71
+    ],
+    "ouder_id": "kop-0020",
+    "verificatiestatus": "tekstlaag; kophiërarchie waar nodig visueel te toetsen"
+  },
+  {
+    "id": "proces-1",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "1",
     "letterlijke_naam": "Instellen en inrichten\norganisatie",
+    "letterlijke_omschrijving": "Instellen en inrichten organisatie",
+    "letterlijke_toelichting": "Dit procestype betreft het instellen van een nieuw orga­\nnisatieonderdeel of een nieuw orgaan waar het orgaan in\ndeelneemt. Dit procestype betreft eveneens het inrichten\nvan het eigen orgaan. Dit kan kleinschalig plaatsvinden bij­\nvoorbeeld het wijzigen van de uitvoering van een wettelijke\ntaak of grootschalig wanneer er een organisatiewijziging\nwordt doorgevoerd.",
+    "letterlijk_procesobject": "De vastgestelde organi­\nsatie inrichting",
     "pdf_pagina": 27,
     "bbox": [
       29.0,
@@ -11,119 +345,28 @@
       1160.0,
       102.26
     ],
-    "relatie_resultaat_id": "resultaat-0001",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0002",
-    "type": "procestype_fragment",
-    "officiele_nummering": "1",
-    "letterlijke_naam": "Instellen en inrichten\norganisatie",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      102.26,
-      1160.0,
-      147.09
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0001",
+      "resultaat-0002",
+      "resultaat-0003",
+      "resultaat-0004",
+      "resultaat-0005",
+      "resultaat-0006",
+      "resultaat-0007",
+      "resultaat-0008"
     ],
-    "relatie_resultaat_id": "resultaat-0002",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0003",
-    "type": "procestype_fragment",
-    "officiele_nummering": "1",
-    "letterlijke_naam": "Instellen en inrichten\norganisatie",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      147.09,
-      1160.0,
-      191.93
-    ],
-    "relatie_resultaat_id": "resultaat-0003",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0004",
-    "type": "procestype_fragment",
-    "officiele_nummering": "1",
-    "letterlijke_naam": "Instellen en inrichten\norganisatie",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      191.93,
-      1160.0,
-      236.76
-    ],
-    "relatie_resultaat_id": "resultaat-0004",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0005",
-    "type": "procestype_fragment",
-    "officiele_nummering": "1",
-    "letterlijke_naam": "Instellen en inrichten\norganisatie",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      236.76,
-      1160.0,
-      281.6
-    ],
-    "relatie_resultaat_id": "resultaat-0005",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0006",
-    "type": "procestype_fragment",
-    "officiele_nummering": "1",
-    "letterlijke_naam": "Instellen en inrichten\norganisatie",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      281.6,
-      1160.0,
-      326.43
-    ],
-    "relatie_resultaat_id": "resultaat-0006",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0007",
-    "type": "procestype_fragment",
-    "officiele_nummering": "1",
-    "letterlijke_naam": "Instellen en inrichten\norganisatie",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      326.43,
-      1160.0,
-      371.27
-    ],
-    "relatie_resultaat_id": "resultaat-0007",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0008",
-    "type": "procestype_fragment",
-    "officiele_nummering": "1",
-    "letterlijke_naam": "Instellen en inrichten\norganisatie",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      371.27,
-      1160.0,
-      416.1
-    ],
-    "relatie_resultaat_id": "resultaat-0008",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0009",
-    "type": "procestype_fragment",
+    "id": "proces-2",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "2",
     "letterlijke_naam": "Beleid en regelge­\nving opstellen",
+    "letterlijke_omschrijving": "Opstellen en vaststellen van algemene (wettelijke) kaders\nvoor het functioneren van de instelling.",
+    "letterlijke_toelichting": "Wanneer een beleidsstuk betrekking heeft op een bepaalde\nafgebakende periode vormt het een beleidsplan en valt het\nonder het procestype ‘Plan opstellen’. In een beleidsregel\ngeeft een orgaan aan hoe een bepaalde bevoegdheid zal\nworden uitgevoerd. Bij het nemen van veel voorkomende\nbeslissingen hoeft het orgaan niet telkens haar beleid of\nhaar uitvoering van hogere wet- en regelgeving uit te\nleggen, maar kan zij verwijzen naar de bekendgemaakte\nbeleidsregel. Deze vorm van regelgeving valt wel onder\ndit procestype.",
+    "letterlijk_procesobject": "Het beleid of regelgeving",
     "pdf_pagina": 27,
     "bbox": [
       29.0,
@@ -131,89 +374,26 @@
       1160.0,
       478.94
     ],
-    "relatie_resultaat_id": "resultaat-0009",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0010",
-    "type": "procestype_fragment",
-    "officiele_nummering": "2",
-    "letterlijke_naam": "Beleid en regelge­\nving opstellen",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      478.94,
-      1160.0,
-      541.77
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0009",
+      "resultaat-0010",
+      "resultaat-0011",
+      "resultaat-0012",
+      "resultaat-0013",
+      "resultaat-0014"
     ],
-    "relatie_resultaat_id": "resultaat-0010",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0011",
-    "type": "procestype_fragment",
-    "officiele_nummering": "2",
-    "letterlijke_naam": "Beleid en regelge­\nving opstellen",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      541.77,
-      1160.0,
-      604.61
-    ],
-    "relatie_resultaat_id": "resultaat-0011",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0012",
-    "type": "procestype_fragment",
-    "officiele_nummering": "2",
-    "letterlijke_naam": "Beleid en regelge­\nving opstellen",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      604.61,
-      1160.0,
-      667.44
-    ],
-    "relatie_resultaat_id": "resultaat-0012",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0013",
-    "type": "procestype_fragment",
-    "officiele_nummering": "2",
-    "letterlijke_naam": "Beleid en regelge­\nving opstellen",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      667.44,
-      1160.0,
-      730.27
-    ],
-    "relatie_resultaat_id": "resultaat-0013",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0014",
-    "type": "procestype_fragment",
-    "officiele_nummering": "2",
-    "letterlijke_naam": "Beleid en regelge­\nving opstellen",
-    "pdf_pagina": 27,
-    "bbox": [
-      29.0,
-      730.27,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0014",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0015",
-    "type": "procestype_fragment",
+    "id": "proces-3",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "3",
     "letterlijke_naam": "Plannen opstellen",
+    "letterlijke_omschrijving": "Opstellen van plannen voor een in het plan afgebakende\nperiode die richting geeft voor wat er in die periode moet\ngebeuren / verwacht wordt dat er gaat gebeuren.",
+    "letterlijke_toelichting": "Dit procestype heeft betrekking op het concreet invul­\nlen van algemene kaders die in beleidsstukken worden\ngeschetst voor een afgebakende periode. Het orgaan stelt\nhiervoor een plan op",
+    "letterlijk_procesobject": "Het plan",
     "pdf_pagina": 28,
     "bbox": [
       29.0,
@@ -221,179 +401,32 @@
       1160.0,
       84.26
     ],
-    "relatie_resultaat_id": "resultaat-0015",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0016",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      84.26,
-      1160.0,
-      111.09
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0015",
+      "resultaat-0016",
+      "resultaat-0017",
+      "resultaat-0018",
+      "resultaat-0019",
+      "resultaat-0020",
+      "resultaat-0021",
+      "resultaat-0022",
+      "resultaat-0023",
+      "resultaat-0024",
+      "resultaat-0025",
+      "resultaat-0026"
     ],
-    "relatie_resultaat_id": "resultaat-0016",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0017",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      111.09,
-      1160.0,
-      137.93
-    ],
-    "relatie_resultaat_id": "resultaat-0017",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0018",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      137.93,
-      1160.0,
-      164.76
-    ],
-    "relatie_resultaat_id": "resultaat-0018",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0019",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      164.76,
-      1160.0,
-      203.6
-    ],
-    "relatie_resultaat_id": "resultaat-0019",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0020",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      203.6,
-      1160.0,
-      242.43
-    ],
-    "relatie_resultaat_id": "resultaat-0020",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0021",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      242.43,
-      1160.0,
-      269.27
-    ],
-    "relatie_resultaat_id": "resultaat-0021",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0022",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      269.27,
-      1160.0,
-      296.1
-    ],
-    "relatie_resultaat_id": "resultaat-0022",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0023",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      296.1,
-      1160.0,
-      322.94
-    ],
-    "relatie_resultaat_id": "resultaat-0023",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0024",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      322.94,
-      1160.0,
-      349.77
-    ],
-    "relatie_resultaat_id": "resultaat-0024",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0025",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      349.77,
-      1160.0,
-      376.61
-    ],
-    "relatie_resultaat_id": "resultaat-0025",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0026",
-    "type": "procestype_fragment",
-    "officiele_nummering": "3",
-    "letterlijke_naam": "Plannen opstellen",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      376.61,
-      1160.0,
-      403.44
-    ],
-    "relatie_resultaat_id": "resultaat-0026",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0027",
-    "type": "procestype_fragment",
+    "id": "proces-4",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "4",
     "letterlijke_naam": "Evaluatie uitvoeren",
+    "letterlijke_omschrijving": "Het controleren, evalueren, rapporten en verantwoorden\nover het handelen van het orgaan",
+    "letterlijke_toelichting": "Dit evalueren kan zowel betrekking hebben op de evaluatie\nvan beleid, als op de uitvoering van beleid en het functione­\nren van het eigen orgaan.",
+    "letterlijk_procesobject": "Het object waar de\nevaluatie betrekking\nop heeft",
     "pdf_pagina": 28,
     "bbox": [
       29.0,
@@ -401,164 +434,31 @@
       1160.0,
       424.28
     ],
-    "relatie_resultaat_id": "resultaat-0027",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0028",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      424.28,
-      1160.0,
-      451.11
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0027",
+      "resultaat-0028",
+      "resultaat-0029",
+      "resultaat-0030",
+      "resultaat-0031",
+      "resultaat-0032",
+      "resultaat-0033",
+      "resultaat-0034",
+      "resultaat-0035",
+      "resultaat-0036",
+      "resultaat-0037"
     ],
-    "relatie_resultaat_id": "resultaat-0028",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0029",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      451.11,
-      1160.0,
-      477.94
-    ],
-    "relatie_resultaat_id": "resultaat-0029",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0030",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      477.94,
-      1160.0,
-      498.78
-    ],
-    "relatie_resultaat_id": "resultaat-0030",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0031",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      498.78,
-      1160.0,
-      525.61
-    ],
-    "relatie_resultaat_id": "resultaat-0031",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0032",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      525.61,
-      1160.0,
-      552.45
-    ],
-    "relatie_resultaat_id": "resultaat-0032",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0033",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      552.45,
-      1160.0,
-      573.28
-    ],
-    "relatie_resultaat_id": "resultaat-0033",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0034",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      573.28,
-      1160.0,
-      600.12
-    ],
-    "relatie_resultaat_id": "resultaat-0034",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0035",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      600.12,
-      1160.0,
-      626.95
-    ],
-    "relatie_resultaat_id": "resultaat-0035",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0036",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      626.95,
-      1160.0,
-      653.79
-    ],
-    "relatie_resultaat_id": "resultaat-0036",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0037",
-    "type": "procestype_fragment",
-    "officiele_nummering": "4",
-    "letterlijke_naam": "Evaluatie uitvoeren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      653.79,
-      1160.0,
-      674.62
-    ],
-    "relatie_resultaat_id": "resultaat-0037",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0038",
-    "type": "procestype_fragment",
+    "id": "proces-5",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "5",
     "letterlijke_naam": "Producten en dien­\nsten leveren",
+    "letterlijke_omschrijving": "Het door het orgaan leveren van (publieke) producten\nof diensten",
+    "letterlijke_toelichting": "Voor het verstrekken van een product of dienst hoeft de\naanvrager niet aan een bepaalde situatie te voldoen, want\nin dat geval is het procestype ‘Voorzieningen verstrekken’\nvan toepassing. Het product of de dienst houdt niet het\ndoen of laten van het orgaan in, want in dat geval valt het\nonder het procestype ‘Verzoeken behandelen’.",
+    "letterlijk_procesobject": "Het geleverde product of\nde geleverde dienst",
     "pdf_pagina": 28,
     "bbox": [
       29.0,
@@ -566,194 +466,33 @@
       1160.0,
       713.46
     ],
-    "relatie_resultaat_id": "resultaat-0038",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0039",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      713.46,
-      1160.0,
-      752.29
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0038",
+      "resultaat-0039",
+      "resultaat-0040",
+      "resultaat-0041",
+      "resultaat-0042",
+      "resultaat-0043",
+      "resultaat-0044",
+      "resultaat-0045",
+      "resultaat-0046",
+      "resultaat-0047",
+      "resultaat-0048",
+      "resultaat-0049",
+      "resultaat-0050"
     ],
-    "relatie_resultaat_id": "resultaat-0039",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0040",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 28,
-    "bbox": [
-      29.0,
-      752.29,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0040",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0041",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      96.26
-    ],
-    "relatie_resultaat_id": "resultaat-0041",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0042",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      96.26,
-      1160.0,
-      147.09
-    ],
-    "relatie_resultaat_id": "resultaat-0042",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0043",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      147.09,
-      1160.0,
-      197.93
-    ],
-    "relatie_resultaat_id": "resultaat-0043",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0044",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      197.93,
-      1160.0,
-      236.76
-    ],
-    "relatie_resultaat_id": "resultaat-0044",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0045",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      236.76,
-      1160.0,
-      275.6
-    ],
-    "relatie_resultaat_id": "resultaat-0045",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0046",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      275.6,
-      1160.0,
-      314.43
-    ],
-    "relatie_resultaat_id": "resultaat-0046",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0047",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      314.43,
-      1160.0,
-      353.27
-    ],
-    "relatie_resultaat_id": "resultaat-0047",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0048",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      353.27,
-      1160.0,
-      404.1
-    ],
-    "relatie_resultaat_id": "resultaat-0048",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0049",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      404.1,
-      1160.0,
-      442.94
-    ],
-    "relatie_resultaat_id": "resultaat-0049",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0050",
-    "type": "procestype_fragment",
-    "officiele_nummering": "5",
-    "letterlijke_naam": "Producten en dien­\nsten leveren",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      442.94,
-      1160.0,
-      481.77
-    ],
-    "relatie_resultaat_id": "resultaat-0050",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0051",
-    "type": "procestype_fragment",
+    "id": "proces-6",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "6",
     "letterlijke_naam": "Verzoeken behan­\ndelen",
+    "letterlijke_omschrijving": "Het behandelen van een verzoek  tot het doen of laten\nvan het orgaan",
+    "letterlijke_toelichting": "Wanneer een aanvrager een aanvraag voor een bepaalde\nvoorziening indient, is het procestype ‘Voorzieningen ver­\nstrekken’ van toepassing. Wanneer het om een product of\ndienst gaat dat niet een doen of juist laten van het orgaan\ninhoudt, is het procestype ‘Producten en diensten leveren’\nvan toepassing.",
+    "letterlijk_procesobject": "Het handelen van het\norgaan op basis van het\nverzoek",
     "pdf_pagina": 29,
     "bbox": [
       29.0,
@@ -761,269 +500,38 @@
       1160.0,
       520.61
     ],
-    "relatie_resultaat_id": "resultaat-0051",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0052",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      520.61,
-      1160.0,
-      559.44
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0051",
+      "resultaat-0052",
+      "resultaat-0053",
+      "resultaat-0054",
+      "resultaat-0055",
+      "resultaat-0056",
+      "resultaat-0057",
+      "resultaat-0058",
+      "resultaat-0059",
+      "resultaat-0060",
+      "resultaat-0061",
+      "resultaat-0062",
+      "resultaat-0063",
+      "resultaat-0064",
+      "resultaat-0065",
+      "resultaat-0066",
+      "resultaat-0067",
+      "resultaat-0068"
     ],
-    "relatie_resultaat_id": "resultaat-0052",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0053",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      559.44,
-      1160.0,
-      598.27
-    ],
-    "relatie_resultaat_id": "resultaat-0053",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0054",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      598.27,
-      1160.0,
-      637.11
-    ],
-    "relatie_resultaat_id": "resultaat-0054",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0055",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      637.11,
-      1160.0,
-      675.95
-    ],
-    "relatie_resultaat_id": "resultaat-0055",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0056",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      675.95,
-      1160.0,
-      714.78
-    ],
-    "relatie_resultaat_id": "resultaat-0056",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0057",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      714.78,
-      1160.0,
-      753.61
-    ],
-    "relatie_resultaat_id": "resultaat-0057",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0058",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 29,
-    "bbox": [
-      29.0,
-      753.61,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0058",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0059",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      96.26
-    ],
-    "relatie_resultaat_id": "resultaat-0059",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0060",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      96.26,
-      1160.0,
-      135.09
-    ],
-    "relatie_resultaat_id": "resultaat-0060",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0061",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      135.09,
-      1160.0,
-      173.93
-    ],
-    "relatie_resultaat_id": "resultaat-0061",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0062",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      173.93,
-      1160.0,
-      212.76
-    ],
-    "relatie_resultaat_id": "resultaat-0062",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0063",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      212.76,
-      1160.0,
-      251.6
-    ],
-    "relatie_resultaat_id": "resultaat-0063",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0064",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      251.6,
-      1160.0,
-      290.43
-    ],
-    "relatie_resultaat_id": "resultaat-0064",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0065",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      290.43,
-      1160.0,
-      329.27
-    ],
-    "relatie_resultaat_id": "resultaat-0065",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0066",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      329.27,
-      1160.0,
-      368.1
-    ],
-    "relatie_resultaat_id": "resultaat-0066",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0067",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      368.1,
-      1160.0,
-      406.94
-    ],
-    "relatie_resultaat_id": "resultaat-0067",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0068",
-    "type": "procestype_fragment",
-    "officiele_nummering": "6",
-    "letterlijke_naam": "Verzoeken behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      406.94,
-      1160.0,
-      445.77
-    ],
-    "relatie_resultaat_id": "resultaat-0068",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0069",
-    "type": "procestype_fragment",
+    "id": "proces-7",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "7",
     "letterlijke_naam": "Aangiften behan­\ndelen",
+    "letterlijke_omschrijving": "Het behandelen van een aangifte van een bepaald feit, situ­\natie of voornemen waar een inwoner op basis van wet- en\nregelgeving toe verplicht is.",
+    "letterlijke_toelichting": "Niet alleen de aangiften van inwoners zijn onder dit pro­\ncestype geschaard, maar ook de kennisgevingen over een\nbepaald feit waar ketenpartners toe verplicht zijn en die het\norgaan in de BRP dient te verwerken.",
+    "letterlijk_procesobject": "De aangifte",
     "pdf_pagina": 30,
     "bbox": [
       29.0,
@@ -1031,689 +539,87 @@
       1160.0,
       472.61
     ],
-    "relatie_resultaat_id": "resultaat-0069",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0070",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      472.61,
-      1160.0,
-      499.44
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0069",
+      "resultaat-0070",
+      "resultaat-0071",
+      "resultaat-0072",
+      "resultaat-0073",
+      "resultaat-0074",
+      "resultaat-0075",
+      "resultaat-0076",
+      "resultaat-0077",
+      "resultaat-0078",
+      "resultaat-0079",
+      "resultaat-0080",
+      "resultaat-0081",
+      "resultaat-0082",
+      "resultaat-0083",
+      "resultaat-0084",
+      "resultaat-0085",
+      "resultaat-0086",
+      "resultaat-0087",
+      "resultaat-0088",
+      "resultaat-0089",
+      "resultaat-0090",
+      "resultaat-0091",
+      "resultaat-0092"
     ],
-    "relatie_resultaat_id": "resultaat-0070",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0071",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      499.44,
-      1160.0,
-      544.27
-    ],
-    "relatie_resultaat_id": "resultaat-0071",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0072",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      544.27,
-      1160.0,
-      589.11
-    ],
-    "relatie_resultaat_id": "resultaat-0072",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0073",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      589.11,
-      1160.0,
-      615.94
-    ],
-    "relatie_resultaat_id": "resultaat-0073",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0074",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      615.94,
-      1160.0,
-      660.78
-    ],
-    "relatie_resultaat_id": "resultaat-0074",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0075",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      660.78,
-      1160.0,
-      705.61
-    ],
-    "relatie_resultaat_id": "resultaat-0075",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0076",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      705.61,
-      1160.0,
-      732.45
-    ],
-    "relatie_resultaat_id": "resultaat-0076",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0077",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      732.45,
-      1160.0,
-      759.28
-    ],
-    "relatie_resultaat_id": "resultaat-0077",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0078",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      759.28,
-      1160.0,
-      786.12
-    ],
-    "relatie_resultaat_id": "resultaat-0078",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0079",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 30,
-    "bbox": [
-      29.0,
-      786.12,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0079",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0080",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      84.26
-    ],
-    "relatie_resultaat_id": "resultaat-0080",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0081",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      84.26,
-      1160.0,
-      123.09
-    ],
-    "relatie_resultaat_id": "resultaat-0081",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0082",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      123.09,
-      1160.0,
-      149.93
-    ],
-    "relatie_resultaat_id": "resultaat-0082",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0083",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      149.93,
-      1160.0,
-      176.76
-    ],
-    "relatie_resultaat_id": "resultaat-0083",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0084",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      176.76,
-      1160.0,
-      203.6
-    ],
-    "relatie_resultaat_id": "resultaat-0084",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0085",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      203.6,
-      1160.0,
-      230.43
-    ],
-    "relatie_resultaat_id": "resultaat-0085",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0086",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      230.43,
-      1160.0,
-      257.27
-    ],
-    "relatie_resultaat_id": "resultaat-0086",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0087",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      257.27,
-      1160.0,
-      284.1
-    ],
-    "relatie_resultaat_id": "resultaat-0087",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0088",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      284.1,
-      1160.0,
-      316.94
-    ],
-    "relatie_resultaat_id": "resultaat-0088",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0089",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      316.94,
-      1160.0,
-      367.77
-    ],
-    "relatie_resultaat_id": "resultaat-0089",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0090",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      367.77,
-      1160.0,
-      394.61
-    ],
-    "relatie_resultaat_id": "resultaat-0090",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0091",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      394.61,
-      1160.0,
-      421.44
-    ],
-    "relatie_resultaat_id": "resultaat-0091",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0092",
-    "type": "procestype_fragment",
-    "officiele_nummering": "7",
-    "letterlijke_naam": "Aangiften behan­\ndelen",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      421.44,
-      1160.0,
-      448.27
-    ],
-    "relatie_resultaat_id": "resultaat-0092",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0093",
-    "type": "procestype_fragment",
+    "id": "proces-8",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "8",
     "letterlijke_naam": "Voorzieningen ver­\nstrekken",
+    "letterlijke_omschrijving": "Het verstekken van een (financiële) voorziening, al dan\nniet na een bepaalde vorm van toetsing, waarvoor een\ninwoner van het orgaan op basis van zijn of haar situatie\nin aanmerking komt.",
+    "letterlijke_toelichting": "Indien de aanvrager zich niet in een bepaalde situatie hoeft\nte bevinden en wanneer het orgaan wordt verzocht om iets\nte doen of te laten, is het procestype ‘Verzoek behandelen’\nvan toepassing. Indien beiden niet van toepassing zijn,\nis het procestype ‘Producten en diensten leveren’ van\ntoepassing.",
+    "letterlijk_procesobject": "De voorziening",
     "pdf_pagina": 31,
     "bbox": [
       29.0,
-      448.27,
+      448.28,
       1160.0,
       487.11
     ],
-    "relatie_resultaat_id": "resultaat-0093",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0094",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      487.11,
-      1160.0,
-      531.94
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0093",
+      "resultaat-0094",
+      "resultaat-0095",
+      "resultaat-0096",
+      "resultaat-0097",
+      "resultaat-0098",
+      "resultaat-0099",
+      "resultaat-0100",
+      "resultaat-0101",
+      "resultaat-0102",
+      "resultaat-0103",
+      "resultaat-0104",
+      "resultaat-0105",
+      "resultaat-0106",
+      "resultaat-0107",
+      "resultaat-0108",
+      "resultaat-0109",
+      "resultaat-0110",
+      "resultaat-0111",
+      "resultaat-0112",
+      "resultaat-0113",
+      "resultaat-0114"
     ],
-    "relatie_resultaat_id": "resultaat-0094",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0095",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      531.94,
-      1160.0,
-      570.78
-    ],
-    "relatie_resultaat_id": "resultaat-0095",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0096",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      570.78,
-      1160.0,
-      609.61
-    ],
-    "relatie_resultaat_id": "resultaat-0096",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0097",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      609.61,
-      1160.0,
-      648.45
-    ],
-    "relatie_resultaat_id": "resultaat-0097",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0098",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      648.45,
-      1160.0,
-      687.28
-    ],
-    "relatie_resultaat_id": "resultaat-0098",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0099",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      687.28,
-      1160.0,
-      726.12
-    ],
-    "relatie_resultaat_id": "resultaat-0099",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0100",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      726.12,
-      1160.0,
-      764.95
-    ],
-    "relatie_resultaat_id": "resultaat-0100",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0101",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 31,
-    "bbox": [
-      29.0,
-      764.95,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0101",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0102",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      96.26
-    ],
-    "relatie_resultaat_id": "resultaat-0102",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0103",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      96.26,
-      1160.0,
-      135.09
-    ],
-    "relatie_resultaat_id": "resultaat-0103",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0104",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      135.09,
-      1160.0,
-      173.93
-    ],
-    "relatie_resultaat_id": "resultaat-0104",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0105",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      173.93,
-      1160.0,
-      212.76
-    ],
-    "relatie_resultaat_id": "resultaat-0105",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0106",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      212.76,
-      1160.0,
-      251.6
-    ],
-    "relatie_resultaat_id": "resultaat-0106",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0107",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      251.6,
-      1160.0,
-      290.43
-    ],
-    "relatie_resultaat_id": "resultaat-0107",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0108",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      290.43,
-      1160.0,
-      329.27
-    ],
-    "relatie_resultaat_id": "resultaat-0108",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0109",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      329.27,
-      1160.0,
-      368.1
-    ],
-    "relatie_resultaat_id": "resultaat-0109",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0110",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      368.1,
-      1160.0,
-      406.94
-    ],
-    "relatie_resultaat_id": "resultaat-0110",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0111",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      406.94,
-      1160.0,
-      445.77
-    ],
-    "relatie_resultaat_id": "resultaat-0111",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0112",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      445.77,
-      1160.0,
-      484.61
-    ],
-    "relatie_resultaat_id": "resultaat-0112",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0113",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      484.61,
-      1160.0,
-      523.44
-    ],
-    "relatie_resultaat_id": "resultaat-0113",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0114",
-    "type": "procestype_fragment",
-    "officiele_nummering": "8",
-    "letterlijke_naam": "Voorzieningen ver­\nstrekken",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      523.44,
-      1160.0,
-      562.27
-    ],
-    "relatie_resultaat_id": "resultaat-0114",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0115",
-    "type": "procestype_fragment",
+    "id": "proces-9",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "9",
     "letterlijke_naam": "Status toekennen",
+    "letterlijke_omschrijving": "Het toepassen van de publieke bevoegdheden als over­\nheidsorgaan om personen, objecten of immateriële zaken\neen bepaalde status toe te kennen.",
+    "letterlijke_toelichting": "Het orgaan kan een gebied een status toekennen, om de\nbestemming of het gebruik van dit gebied te wijzigen. Door\neen persoon (een externe of een personeelslid) in een speci­\nale functie te benoemen of door hem te mandateren, wordt\nhem een speciale bevoegdheden toegekend.",
+    "letterlijk_procesobject": "De status",
     "pdf_pagina": 32,
     "bbox": [
       29.0,
@@ -1721,269 +627,38 @@
       1160.0,
       595.11
     ],
-    "relatie_resultaat_id": "resultaat-0115",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0116",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      595.11,
-      1160.0,
-      627.95
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0115",
+      "resultaat-0116",
+      "resultaat-0117",
+      "resultaat-0118",
+      "resultaat-0119",
+      "resultaat-0120",
+      "resultaat-0121",
+      "resultaat-0122",
+      "resultaat-0123",
+      "resultaat-0124",
+      "resultaat-0125",
+      "resultaat-0126",
+      "resultaat-0127",
+      "resultaat-0128",
+      "resultaat-0129",
+      "resultaat-0130",
+      "resultaat-0131",
+      "resultaat-0132"
     ],
-    "relatie_resultaat_id": "resultaat-0116",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0117",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      627.95,
-      1160.0,
-      702.78
-    ],
-    "relatie_resultaat_id": "resultaat-0117",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0118",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      702.78,
-      1160.0,
-      735.61
-    ],
-    "relatie_resultaat_id": "resultaat-0118",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0119",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      735.61,
-      1160.0,
-      768.45
-    ],
-    "relatie_resultaat_id": "resultaat-0119",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0120",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 32,
-    "bbox": [
-      29.0,
-      768.45,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0120",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0121",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      90.26
-    ],
-    "relatie_resultaat_id": "resultaat-0121",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0122",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      90.26,
-      1160.0,
-      123.09
-    ],
-    "relatie_resultaat_id": "resultaat-0122",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0123",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      123.09,
-      1160.0,
-      155.93
-    ],
-    "relatie_resultaat_id": "resultaat-0123",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0124",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      155.93,
-      1160.0,
-      188.76
-    ],
-    "relatie_resultaat_id": "resultaat-0124",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0125",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      188.76,
-      1160.0,
-      221.6
-    ],
-    "relatie_resultaat_id": "resultaat-0125",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0126",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      221.6,
-      1160.0,
-      254.43
-    ],
-    "relatie_resultaat_id": "resultaat-0126",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0127",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      254.43,
-      1160.0,
-      287.27
-    ],
-    "relatie_resultaat_id": "resultaat-0127",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0128",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      287.27,
-      1160.0,
-      320.1
-    ],
-    "relatie_resultaat_id": "resultaat-0128",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0129",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      320.1,
-      1160.0,
-      352.94
-    ],
-    "relatie_resultaat_id": "resultaat-0129",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0130",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      352.94,
-      1160.0,
-      427.77
-    ],
-    "relatie_resultaat_id": "resultaat-0130",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0131",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      427.77,
-      1160.0,
-      460.61
-    ],
-    "relatie_resultaat_id": "resultaat-0131",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0132",
-    "type": "procestype_fragment",
-    "officiele_nummering": "9",
-    "letterlijke_naam": "Status toekennen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      460.61,
-      1160.0,
-      493.44
-    ],
-    "relatie_resultaat_id": "resultaat-0132",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0133",
-    "type": "procestype_fragment",
+    "id": "proces-10",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "10",
     "letterlijke_naam": "Heffen",
+    "letterlijke_omschrijving": "Het opleggen van een financiële verplichting aan derden\nop basis van de publiekrechtelijke bevoegdheden als\noverheidsorgaan",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "De heffing",
     "pdf_pagina": 33,
     "bbox": [
       29.0,
@@ -1991,44 +666,23 @@
       1160.0,
       526.27
     ],
-    "relatie_resultaat_id": "resultaat-0133",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0134",
-    "type": "procestype_fragment",
-    "officiele_nummering": "10",
-    "letterlijke_naam": "Heffen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      526.27,
-      1160.0,
-      547.11
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0133",
+      "resultaat-0134",
+      "resultaat-0135"
     ],
-    "relatie_resultaat_id": "resultaat-0134",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0135",
-    "type": "procestype_fragment",
-    "officiele_nummering": "10",
-    "letterlijke_naam": "Heffen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      547.11,
-      1160.0,
-      567.94
-    ],
-    "relatie_resultaat_id": "resultaat-0135",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0136",
-    "type": "procestype_fragment",
+    "id": "proces-11",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "11",
     "letterlijke_naam": "Toestemming\nverlenen",
+    "letterlijke_omschrijving": "Het door het orgaan behandelen van een aanvraag,\nmelding of verzoek om toestemming voor het doen of\nlaten van een derde waar het orgaan bevoegd is om over\nte beslissen",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "De verleende toestem­\nming",
     "pdf_pagina": 33,
     "bbox": [
       29.0,
@@ -2036,329 +690,42 @@
       1160.0,
       594.78
     ],
-    "relatie_resultaat_id": "resultaat-0136",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0137",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      594.78,
-      1160.0,
-      621.61
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0136",
+      "resultaat-0137",
+      "resultaat-0138",
+      "resultaat-0139",
+      "resultaat-0140",
+      "resultaat-0141",
+      "resultaat-0142",
+      "resultaat-0143",
+      "resultaat-0144",
+      "resultaat-0145",
+      "resultaat-0146",
+      "resultaat-0147",
+      "resultaat-0148",
+      "resultaat-0149",
+      "resultaat-0150",
+      "resultaat-0151",
+      "resultaat-0152",
+      "resultaat-0153",
+      "resultaat-0154",
+      "resultaat-0155",
+      "resultaat-0156",
+      "resultaat-0157"
     ],
-    "relatie_resultaat_id": "resultaat-0137",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0138",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      621.61,
-      1160.0,
-      648.45
-    ],
-    "relatie_resultaat_id": "resultaat-0138",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0139",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      648.45,
-      1160.0,
-      675.28
-    ],
-    "relatie_resultaat_id": "resultaat-0139",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0140",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      675.28,
-      1160.0,
-      702.12
-    ],
-    "relatie_resultaat_id": "resultaat-0140",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0141",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      702.12,
-      1160.0,
-      770.95
-    ],
-    "relatie_resultaat_id": "resultaat-0141",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0142",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 33,
-    "bbox": [
-      29.0,
-      770.95,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0142",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0143",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      84.26
-    ],
-    "relatie_resultaat_id": "resultaat-0143",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0144",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      84.26,
-      1160.0,
-      129.09
-    ],
-    "relatie_resultaat_id": "resultaat-0144",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0145",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      129.09,
-      1160.0,
-      173.93
-    ],
-    "relatie_resultaat_id": "resultaat-0145",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0146",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      173.93,
-      1160.0,
-      200.76
-    ],
-    "relatie_resultaat_id": "resultaat-0146",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0147",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      200.76,
-      1160.0,
-      239.6
-    ],
-    "relatie_resultaat_id": "resultaat-0147",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0148",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      239.6,
-      1160.0,
-      266.43
-    ],
-    "relatie_resultaat_id": "resultaat-0148",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0149",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      266.43,
-      1160.0,
-      299.27
-    ],
-    "relatie_resultaat_id": "resultaat-0149",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0150",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      299.27,
-      1160.0,
-      326.1
-    ],
-    "relatie_resultaat_id": "resultaat-0150",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0151",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      326.1,
-      1160.0,
-      352.94
-    ],
-    "relatie_resultaat_id": "resultaat-0151",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0152",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      352.94,
-      1160.0,
-      379.77
-    ],
-    "relatie_resultaat_id": "resultaat-0152",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0153",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      379.77,
-      1160.0,
-      406.61
-    ],
-    "relatie_resultaat_id": "resultaat-0153",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0154",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      406.61,
-      1160.0,
-      475.44
-    ],
-    "relatie_resultaat_id": "resultaat-0154",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0155",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      475.44,
-      1160.0,
-      502.27
-    ],
-    "relatie_resultaat_id": "resultaat-0155",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0156",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      502.27,
-      1160.0,
-      571.11
-    ],
-    "relatie_resultaat_id": "resultaat-0156",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0157",
-    "type": "procestype_fragment",
-    "officiele_nummering": "11",
-    "letterlijke_naam": "Toestemming\nverlenen",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      571.11,
-      1160.0,
-      597.94
-    ],
-    "relatie_resultaat_id": "resultaat-0157",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0158",
-    "type": "procestype_fragment",
+    "id": "proces-12",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "12",
     "letterlijke_naam": "Toezien en hand­\nhaven",
+    "letterlijke_omschrijving": "Het vanuit een bevoegdheid, afspraak of overeenkomst\ninspecteren, controleren en toezien met als doel te contro­\nleren of personen of partijen voldoen aan geldende afspra­\nken, wet- of regelgeving en het wanneer nodig corrigerend\ningrijpen of opleggen van een sanctie.",
+    "letterlijke_toelichting": "Het kan hierbij gaan om landelijke wet- en regelgeving,\ndoor het orgaan vastgestelde regelgeving en om vastge­\nlegde afspraken.",
+    "letterlijk_procesobject": "Het vastgelegde eindre­\nsultaat van het proces",
     "pdf_pagina": 34,
     "bbox": [
       29.0,
@@ -2366,314 +733,41 @@
       1160.0,
       630.78
     ],
-    "relatie_resultaat_id": "resultaat-0158",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0159",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      630.78,
-      1160.0,
-      663.61
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0158",
+      "resultaat-0159",
+      "resultaat-0160",
+      "resultaat-0161",
+      "resultaat-0162",
+      "resultaat-0163",
+      "resultaat-0164",
+      "resultaat-0165",
+      "resultaat-0166",
+      "resultaat-0167",
+      "resultaat-0168",
+      "resultaat-0169",
+      "resultaat-0170",
+      "resultaat-0171",
+      "resultaat-0172",
+      "resultaat-0173",
+      "resultaat-0174",
+      "resultaat-0175",
+      "resultaat-0176",
+      "resultaat-0177",
+      "resultaat-0178"
     ],
-    "relatie_resultaat_id": "resultaat-0159",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0160",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      663.61,
-      1160.0,
-      714.45
-    ],
-    "relatie_resultaat_id": "resultaat-0160",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0161",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      714.45,
-      1160.0,
-      759.28
-    ],
-    "relatie_resultaat_id": "resultaat-0161",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0162",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 34,
-    "bbox": [
-      29.0,
-      759.28,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0162",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0163",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      90.26
-    ],
-    "relatie_resultaat_id": "resultaat-0163",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0164",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      90.26,
-      1160.0,
-      123.09
-    ],
-    "relatie_resultaat_id": "resultaat-0164",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0165",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      123.09,
-      1160.0,
-      155.93
-    ],
-    "relatie_resultaat_id": "resultaat-0165",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0166",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      155.93,
-      1160.0,
-      188.76
-    ],
-    "relatie_resultaat_id": "resultaat-0166",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0167",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      188.76,
-      1160.0,
-      221.6
-    ],
-    "relatie_resultaat_id": "resultaat-0167",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0168",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      221.6,
-      1160.0,
-      290.43
-    ],
-    "relatie_resultaat_id": "resultaat-0168",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0169",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      290.43,
-      1160.0,
-      323.27
-    ],
-    "relatie_resultaat_id": "resultaat-0169",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0170",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      323.27,
-      1160.0,
-      356.1
-    ],
-    "relatie_resultaat_id": "resultaat-0170",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0171",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      356.1,
-      1160.0,
-      388.94
-    ],
-    "relatie_resultaat_id": "resultaat-0171",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0172",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      388.94,
-      1160.0,
-      421.77
-    ],
-    "relatie_resultaat_id": "resultaat-0172",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0173",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      421.77,
-      1160.0,
-      466.61
-    ],
-    "relatie_resultaat_id": "resultaat-0173",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0174",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      466.61,
-      1160.0,
-      499.44
-    ],
-    "relatie_resultaat_id": "resultaat-0174",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0175",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      499.44,
-      1160.0,
-      550.27
-    ],
-    "relatie_resultaat_id": "resultaat-0175",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0176",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      550.27,
-      1160.0,
-      583.11
-    ],
-    "relatie_resultaat_id": "resultaat-0176",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0177",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      583.11,
-      1160.0,
-      615.94
-    ],
-    "relatie_resultaat_id": "resultaat-0177",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0178",
-    "type": "procestype_fragment",
-    "officiele_nummering": "12",
-    "letterlijke_naam": "Toezien en hand­\nhaven",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      615.94,
-      1160.0,
-      648.78
-    ],
-    "relatie_resultaat_id": "resultaat-0178",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0179",
-    "type": "procestype_fragment",
+    "id": "proces-13",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "13",
     "letterlijke_naam": "Geschillen behan­\ndelen",
+    "letterlijke_omschrijving": "Het afhandelen van een geschil dat door een derde\naanhangig wordt gemaakt omdat deze een (vermeend)\nnadeel heeft ondervonden door het (niet) handelen van\nde instelling",
+    "letterlijke_toelichting": "Indien een derde of een personeelslid het niet eens is\nmet het al of niet handelen van het orgaan, kan hij om\ncompensatie verzoeken of een bezwaar aantekenen of een\nberoep indienen.",
+    "letterlijk_procesobject": "Het object waar het\ngeschil betrekking\nop heeft",
     "pdf_pagina": 35,
     "bbox": [
       29.0,
@@ -2681,89 +775,26 @@
       1160.0,
       675.61
     ],
-    "relatie_resultaat_id": "resultaat-0179",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0180",
-    "type": "procestype_fragment",
-    "officiele_nummering": "13",
-    "letterlijke_naam": "Geschillen behan­\ndelen",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      675.61,
-      1160.0,
-      708.45
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0179",
+      "resultaat-0180",
+      "resultaat-0181",
+      "resultaat-0182",
+      "resultaat-0183",
+      "resultaat-0184"
     ],
-    "relatie_resultaat_id": "resultaat-0180",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0181",
-    "type": "procestype_fragment",
-    "officiele_nummering": "13",
-    "letterlijke_naam": "Geschillen behan­\ndelen",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      708.45,
-      1160.0,
-      735.28
-    ],
-    "relatie_resultaat_id": "resultaat-0181",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0182",
-    "type": "procestype_fragment",
-    "officiele_nummering": "13",
-    "letterlijke_naam": "Geschillen behan­\ndelen",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      735.28,
-      1160.0,
-      762.12
-    ],
-    "relatie_resultaat_id": "resultaat-0182",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0183",
-    "type": "procestype_fragment",
-    "officiele_nummering": "13",
-    "letterlijke_naam": "Geschillen behan­\ndelen",
-    "pdf_pagina": 35,
-    "bbox": [
-      29.0,
-      762.12,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0183",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0184",
-    "type": "procestype_fragment",
-    "officiele_nummering": "13",
-    "letterlijke_naam": "Geschillen behan­\ndelen",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      84.26
-    ],
-    "relatie_resultaat_id": "resultaat-0184",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0185",
-    "type": "procestype_fragment",
+    "id": "proces-14",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "14",
     "letterlijke_naam": "Openbare ruimte\ninrichten",
+    "letterlijke_omschrijving": "Het inrichten, herstructureren, aanleggen of ontwikkelen\nvan alle openbare of private gebieden of objecten die het\norgaan onder haar beheer heeft.",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "De voorziening in de\nopenbare ruimte",
     "pdf_pagina": 36,
     "bbox": [
       29.0,
@@ -2771,254 +802,58 @@
       1160.0,
       105.09
     ],
-    "relatie_resultaat_id": "resultaat-0185",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0186",
-    "type": "procestype_fragment",
-    "officiele_nummering": "14",
-    "letterlijke_naam": "Openbare ruimte\ninrichten",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      105.09,
-      1160.0,
-      125.93
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0185",
+      "resultaat-0186",
+      "resultaat-0187",
+      "resultaat-0188",
+      "resultaat-0189",
+      "resultaat-0190",
+      "resultaat-0191",
+      "resultaat-0192",
+      "resultaat-0193",
+      "resultaat-0194"
     ],
-    "relatie_resultaat_id": "resultaat-0186",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0187",
-    "type": "procestype_fragment",
-    "officiele_nummering": "14",
-    "letterlijke_naam": "Openbare ruimte\ninrichten",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      125.93,
-      1160.0,
-      146.76
-    ],
-    "relatie_resultaat_id": "resultaat-0187",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0188",
-    "type": "procestype_fragment",
-    "officiele_nummering": "14",
-    "letterlijke_naam": "Openbare ruimte\ninrichten",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      146.76,
-      1160.0,
-      167.6
-    ],
-    "relatie_resultaat_id": "resultaat-0188",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0189",
-    "type": "procestype_fragment",
-    "officiele_nummering": "14",
-    "letterlijke_naam": "Openbare ruimte\ninrichten",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      167.6,
-      1160.0,
-      188.43
-    ],
-    "relatie_resultaat_id": "resultaat-0189",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0190",
-    "type": "procestype_fragment",
-    "officiele_nummering": "14",
-    "letterlijke_naam": "Openbare ruimte\ninrichten",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      188.43,
-      1160.0,
-      209.27
-    ],
-    "relatie_resultaat_id": "resultaat-0190",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0191",
-    "type": "procestype_fragment",
-    "officiele_nummering": "14",
-    "letterlijke_naam": "Openbare ruimte\ninrichten",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      209.27,
-      1160.0,
-      230.1
-    ],
-    "relatie_resultaat_id": "resultaat-0191",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0192",
-    "type": "procestype_fragment",
-    "officiele_nummering": "14",
-    "letterlijke_naam": "Openbare ruimte\ninrichten",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      230.1,
-      1160.0,
-      250.94
-    ],
-    "relatie_resultaat_id": "resultaat-0192",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0193",
-    "type": "procestype_fragment",
-    "officiele_nummering": "14",
-    "letterlijke_naam": "Openbare ruimte\ninrichten",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      250.94,
-      1160.0,
-      271.77
-    ],
-    "relatie_resultaat_id": "resultaat-0193",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0194",
-    "type": "procestype_fragment",
-    "officiele_nummering": "14",
-    "letterlijke_naam": "Openbare ruimte\ninrichten",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      271.77,
-      1160.0,
-      292.61
-    ],
-    "relatie_resultaat_id": "resultaat-0194",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0195",
-    "type": "procestype_fragment",
+    "id": "proces-15",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "15",
     "letterlijke_naam": "Onderhouden en\nrepareren",
+    "letterlijke_omschrijving": "Het planmatig onderhoud of naar aanleiding van een con­\nstatering repareren van objecten waarvoor het orgaan een\nbeheerverantwoordelijkheid heeft.",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "Het object waarop het\nonderhoud of de repara­\ntie wordt uitgevoerd",
     "pdf_pagina": 36,
     "bbox": [
       29.0,
-      292.61,
+      292.6,
       1160.0,
       313.44
     ],
-    "relatie_resultaat_id": "resultaat-0195",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0196",
-    "type": "procestype_fragment",
-    "officiele_nummering": "15",
-    "letterlijke_naam": "Onderhouden en\nrepareren",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      313.44,
-      1160.0,
-      340.27
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0195",
+      "resultaat-0196",
+      "resultaat-0197",
+      "resultaat-0198",
+      "resultaat-0199",
+      "resultaat-0200",
+      "resultaat-0201"
     ],
-    "relatie_resultaat_id": "resultaat-0196",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0197",
-    "type": "procestype_fragment",
-    "officiele_nummering": "15",
-    "letterlijke_naam": "Onderhouden en\nrepareren",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      340.27,
-      1160.0,
-      361.11
-    ],
-    "relatie_resultaat_id": "resultaat-0197",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0198",
-    "type": "procestype_fragment",
-    "officiele_nummering": "15",
-    "letterlijke_naam": "Onderhouden en\nrepareren",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      361.11,
-      1160.0,
-      381.94
-    ],
-    "relatie_resultaat_id": "resultaat-0198",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0199",
-    "type": "procestype_fragment",
-    "officiele_nummering": "15",
-    "letterlijke_naam": "Onderhouden en\nrepareren",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      381.94,
-      1160.0,
-      408.78
-    ],
-    "relatie_resultaat_id": "resultaat-0199",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0200",
-    "type": "procestype_fragment",
-    "officiele_nummering": "15",
-    "letterlijke_naam": "Onderhouden en\nrepareren",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      408.78,
-      1160.0,
-      429.61
-    ],
-    "relatie_resultaat_id": "resultaat-0200",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0201",
-    "type": "procestype_fragment",
-    "officiele_nummering": "15",
-    "letterlijke_naam": "Onderhouden en\nrepareren",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      429.61,
-      1160.0,
-      450.45
-    ],
-    "relatie_resultaat_id": "resultaat-0201",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0202",
-    "type": "procestype_fragment",
+    "id": "proces-16",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "16",
     "letterlijke_naam": "Overeenkomsten\naangaan",
+    "letterlijke_omschrijving": "Het aangaan van een overeenkomst met een persoon of\norganisatie",
+    "letterlijke_toelichting": "Door overeenkomsten te sluiten kan het orgaan zorgen voor\nde uitvoering van haar taken, het voorzien in haar behoef­\nten en voor het zekerstellen van haar positie.",
+    "letterlijk_procesobject": "De overeenkomst",
     "pdf_pagina": 36,
     "bbox": [
       29.0,
@@ -3026,194 +861,33 @@
       1160.0,
       471.28
     ],
-    "relatie_resultaat_id": "resultaat-0202",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0203",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      471.28,
-      1160.0,
-      504.12
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0202",
+      "resultaat-0203",
+      "resultaat-0204",
+      "resultaat-0205",
+      "resultaat-0206",
+      "resultaat-0207",
+      "resultaat-0208",
+      "resultaat-0209",
+      "resultaat-0210",
+      "resultaat-0211",
+      "resultaat-0212",
+      "resultaat-0213",
+      "resultaat-0214"
     ],
-    "relatie_resultaat_id": "resultaat-0203",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0204",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      504.12,
-      1160.0,
-      530.95
-    ],
-    "relatie_resultaat_id": "resultaat-0204",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0205",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      530.95,
-      1160.0,
-      557.79
-    ],
-    "relatie_resultaat_id": "resultaat-0205",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0206",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      557.79,
-      1160.0,
-      578.62
-    ],
-    "relatie_resultaat_id": "resultaat-0206",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0207",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      578.62,
-      1160.0,
-      611.46
-    ],
-    "relatie_resultaat_id": "resultaat-0207",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0208",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      611.46,
-      1160.0,
-      638.29
-    ],
-    "relatie_resultaat_id": "resultaat-0208",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0209",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      638.29,
-      1160.0,
-      659.13
-    ],
-    "relatie_resultaat_id": "resultaat-0209",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0210",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      659.13,
-      1160.0,
-      691.96
-    ],
-    "relatie_resultaat_id": "resultaat-0210",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0211",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      691.96,
-      1160.0,
-      712.79
-    ],
-    "relatie_resultaat_id": "resultaat-0211",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0212",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      712.79,
-      1160.0,
-      739.63
-    ],
-    "relatie_resultaat_id": "resultaat-0212",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0213",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      739.63,
-      1160.0,
-      766.46
-    ],
-    "relatie_resultaat_id": "resultaat-0213",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0214",
-    "type": "procestype_fragment",
-    "officiele_nummering": "16",
-    "letterlijke_naam": "Overeenkomsten\naangaan",
-    "pdf_pagina": 36,
-    "bbox": [
-      29.0,
-      766.46,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0214",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0215",
-    "type": "procestype_fragment",
+    "id": "proces-17",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "17",
     "letterlijke_naam": "Personen aanstellen",
+    "letterlijke_omschrijving": "Het aannemen van personen in een bepaalde functie",
+    "letterlijke_toelichting": "Het kan hierbij zowel om het aanstellen van een eigen\npersoneelslid gaan, als om het benoemen van een persoon\nin een onafhankelijke commissie of het bestuur van het\norgaan.",
+    "letterlijk_procesobject": "Het dienstverband",
     "pdf_pagina": 37,
     "bbox": [
       29.0,
@@ -3221,299 +895,61 @@
       1160.0,
       84.26
     ],
-    "relatie_resultaat_id": "resultaat-0215",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0216",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      84.26,
-      1160.0,
-      111.09
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0215",
+      "resultaat-0216",
+      "resultaat-0217",
+      "resultaat-0218",
+      "resultaat-0219",
+      "resultaat-0220",
+      "resultaat-0221",
+      "resultaat-0222",
+      "resultaat-0223",
+      "resultaat-0224",
+      "resultaat-0225",
+      "resultaat-0226",
+      "resultaat-0227"
     ],
-    "relatie_resultaat_id": "resultaat-0216",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0217",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      111.09,
-      1160.0,
-      137.93
-    ],
-    "relatie_resultaat_id": "resultaat-0217",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0218",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      137.93,
-      1160.0,
-      164.76
-    ],
-    "relatie_resultaat_id": "resultaat-0218",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0219",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      164.76,
-      1160.0,
-      197.6
-    ],
-    "relatie_resultaat_id": "resultaat-0219",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0220",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      197.6,
-      1160.0,
-      230.43
-    ],
-    "relatie_resultaat_id": "resultaat-0220",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0221",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      230.43,
-      1160.0,
-      257.27
-    ],
-    "relatie_resultaat_id": "resultaat-0221",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0222",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      257.27,
-      1160.0,
-      284.1
-    ],
-    "relatie_resultaat_id": "resultaat-0222",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0223",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      284.1,
-      1160.0,
-      310.94
-    ],
-    "relatie_resultaat_id": "resultaat-0223",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0224",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      310.94,
-      1160.0,
-      337.77
-    ],
-    "relatie_resultaat_id": "resultaat-0224",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0225",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      337.77,
-      1160.0,
-      364.61
-    ],
-    "relatie_resultaat_id": "resultaat-0225",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0226",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      364.61,
-      1160.0,
-      391.44
-    ],
-    "relatie_resultaat_id": "resultaat-0226",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0227",
-    "type": "procestype_fragment",
-    "officiele_nummering": "17",
-    "letterlijke_naam": "Personen aanstellen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      391.44,
-      1160.0,
-      418.27
-    ],
-    "relatie_resultaat_id": "resultaat-0227",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0228",
-    "type": "procestype_fragment",
+    "id": "proces-18",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "18",
     "letterlijke_naam": "Betalen en innen",
+    "letterlijke_omschrijving": "Het op basis van een aangegane of opgelegde verplichting\nof heffing innen of betalen van geldbedragen",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "De vordering of schuld",
     "pdf_pagina": 37,
     "bbox": [
       29.0,
-      418.27,
+      418.28,
       1160.0,
       451.11
     ],
-    "relatie_resultaat_id": "resultaat-0228",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0229",
-    "type": "procestype_fragment",
-    "officiele_nummering": "18",
-    "letterlijke_naam": "Betalen en innen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      451.11,
-      1160.0,
-      483.94
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0228",
+      "resultaat-0229",
+      "resultaat-0230",
+      "resultaat-0231",
+      "resultaat-0232",
+      "resultaat-0233",
+      "resultaat-0234"
     ],
-    "relatie_resultaat_id": "resultaat-0229",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0230",
-    "type": "procestype_fragment",
-    "officiele_nummering": "18",
-    "letterlijke_naam": "Betalen en innen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      483.94,
-      1160.0,
-      516.78
-    ],
-    "relatie_resultaat_id": "resultaat-0230",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0231",
-    "type": "procestype_fragment",
-    "officiele_nummering": "18",
-    "letterlijke_naam": "Betalen en innen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      516.78,
-      1160.0,
-      549.61
-    ],
-    "relatie_resultaat_id": "resultaat-0231",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0232",
-    "type": "procestype_fragment",
-    "officiele_nummering": "18",
-    "letterlijke_naam": "Betalen en innen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      549.61,
-      1160.0,
-      582.45
-    ],
-    "relatie_resultaat_id": "resultaat-0232",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0233",
-    "type": "procestype_fragment",
-    "officiele_nummering": "18",
-    "letterlijke_naam": "Betalen en innen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      582.45,
-      1160.0,
-      615.28
-    ],
-    "relatie_resultaat_id": "resultaat-0233",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0234",
-    "type": "procestype_fragment",
-    "officiele_nummering": "18",
-    "letterlijke_naam": "Betalen en innen",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      615.28,
-      1160.0,
-      630.12
-    ],
-    "relatie_resultaat_id": "resultaat-0234",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0235",
-    "type": "procestype_fragment",
+    "id": "proces-19",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "19",
     "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
+    "letterlijke_omschrijving": "Het door het orgaan in een van haar administraties\nverwerken van aangeleverde, gemelde of geconstateerde\ngegevens, zonder dat hier een inhoudelijke toetsing bij\nplaatsvindt",
+    "letterlijke_toelichting": "Dit procestype geldt eveneens voor de verslaglegging van\noverleg op verschillende niveaus. Zie voor een overzicht van\nblijvend te bewaren registers waarvoor het orgaan verant­\nwoordelijk is bijlage 4.",
+    "letterlijk_procesobject": "De verwerkte gegevens",
     "pdf_pagina": 37,
     "bbox": [
       29.0,
@@ -3521,449 +957,71 @@
       1160.0,
       656.95
     ],
-    "relatie_resultaat_id": "resultaat-0235",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0236",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      656.95,
-      1160.0,
-      689.79
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0235",
+      "resultaat-0236",
+      "resultaat-0237",
+      "resultaat-0238",
+      "resultaat-0239",
+      "resultaat-0240",
+      "resultaat-0241",
+      "resultaat-0242",
+      "resultaat-0243",
+      "resultaat-0244",
+      "resultaat-0245",
+      "resultaat-0246",
+      "resultaat-0247",
+      "resultaat-0248",
+      "resultaat-0249",
+      "resultaat-0250",
+      "resultaat-0251",
+      "resultaat-0252",
+      "resultaat-0253",
+      "resultaat-0254",
+      "resultaat-0255"
     ],
-    "relatie_resultaat_id": "resultaat-0236",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0237",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      689.79,
-      1160.0,
-      722.62
-    ],
-    "relatie_resultaat_id": "resultaat-0237",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0238",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      722.62,
-      1160.0,
-      749.46
-    ],
-    "relatie_resultaat_id": "resultaat-0238",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0239",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      749.46,
-      1160.0,
-      776.29
-    ],
-    "relatie_resultaat_id": "resultaat-0239",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0240",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 37,
-    "bbox": [
-      29.0,
-      776.29,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0240",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0241",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      84.26
-    ],
-    "relatie_resultaat_id": "resultaat-0241",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0242",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      84.26,
-      1160.0,
-      111.09
-    ],
-    "relatie_resultaat_id": "resultaat-0242",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0243",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      111.09,
-      1160.0,
-      137.93
-    ],
-    "relatie_resultaat_id": "resultaat-0243",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0244",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      137.93,
-      1160.0,
-      164.76
-    ],
-    "relatie_resultaat_id": "resultaat-0244",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0245",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      164.76,
-      1160.0,
-      191.6
-    ],
-    "relatie_resultaat_id": "resultaat-0245",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0246",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      191.6,
-      1160.0,
-      218.43
-    ],
-    "relatie_resultaat_id": "resultaat-0246",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0247",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      218.43,
-      1160.0,
-      245.27
-    ],
-    "relatie_resultaat_id": "resultaat-0247",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0248",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      245.27,
-      1160.0,
-      278.1
-    ],
-    "relatie_resultaat_id": "resultaat-0248",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0249",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      278.1,
-      1160.0,
-      322.94
-    ],
-    "relatie_resultaat_id": "resultaat-0249",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0250",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      322.94,
-      1160.0,
-      361.77
-    ],
-    "relatie_resultaat_id": "resultaat-0250",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0251",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      361.77,
-      1160.0,
-      394.61
-    ],
-    "relatie_resultaat_id": "resultaat-0251",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0252",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      394.61,
-      1160.0,
-      421.44
-    ],
-    "relatie_resultaat_id": "resultaat-0252",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0253",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      421.44,
-      1160.0,
-      448.27
-    ],
-    "relatie_resultaat_id": "resultaat-0253",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0254",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      448.27,
-      1160.0,
-      475.11
-    ],
-    "relatie_resultaat_id": "resultaat-0254",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0255",
-    "type": "procestype_fragment",
-    "officiele_nummering": "19",
-    "letterlijke_naam": "Secretariaat voeren\nen gegevens\nadministreren /\nverwerken",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      475.11,
-      1160.0,
-      501.94
-    ],
-    "relatie_resultaat_id": "resultaat-0255",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0256",
-    "type": "procestype_fragment",
+    "id": "proces-20",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "20",
     "letterlijke_naam": "Informeren",
+    "letterlijke_omschrijving": "Het op initiatief van het orgaan samenstellen en versprei­\nden van informatie over zaken van het orgaan die interne\nof externe derden aangaan",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "De verstrekte of gepubli­\nceerde informatie",
     "pdf_pagina": 38,
     "bbox": [
       29.0,
-      501.94,
+      501.95,
       1160.0,
       522.78
     ],
-    "relatie_resultaat_id": "resultaat-0256",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0257",
-    "type": "procestype_fragment",
-    "officiele_nummering": "20",
-    "letterlijke_naam": "Informeren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      522.78,
-      1160.0,
-      543.61
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0256",
+      "resultaat-0257",
+      "resultaat-0258",
+      "resultaat-0259",
+      "resultaat-0260",
+      "resultaat-0261",
+      "resultaat-0262",
+      "resultaat-0263",
+      "resultaat-0264"
     ],
-    "relatie_resultaat_id": "resultaat-0257",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0258",
-    "type": "procestype_fragment",
-    "officiele_nummering": "20",
-    "letterlijke_naam": "Informeren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      543.61,
-      1160.0,
-      564.45
-    ],
-    "relatie_resultaat_id": "resultaat-0258",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0259",
-    "type": "procestype_fragment",
-    "officiele_nummering": "20",
-    "letterlijke_naam": "Informeren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      564.45,
-      1160.0,
-      585.28
-    ],
-    "relatie_resultaat_id": "resultaat-0259",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0260",
-    "type": "procestype_fragment",
-    "officiele_nummering": "20",
-    "letterlijke_naam": "Informeren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      585.28,
-      1160.0,
-      606.12
-    ],
-    "relatie_resultaat_id": "resultaat-0260",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0261",
-    "type": "procestype_fragment",
-    "officiele_nummering": "20",
-    "letterlijke_naam": "Informeren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      606.12,
-      1160.0,
-      626.95
-    ],
-    "relatie_resultaat_id": "resultaat-0261",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0262",
-    "type": "procestype_fragment",
-    "officiele_nummering": "20",
-    "letterlijke_naam": "Informeren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      626.95,
-      1160.0,
-      647.79
-    ],
-    "relatie_resultaat_id": "resultaat-0262",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0263",
-    "type": "procestype_fragment",
-    "officiele_nummering": "20",
-    "letterlijke_naam": "Informeren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      647.79,
-      1160.0,
-      668.62
-    ],
-    "relatie_resultaat_id": "resultaat-0263",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0264",
-    "type": "procestype_fragment",
-    "officiele_nummering": "20",
-    "letterlijke_naam": "Informeren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      668.62,
-      1160.0,
-      689.46
-    ],
-    "relatie_resultaat_id": "resultaat-0264",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0265",
-    "type": "procestype_fragment",
+    "id": "proces-21",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "21",
     "letterlijke_naam": "Adviseren",
+    "letterlijke_omschrijving": "Het op eigen initiatief of op verzoek geven van een advies\nover een bepaalde situatie of voornemen",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "Het advies",
     "pdf_pagina": 38,
     "bbox": [
       29.0,
@@ -3971,89 +1029,26 @@
       1160.0,
       704.29
     ],
-    "relatie_resultaat_id": "resultaat-0265",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0266",
-    "type": "procestype_fragment",
-    "officiele_nummering": "21",
-    "letterlijke_naam": "Adviseren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      704.29,
-      1160.0,
-      731.13
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0265",
+      "resultaat-0266",
+      "resultaat-0267",
+      "resultaat-0268",
+      "resultaat-0269",
+      "resultaat-0270"
     ],
-    "relatie_resultaat_id": "resultaat-0266",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0267",
-    "type": "procestype_fragment",
-    "officiele_nummering": "21",
-    "letterlijke_naam": "Adviseren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      731.13,
-      1160.0,
-      745.96
-    ],
-    "relatie_resultaat_id": "resultaat-0267",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0268",
-    "type": "procestype_fragment",
-    "officiele_nummering": "21",
-    "letterlijke_naam": "Adviseren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      745.96,
-      1160.0,
-      778.8
-    ],
-    "relatie_resultaat_id": "resultaat-0268",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0269",
-    "type": "procestype_fragment",
-    "officiele_nummering": "21",
-    "letterlijke_naam": "Adviseren",
-    "pdf_pagina": 38,
-    "bbox": [
-      29.0,
-      778.8,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0269",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0270",
-    "type": "procestype_fragment",
-    "officiele_nummering": "21",
-    "letterlijke_naam": "Adviseren",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      72.26
-    ],
-    "relatie_resultaat_id": "resultaat-0270",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0271",
-    "type": "procestype_fragment",
+    "id": "proces-22",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "22",
     "letterlijke_naam": "Gebeurtenis orga­\nniseren",
+    "letterlijke_omschrijving": "Het organiseren van een intern of externe gebeurtenis",
+    "letterlijke_toelichting": "Het orgaan organiseert evenementen of gebeurtenissen\nvanuit haar wettelijke taak of ter promotie",
+    "letterlijk_procesobject": "De gebeurtenis",
     "pdf_pagina": 39,
     "bbox": [
       29.0,
@@ -4061,119 +1056,28 @@
       1160.0,
       87.09
     ],
-    "relatie_resultaat_id": "resultaat-0271",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0272",
-    "type": "procestype_fragment",
-    "officiele_nummering": "22",
-    "letterlijke_naam": "Gebeurtenis orga­\nniseren",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      87.09,
-      1160.0,
-      113.93
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0271",
+      "resultaat-0272",
+      "resultaat-0273",
+      "resultaat-0274",
+      "resultaat-0275",
+      "resultaat-0276",
+      "resultaat-0277",
+      "resultaat-0278"
     ],
-    "relatie_resultaat_id": "resultaat-0272",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0273",
-    "type": "procestype_fragment",
-    "officiele_nummering": "22",
-    "letterlijke_naam": "Gebeurtenis orga­\nniseren",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      113.93,
-      1160.0,
-      176.76
-    ],
-    "relatie_resultaat_id": "resultaat-0273",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0274",
-    "type": "procestype_fragment",
-    "officiele_nummering": "22",
-    "letterlijke_naam": "Gebeurtenis orga­\nniseren",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      176.76,
-      1160.0,
-      209.6
-    ],
-    "relatie_resultaat_id": "resultaat-0274",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0275",
-    "type": "procestype_fragment",
-    "officiele_nummering": "22",
-    "letterlijke_naam": "Gebeurtenis orga­\nniseren",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      209.6,
-      1160.0,
-      236.43
-    ],
-    "relatie_resultaat_id": "resultaat-0275",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0276",
-    "type": "procestype_fragment",
-    "officiele_nummering": "22",
-    "letterlijke_naam": "Gebeurtenis orga­\nniseren",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      236.43,
-      1160.0,
-      263.27
-    ],
-    "relatie_resultaat_id": "resultaat-0276",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0277",
-    "type": "procestype_fragment",
-    "officiele_nummering": "22",
-    "letterlijke_naam": "Gebeurtenis orga­\nniseren",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      263.27,
-      1160.0,
-      284.1
-    ],
-    "relatie_resultaat_id": "resultaat-0277",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0278",
-    "type": "procestype_fragment",
-    "officiele_nummering": "22",
-    "letterlijke_naam": "Gebeurtenis orga­\nniseren",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      284.1,
-      1160.0,
-      298.94
-    ],
-    "relatie_resultaat_id": "resultaat-0278",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0279",
-    "type": "procestype_fragment",
+    "id": "proces-23",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "23",
     "letterlijke_naam": "Voorziening aan­\nvragen",
+    "letterlijke_omschrijving": "Het op initiatief van het orgaan bij een derde vragen van\neen voorziening waar het orgaan aanspraak op kan maken\nop basis van wet- en regelgeving of gemaakte afspraken.",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "De voorziening",
     "pdf_pagina": 39,
     "bbox": [
       29.0,
@@ -4181,74 +1085,25 @@
       1160.0,
       319.77
     ],
-    "relatie_resultaat_id": "resultaat-0279",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0280",
-    "type": "procestype_fragment",
-    "officiele_nummering": "23",
-    "letterlijke_naam": "Voorziening aan­\nvragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      319.77,
-      1160.0,
-      352.61
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0279",
+      "resultaat-0280",
+      "resultaat-0281",
+      "resultaat-0282",
+      "resultaat-0283"
     ],
-    "relatie_resultaat_id": "resultaat-0280",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0281",
-    "type": "procestype_fragment",
-    "officiele_nummering": "23",
-    "letterlijke_naam": "Voorziening aan­\nvragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      352.61,
-      1160.0,
-      385.44
-    ],
-    "relatie_resultaat_id": "resultaat-0281",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0282",
-    "type": "procestype_fragment",
-    "officiele_nummering": "23",
-    "letterlijke_naam": "Voorziening aan­\nvragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      385.44,
-      1160.0,
-      406.28
-    ],
-    "relatie_resultaat_id": "resultaat-0282",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0283",
-    "type": "procestype_fragment",
-    "officiele_nummering": "23",
-    "letterlijke_naam": "Voorziening aan­\nvragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      406.28,
-      1160.0,
-      427.11
-    ],
-    "relatie_resultaat_id": "resultaat-0283",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0284",
-    "type": "procestype_fragment",
+    "id": "proces-24",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "24",
     "letterlijke_naam": "Toestemming vragen",
+    "letterlijke_omschrijving": "Het op initiatief van het orgaan bij derden vragen van\neen toestemming op basis van een geldende verplichting\nhiertoe",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "De verkregen toestem­\nming",
     "pdf_pagina": 39,
     "bbox": [
       29.0,
@@ -4256,74 +1111,25 @@
       1160.0,
       447.95
     ],
-    "relatie_resultaat_id": "resultaat-0284",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0285",
-    "type": "procestype_fragment",
-    "officiele_nummering": "24",
-    "letterlijke_naam": "Toestemming vragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      447.95,
-      1160.0,
-      468.78
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0284",
+      "resultaat-0285",
+      "resultaat-0286",
+      "resultaat-0287",
+      "resultaat-0288"
     ],
-    "relatie_resultaat_id": "resultaat-0285",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0286",
-    "type": "procestype_fragment",
-    "officiele_nummering": "24",
-    "letterlijke_naam": "Toestemming vragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      468.78,
-      1160.0,
-      489.61
-    ],
-    "relatie_resultaat_id": "resultaat-0286",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0287",
-    "type": "procestype_fragment",
-    "officiele_nummering": "24",
-    "letterlijke_naam": "Toestemming vragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      489.61,
-      1160.0,
-      510.45
-    ],
-    "relatie_resultaat_id": "resultaat-0287",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0288",
-    "type": "procestype_fragment",
-    "officiele_nummering": "24",
-    "letterlijke_naam": "Toestemming vragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      510.45,
-      1160.0,
-      531.28
-    ],
-    "relatie_resultaat_id": "resultaat-0288",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0289",
-    "type": "procestype_fragment",
+    "id": "proces-25",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "25",
     "letterlijke_naam": "Toezicht en handha­\nving ondergaan",
+    "letterlijke_omschrijving": "Het ondergaan van toezicht en handhaving uitgevoerd door\neen ander orgaan",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "Het object waarop het\ntoezicht of de handha­\nving betrekking op heeft",
     "pdf_pagina": 39,
     "bbox": [
       29.0,
@@ -4331,74 +1137,25 @@
       1160.0,
       552.12
     ],
-    "relatie_resultaat_id": "resultaat-0289",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0290",
-    "type": "procestype_fragment",
-    "officiele_nummering": "25",
-    "letterlijke_naam": "Toezicht en handha­\nving ondergaan",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      552.12,
-      1160.0,
-      578.95
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0289",
+      "resultaat-0290",
+      "resultaat-0291",
+      "resultaat-0292",
+      "resultaat-0293"
     ],
-    "relatie_resultaat_id": "resultaat-0290",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0291",
-    "type": "procestype_fragment",
-    "officiele_nummering": "25",
-    "letterlijke_naam": "Toezicht en handha­\nving ondergaan",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      578.95,
-      1160.0,
-      605.79
-    ],
-    "relatie_resultaat_id": "resultaat-0291",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0292",
-    "type": "procestype_fragment",
-    "officiele_nummering": "25",
-    "letterlijke_naam": "Toezicht en handha­\nving ondergaan",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      605.79,
-      1160.0,
-      626.62
-    ],
-    "relatie_resultaat_id": "resultaat-0292",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0293",
-    "type": "procestype_fragment",
-    "officiele_nummering": "25",
-    "letterlijke_naam": "Toezicht en handha­\nving ondergaan",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      626.62,
-      1160.0,
-      647.46
-    ],
-    "relatie_resultaat_id": "resultaat-0293",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0294",
-    "type": "procestype_fragment",
+    "id": "proces-26",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "26",
     "letterlijke_naam": "Betwisten",
+    "letterlijke_omschrijving": "Het op initiatief van het orgaan bij een derde inbrengen van\neen geschil wanneer het orgaan door het (niet) handelen\nvan een derde nadeel heeft ondervonden of dreigt te gaan\nondervinden",
+    "letterlijke_toelichting": "Indien een orgaan het niet eens is met het al of niet\nhandelen van een derde, kan het orgaan om compensatie\nvragen of bezwaar en/of beroep indienen bij de daartoe\naangewezen organisaties.",
+    "letterlijk_procesobject": "Het object waar het\ngeschil betrekking\nop heeft",
     "pdf_pagina": 39,
     "bbox": [
       29.0,
@@ -4406,44 +1163,23 @@
       1160.0,
       674.29
     ],
-    "relatie_resultaat_id": "resultaat-0294",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0295",
-    "type": "procestype_fragment",
-    "officiele_nummering": "26",
-    "letterlijke_naam": "Betwisten",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      674.29,
-      1160.0,
-      707.13
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0294",
+      "resultaat-0295",
+      "resultaat-0296"
     ],
-    "relatie_resultaat_id": "resultaat-0295",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0296",
-    "type": "procestype_fragment",
-    "officiele_nummering": "26",
-    "letterlijke_naam": "Betwisten",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      707.13,
-      1160.0,
-      733.96
-    ],
-    "relatie_resultaat_id": "resultaat-0296",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0297",
-    "type": "procestype_fragment",
+    "id": "proces-27",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "27",
     "letterlijke_naam": "Status aanvragen",
+    "letterlijke_omschrijving": "Het op initiatief van het orgaan bij een ander overheids­\norgaan verzoeken om personen, objecten of immateriële\nzaken een bepaalde status toe te kennen.",
+    "letterlijke_toelichting": "Het orgaan kan een andere organisatie verzoeken om aan\neen persoon, een object of een bepaald gebied een status\ntoe te kennen.",
+    "letterlijk_procesobject": "De status",
     "pdf_pagina": 39,
     "bbox": [
       29.0,
@@ -4451,59 +1187,24 @@
       1160.0,
       754.79
     ],
-    "relatie_resultaat_id": "resultaat-0297",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0298",
-    "type": "procestype_fragment",
-    "officiele_nummering": "27",
-    "letterlijke_naam": "Status aanvragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      754.79,
-      1160.0,
-      775.63
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0297",
+      "resultaat-0298",
+      "resultaat-0299",
+      "resultaat-0300"
     ],
-    "relatie_resultaat_id": "resultaat-0298",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0299",
-    "type": "procestype_fragment",
-    "officiele_nummering": "27",
-    "letterlijke_naam": "Status aanvragen",
-    "pdf_pagina": 39,
-    "bbox": [
-      29.0,
-      775.63,
-      1160.0,
-      805.0
-    ],
-    "relatie_resultaat_id": "resultaat-0299",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0300",
-    "type": "procestype_fragment",
-    "officiele_nummering": "27",
-    "letterlijke_naam": "Status aanvragen",
-    "pdf_pagina": 40,
-    "bbox": [
-      29.0,
-      57.42,
-      1160.0,
-      78.26
-    ],
-    "relatie_resultaat_id": "resultaat-0300",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0301",
-    "type": "procestype_fragment",
+    "id": "proces-28",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "28",
     "letterlijke_naam": "Product of dienst\naanvragen",
+    "letterlijke_omschrijving": "Het door het orgaan aanvragen van (publieke) producten\nof diensten",
+    "letterlijke_toelichting": "Het orgaan kan bij een andere organisatie vragen om een\nproduct of dienst zonder dat daar een overeenkomst voor\nhoeft worden gesloten.",
+    "letterlijk_procesobject": "Product of dienst",
     "pdf_pagina": 40,
     "bbox": [
       29.0,
@@ -4511,44 +1212,23 @@
       1160.0,
       99.09
     ],
-    "relatie_resultaat_id": "resultaat-0301",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0302",
-    "type": "procestype_fragment",
-    "officiele_nummering": "28",
-    "letterlijke_naam": "Product of dienst\naanvragen",
-    "pdf_pagina": 40,
-    "bbox": [
-      29.0,
-      99.09,
-      1160.0,
-      119.93
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0301",
+      "resultaat-0302",
+      "resultaat-0303"
     ],
-    "relatie_resultaat_id": "resultaat-0302",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   },
   {
-    "id": "proces-0303",
-    "type": "procestype_fragment",
-    "officiele_nummering": "28",
-    "letterlijke_naam": "Product of dienst\naanvragen",
-    "pdf_pagina": 40,
-    "bbox": [
-      29.0,
-      119.93,
-      1160.0,
-      140.76
-    ],
-    "relatie_resultaat_id": "resultaat-0303",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0304",
-    "type": "procestype_fragment",
+    "id": "proces-29",
+    "bron_id": "2017",
+    "type": "procestype",
     "officiele_nummering": "29",
     "letterlijke_naam": "Aangifte doen",
+    "letterlijke_omschrijving": "Het doen van aangifte van een bepaald feit, situatie of\nvoornemen waar een ander overheidsorgaan op basis van\nwet- en regelgeving hier een administratie van voert.",
+    "letterlijke_toelichting": null,
+    "letterlijk_procesobject": "De aangifte",
     "pdf_pagina": 40,
     "bbox": [
       29.0,
@@ -4556,22 +1236,11 @@
       1160.0,
       161.6
     ],
-    "relatie_resultaat_id": "resultaat-0304",
-    "ouder_id": null
-  },
-  {
-    "id": "proces-0305",
-    "type": "procestype_fragment",
-    "officiele_nummering": "29",
-    "letterlijke_naam": "Aangifte doen",
-    "pdf_pagina": 40,
-    "bbox": [
-      29.0,
-      161.6,
-      1160.0,
-      805.0
+    "ouder_id": "kop-0019",
+    "resultaat_ids": [
+      "resultaat-0304",
+      "resultaat-0305"
     ],
-    "relatie_resultaat_id": "resultaat-0305",
-    "ouder_id": null
+    "verificatiestatus": "ontleend aan eerste tabelrij van procestype"
   }
 ]

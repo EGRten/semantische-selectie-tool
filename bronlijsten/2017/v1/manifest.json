@@ -2,33 +2,40 @@
   "versie": "v1",
   "bron_id": "2017",
   "sha256_pdf": "7398d4e499079ea6b988572fc6a80af33ff9e47cb6ae2f69ecc5a264741b7689",
-  "extractiedatum": "2026-11-29",
-  "scripts": [
-    "bronlijsten/scripts/genereer.py",
-    "bronlijsten/scripts/extract_tables.py"
-  ],
+  "script": "bronlijsten/scripts/extract_2017_definitief.py",
   "aantallen": {
     "pdf_paginas": 101,
-    "resultaat_of_fragmentrecords": 305,
-    "geometrisch_herkende_resultaatcodes": 305,
-    "structuurfragmenten": 305,
-    "bronlocaties": 407,
-    "verificatiemeldingen": 1
+    "procestypen": 29,
+    "resultaattypen": 305,
+    "waarderingen": {
+      "Bewaren": 80,
+      "Bewaren met\nuitzondering\nvan zie toe­\nlichting": 2,
+      "Vernietigen": 223
+    },
+    "bewaartermijnen_ingevuld": 223,
+    "procestermijnen_ingevuld": 218,
+    "bewaartermijnen_leeg": 82,
+    "procestermijnen_leeg": 87,
+    "tabelpaginas": 14,
+    "afbeeldingsplaatsingen": 16,
+    "extractie_onzekerheden": 1
   },
-  "validatiestatus": "technische extractie; inhoudelijke volledigheid en tabelsegmentatie niet volledig geverifieerd",
-  "bekende_extractiebeperkingen": [
+  "validatiestatus": "bronextractie met geregistreerde onzekerheden",
+  "onzekerheden": [
     {
-      "pdf_pagina": 2,
-      "reden": "Geen bruikbare tekstlaag op deze pagina; visuele controle vereist."
+      "pdf_pagina": 39,
+      "record_id": "resultaat-0274",
+      "code": "22.1.3",
+      "probleem": "Toelichting eindigt in de bron midden in een zin na “onbruikbaar”."
     }
   ],
   "bestanden_sha256": {
-    "bronlijst.json": "233b8cb741ee2c3fde3147abf8430862aa54759287db8ef86aca6d8e6cf5a4b5",
-    "structuur.json": "5ac8a0bdb9cedb720f2249cbfdbbf52f889a79fb334fc38c18b546f509356652",
-    "voorschriften.json": "7c8795774bc1c1a1075a50516c1af67a31786cb19c7cf0c64bed412e8de0730a",
-    "bepalingen.json": "745ed46a44800c0ad35880f890c612926eeb80dee653ac5776806167799b6529",
-    "bronlocaties.json": "cce7fb652e106a4558be039dd1bd59c015fef67f945023d94473f1778f5bb990",
-    "extractie.json": "00b15551b9ce817ac498afdfc6cde8d055b26a83b18d7aa296f73e39b141335b",
+    "bronlijst.json": "5952692eeee3ca7b549a15681c3e7b59cb504bd6b4bcf8c8cdf4d0be29b71ace",
+    "structuur.json": "355b0f5b5b19d5905a9a3c8f09e68c5f780d34f64a311fcd1ecb04debad9d13d",
+    "voorschriften.json": "7e447260c57112e182d77e0f476cdab855c6e1f3fd19b7066e219fcc28d9083e",
+    "bepalingen.json": "132dac811564e038bbe3d46c58147761b2972feb0a7d9006d854cc5d9a506e28",
+    "bronlocaties.json": "c7a1fe6dcad4b958ab8a47273b3fef978eb51da3ab3c0894fe318b8843fcf20a",
+    "extractie.json": "8e19cbebb6d7937abd2b2cd7d5651a1c8a0d56ff709239a07d06ace091dffcf6",
     "afbeeldingen/029c4990d62f413808e2c334c6cdcc8fb54f398a4a8257459ba848f30d908f2c.png": "029c4990d62f413808e2c334c6cdcc8fb54f398a4a8257459ba848f30d908f2c",
     "afbeeldingen/0dd678280ec02632afe136044adf9b0a76dcfc6016f18f19febb3337ed6f30e5.png": "0dd678280ec02632afe136044adf9b0a76dcfc6016f18f19febb3337ed6f30e5",
     "afbeeldingen/1403eea87f29c64bfec9a6d0435a1a8c08f67b0a943b21cc670b275ae8cf48d1.png": "1403eea87f29c64bfec9a6d0435a1a8c08f67b0a943b21cc670b275ae8cf48d1",
