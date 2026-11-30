@@ -16,6 +16,7 @@ def main():
  p=argparse.ArgumentParser();p.add_argument('--map',type=Path,default=Path('bronlijsten'))
  p.add_argument('--pdf-map',type=Path,help='Controleer ook alle woorden van de 2017/2020-tabelrijen tegen de originele PDF')
  p.add_argument('--pdf-1996',type=Path,help='Controleer de definitieve 1996/2012-extractie rechtstreeks tegen de PDF')
+ p.add_argument('--pdf-2017',type=Path,help='Controleer de definitieve 2017-extractie rechtstreeks tegen de PDF')
  a=p.parse_args()
  for sid,(_,expected,pages) in SOURCES.items():
   root=a.map/sid/'v1';m=read(root/'manifest.json');assert m['sha256_pdf']==expected
@@ -65,6 +66,33 @@ def main():
     doc=fitz.open(a.pdf_1996);assert len(doc)==120
     assert all(doc[i].get_text('text',sort=False)==page_rows[i]['letterlijke_extractie'] for i in range(120)),(sid,'paginadekking')
    print(f'{sid}: 120 pagina’s, {len(v)} categorieën, {len(rows)} tabelrijen en hashes geldig')
+   continue
+  if sid=='2017' and m.get('script')=='bronlijsten/scripts/extract_2017_definitief.py':
+   schema_root=Path(__file__).resolve().parents[1]/'schemas'
+   for name in ('bronlijst','structuur','voorschriften','bepalingen','bronlocaties','extractie','manifest'):
+    schema_name='bronpakket' if name=='bronlijst' else name
+    Draft202012Validator(read(schema_root/f'{schema_name}.schema.json')).validate(read(root/f'{name}.json'))
+   for name,h in m['bestanden_sha256'].items():assert sha(root/name)==h,(sid,name)
+   b=read(root/'bronlijst.json');e=read(root/'extractie.json');v=read(root/'voorschriften.json')
+   l=read(root/'bronlocaties.json');s=read(root/'structuur.json')
+   assert len(e)==len(b['letterlijke_paginaextractie'])==pages==101
+   assert [x['pdf_pagina'] for x in e]==list(range(1,102))
+   assert all(e[i]['ruwe_tekst']==b['letterlijke_paginaextractie'][i]['letterlijke_extractie'] for i in range(101))
+   assert len(v)==m['aantallen']['resultaattypen'] and len({x['officiele_code'] for x in v})==len(v)
+   assert len([x for x in s if x['type']=='procestype'])==m['aantallen']['procestypen']
+   assert {x['id'] for x in v}.issubset({x['record_id'] for x in l})
+   assert all(x['bron_id']=='2017' and 27<=x['pdf_pagina']<=40 and x['velden']['nr']==x['officiele_code'] for x in v)
+   if a.pdf_2017 or a.pdf_map:
+    name,_,_=SOURCES[sid];pdf=a.pdf_2017 or a.pdf_map/name
+    assert sha(pdf)==expected and len(fitz.open(pdf))==pages
+    doc=fitz.open(pdf)
+    assert all(doc[i].get_text('text',sort=False)==e[i]['ruwe_tekst'] for i in range(101))
+    for row in v:
+     p=doc[row['pdf_pagina']-1];b=row['bbox']
+     words=Counter(w[4] for w in p.get_text('words') if b[0]<=w[0]<b[2] and b[1]<=w[1]<b[3])
+     record=Counter(re.findall(r'\S+',' '.join(value or '' for value in row['velden'].values())))
+     assert words==record,(sid,row['officiele_code'],'tabelwoorden')
+   print(f'{sid}: 101 pagina’s, {len(v)} resultaattypen, bronlocaties en hashes geldig')
    continue
   schema_root=Path(__file__).resolve().parents[1]/'schemas'
   for name in ('bronlijst','structuur','voorschriften','bepalingen','bronlocaties','extractie','manifest'):

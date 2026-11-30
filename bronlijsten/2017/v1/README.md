@@ -1,0 +1,9 @@
+# Gemeentelijke Selectielijst 2017 — bronrepresentatie v1
+
+Deze bronrepresentatie is uitsluitend opgebouwd uit `Selectielijst 2017.pdf` (101 fysieke pagina’s; SHA-256 `7398d4e499079ea6b988572fc6a80af33ff9e47cb6ae2f69ecc5a264741b7689`). De titelpagina vermeldt Staatscourant 38013 van 6 juli 2017. De bestanden zijn een bronreferentie volgens `bronlijsten/BEHEER.md`; de werkdatasets en website gebruiken deze bestanden niet rechtstreeks.
+
+`bronlijst.json` bevat documentgegevens en de ongewijzigde PDF-tekst per fysieke pagina. `extractie.json` bevat dezelfde paginabron met gepositioneerde tekstblokken en de oorspronkelijke ingebedde afbeeldingen in `afbeeldingen/`. `structuur.json` bevat herkenbare hoofdstuk- en bijlagekoppen en 29 procestypen. `voorschriften.json` bevat de 305 afzonderlijke resultaatregels van de tabel op PDF-pagina’s 27–40, met iedere officiële kolom afzonderlijk. `bepalingen.json` bevat de volledige tekst buiten en rond deze regels, de hotspotafbeelding en technisch herkenbare bijlagetabellen. `bronlocaties.json` legt de fysieke pagina en coördinaten vast; `manifest.json` bevat aantallen en bestandscontrolesommen.
+
+De letterlijke velden behouden de extractie van de PDF-tekstlaag. De afzonderlijke leesvelden herstellen uitsluitend technische regeleinden, witruimte en zachte afbreektekens. Lege PDF-cellen blijven leeg. De bron wijkt bij resultaat `22.1.3` af: de toelichting eindigt in de PDF midden in een zin. De ontbrekende tekst is niet gereconstrueerd. Technisch herkende bijlagetabellen blijven controleerbaar tegen de volledige paginabron; de automatische celherkenning vormt geen zelfstandige inhoudelijke correctie.
+
+Reproduceer met `python bronlijsten/scripts/extract_2017_definitief.py --pdf 'Selectielijst 2017.pdf' --uitvoer <lege-map>` en valideer met `python bronlijsten/scripts/valideer.py --pdf-2017 'Selectielijst 2017.pdf'`. Het script stopt bij een afwijkende PDF-hash of een ander pagina-aantal.
