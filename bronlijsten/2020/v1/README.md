@@ -1,0 +1,9 @@
+# Geactualiseerde Gemeentelijke Selectielijst 2020 — bronrepresentatie v1
+
+Deze representatie is uitsluitend opgebouwd uit `Selectielijst 2020.pdf` (113 fysieke pagina’s; SHA-256 `c72c5ab1ab32fcb54466a9c3fad186eefbbf0c250f9fdada2c446e3c220b24bf`). De titelpagina vermeldt Staatscourant 11143 van 26 februari 2020. Het pakket is een bronreferentie volgens `bronlijsten/BEHEER.md`; werkdatasets en website lezen het niet rechtstreeks.
+
+`bronlijst.json` bevat documentgegevens en de letterlijke PDF-tekst per pagina. `extractie.json` bevat de gepositioneerde tekstblokken en de originele ingebedde afbeeldingen in `afbeeldingen/`. `structuur.json` legt de herkenbare hoofdstukken, bijlagen en 29 procestypen vast. `voorschriften.json` bevat 346 resultaatregels van de tabel op fysieke PDF-pagina’s 26–40, met iedere officiële kolom afzonderlijk. `bepalingen.json` behoudt de tekst van alle overige pagina’s, de hotspotfiguur, technisch herkende bijlagetabellen en codevermeldingen in bijlage 8. `bronlocaties.json` bevat fysieke pagina’s en coördinaten. `manifest.json` bevat aantallen, controlesommen en geregistreerde onzekerheden.
+
+Letterlijke velden behouden de tekstlaag inclusief bronspelling en regeleinden. Afzonderlijke leesvelden herstellen uitsluitend technische witruimte en zachte afbreektekens. Lege cellen blijven leeg. Bijlage-8-vermeldingen zijn als bronblokken met letterlijk herkende codes opgenomen; een codevermelding is geen semantische gelijkwaardigheid of zelfstandig vastgestelde doelrelatie. Acht bijlage-8-blokken bevatten meer dan één codeachtige verwijzing, waaronder wetsartikelen; daarvoor is geen doelcode gekozen.
+
+Reproduceer met `python bronlijsten/scripts/extract_2020_definitief.py --pdf 'Selectielijst 2020.pdf' --uitvoer <lege-map>` en valideer met `python bronlijsten/scripts/valideer.py --pdf-2020 'Selectielijst 2020.pdf'`. Het extractiescript stopt bij een afwijkende bronhash of een ander pagina-aantal.
